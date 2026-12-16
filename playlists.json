@@ -1,1231 +1,8 @@
 {
   "format": "music-playlists",
   "version": 1,
-  "updatedAt": "2026-11-27T15:07:15.667Z",
+  "updatedAt": "2026-12-16T12:34:43.590Z",
   "playlists": [
-    {
-      "id": "daily_mix_20261127",
-      "name": "每日精选 · 11/27",
-      "updatedAt": "2026-11-27T14:50:34.664Z",
-      "tracks": [
-        {
-          "id": "tx_000IpnIU2r4MTS",
-          "title": "The Day You Went Away",
-          "artist": "M2M",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:42",
-          "meta": {
-            "songId": "7117701",
-            "albumName": "Shades of Purple",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001OiCYO0R7VhX.jpg",
-            "albumId": "001OiCYO0R7VhX",
-            "strMediaMid": "004M2Dkb27qYhf",
-            "id": 7117701,
-            "albumMid": "001OiCYO0R7VhX",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "3.40 MB"
-              },
-              "320k": {
-                "sizeStr": "8.49 MB"
-              },
-              "flac": {
-                "sizeStr": "27.69 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "000IpnIU2r4MTS"
-          },
-          "albumName": "Shades of Purple"
-        },
-        {
-          "id": "tx_002XWgfo0IKPOH",
-          "title": "借口",
-          "artist": "周杰伦",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:20",
-          "meta": {
-            "songId": "002XWgfo0IKPOH",
-            "albumName": "七里香",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003DFRzD192KKD.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.97 MB"
-              },
-              {
-                "type": "320k",
-                "size": "9.93 MB"
-              },
-              {
-                "type": "flac",
-                "size": "27.45 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.97 MB"
-              },
-              "320k": {
-                "size": "9.93 MB"
-              },
-              "flac": {
-                "size": "27.45 MB"
-              }
-            },
-            "albumId": "003DFRzD192KKD",
-            "strMediaMid": "003GHu5O1neO0J",
-            "albumMid": "003DFRzD192KKD",
-            "id": 102065757
-          },
-          "albumName": "七里香"
-        },
-        {
-          "id": "tx_002miT7m27YYe9",
-          "title": "漂洋过海来看你",
-          "artist": "刘明湘",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:58",
-          "meta": {
-            "songId": "002miT7m27YYe9",
-            "albumName": "我不要再比了",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003cpvED39hxmh.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.56 MiB"
-              },
-              {
-                "type": "320k",
-                "size": "11.41 MiB"
-              },
-              {
-                "type": "flac",
-                "size": "31.90 MiB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.56 MiB"
-              },
-              "320k": {
-                "size": "11.41 MiB"
-              },
-              "flac": {
-                "size": "31.90 MiB"
-              }
-            },
-            "albumId": "003cpvED39hxmh",
-            "strMediaMid": "000gDUb934iU9S",
-            "albumMid": "003cpvED39hxmh",
-            "id": 108785412
-          },
-          "albumName": "我不要再比了"
-        },
-        {
-          "id": "tx_0014uMof22aYOS",
-          "title": "浆果（one piece）",
-          "artist": "Shake9.",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:21",
-          "meta": {
-            "songId": "0014uMof22aYOS",
-            "albumName": "浆果（one piece）",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ecxSG3meS62.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.08 MB"
-              },
-              {
-                "type": "320k",
-                "size": "7.71 MB"
-              },
-              {
-                "type": "flac",
-                "size": "16.90 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.08 MB"
-              },
-              "320k": {
-                "size": "7.71 MB"
-              },
-              "flac": {
-                "size": "16.90 MB"
-              }
-            },
-            "albumId": "004ecxSG3meS62",
-            "strMediaMid": "0014uMof22aYOS",
-            "albumMid": "004ecxSG3meS62",
-            "id": 555014875
-          },
-          "albumName": "浆果（one piece）"
-        },
-        {
-          "id": "tx_001gip3A1SpQc2",
-          "title": "Booty Music",
-          "artist": "Git Fresh",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:01",
-          "meta": {
-            "songId": "103824181",
-            "albumName": "Git Fresh",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RB7Lk0Uues1.jpg",
-            "albumId": "003RB7Lk0Uues1",
-            "strMediaMid": "002eE8MJ2PjsUP",
-            "id": 103824181,
-            "albumMid": "003RB7Lk0Uues1",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "2.78 MB"
-              },
-              "320k": {
-                "sizeStr": "6.94 MB"
-              },
-              "flac": {
-                "sizeStr": "17.90 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "001gip3A1SpQc2"
-          },
-          "albumName": "Git Fresh"
-        },
-        {
-          "id": "312300_4E871DF1E2034CF6BAAD7B03D2386058",
-          "title": "如果这就是爱情",
-          "artist": "张靓颖",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "kg",
-          "interval": "04:42",
-          "meta": {
-            "songId": 312300,
-            "albumName": "我相信",
-            "picUrl": "http://imge.kugou.com/stdmusic/480/20250125/20250125121617784597.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.32 MB",
-                "hash": "4E871DF1E2034CF6BAAD7B03D2386058"
-              },
-              {
-                "type": "320k",
-                "size": "10.79 MB",
-                "hash": "21E3E1CB30F46F127DC0B3109E3BBD0F"
-              },
-              {
-                "type": "flac",
-                "size": "26.70 MB",
-                "hash": "181EAD94CC0BF4E0B0577CA84131E8D4"
-              },
-              {
-                "type": "flac24bit",
-                "size": "27.80 MB",
-                "hash": "7B15A17066FAFC92643337D991096868"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.32 MB",
-                "hash": "4E871DF1E2034CF6BAAD7B03D2386058"
-              },
-              "320k": {
-                "size": "10.79 MB",
-                "hash": "21E3E1CB30F46F127DC0B3109E3BBD0F"
-              },
-              "flac": {
-                "size": "26.70 MB",
-                "hash": "181EAD94CC0BF4E0B0577CA84131E8D4"
-              },
-              "flac24bit": {
-                "size": "27.80 MB",
-                "hash": "7B15A17066FAFC92643337D991096868"
-              }
-            },
-            "hash": "4E871DF1E2034CF6BAAD7B03D2386058",
-            "albumId": "2597425"
-          },
-          "albumName": "我相信"
-        },
-        {
-          "id": "tx_0022U64e09G3CR",
-          "title": "妈妈的话",
-          "artist": "Zyboy忠宇",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "02:50",
-          "meta": {
-            "songId": "0022U64e09G3CR",
-            "albumName": "妈妈的话",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003noot22ClG8p.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "2.60 MB"
-              },
-              {
-                "type": "320k",
-                "size": "6.50 MB"
-              },
-              {
-                "type": "flac",
-                "size": "33.67 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "2.60 MB"
-              },
-              "320k": {
-                "size": "6.50 MB"
-              },
-              "flac": {
-                "size": "33.67 MB"
-              }
-            },
-            "albumId": "003noot22ClG8p",
-            "strMediaMid": "003Ge8FZ3ge2LZ",
-            "albumMid": "003noot22ClG8p",
-            "id": 337085743
-          },
-          "albumName": "妈妈的话"
-        },
-        {
-          "id": "tx_002XvJwL2PDDz6",
-          "title": "I'll Be There",
-          "artist": "Gabriela Bee、Michael Matosic、Andrew Haas、Giancarlo Nicassio",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:14",
-          "meta": {
-            "songId": "415644440",
-            "albumName": "I'll Be There",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GUy6y04C7KT.jpg",
-            "albumId": "000GUy6y04C7KT",
-            "strMediaMid": "002XvJwL2PDDz6",
-            "id": 415644440,
-            "albumMid": "000GUy6y04C7KT",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "2.97 MB"
-              },
-              "320k": {
-                "sizeStr": "7.43 MB"
-              },
-              "flac": {
-                "sizeStr": "18.30 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "002XvJwL2PDDz6"
-          },
-          "albumName": "I'll Be There"
-        },
-        {
-          "id": "wy_33497044",
-          "title": "你不知道的事",
-          "artist": "王力宏",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "wy",
-          "interval": "04:39",
-          "meta": {
-            "songId": 33497044,
-            "albumName": "力宏二十 二十周年唯一精选",
-            "picUrl": "http://p1.music.126.net/5WR7COyCteJiHAl5RyRviw==/109951172067870029.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.26 MB"
-              },
-              {
-                "type": "320k",
-                "size": "10.65 MB"
-              },
-              {
-                "type": "flac",
-                "size": "51.26 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.26 MB"
-              },
-              "320k": {
-                "size": "10.65 MB"
-              },
-              "flac": {
-                "size": "51.26 MB"
-              }
-            },
-            "albumId": 3213252
-          },
-          "albumName": "力宏二十 二十周年唯一精选"
-        },
-        {
-          "id": "tx_001xXUin4eaeA4",
-          "title": "老男孩",
-          "artist": "筷子兄弟",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:59",
-          "meta": {
-            "songId": "001xXUin4eaeA4",
-            "albumName": "父亲",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000anHZA2CuwxK.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.58 MB"
-              },
-              {
-                "type": "320k",
-                "size": "11.45 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.58 MB"
-              },
-              "320k": {
-                "size": "11.45 MB"
-              }
-            },
-            "albumId": "000anHZA2CuwxK",
-            "strMediaMid": "0017bcwt38GHZ5",
-            "albumMid": "000anHZA2CuwxK",
-            "id": 1067128
-          },
-          "albumName": "父亲"
-        },
-        {
-          "id": "tx_00265Jxe3JzXOJ",
-          "title": "说了再见",
-          "artist": "周杰伦",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:42",
-          "meta": {
-            "songId": "00265Jxe3JzXOJ",
-            "albumName": "跨时代",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000bviBl4FjTpO.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.32 MB"
-              },
-              {
-                "type": "320k",
-                "size": "10.79 MB"
-              },
-              {
-                "type": "flac",
-                "size": "28.51 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.32 MB"
-              },
-              "320k": {
-                "size": "10.79 MB"
-              },
-              "flac": {
-                "size": "28.51 MB"
-              }
-            },
-            "albumId": "000bviBl4FjTpO",
-            "strMediaMid": "0031mygQ27fzdS",
-            "albumMid": "000bviBl4FjTpO",
-            "id": 680278
-          },
-          "albumName": "跨时代"
-        },
-        {
-          "id": "tx_000IvjwO1NYczE",
-          "title": "7 Years",
-          "artist": "Lukas Graham",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:57",
-          "meta": {
-            "songId": "105641738",
-            "albumName": "Lukas Graham",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000040P0iS421Zoq.jpg",
-            "albumId": "0040P0iS421Zoq",
-            "strMediaMid": "001Zh0EM0ql665",
-            "albumMid": "0040P0iS421Zoq",
-            "id": 105641738,
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "3.62 MB"
-              },
-              "320k": {
-                "sizeStr": "9.06 MB"
-              },
-              "flac": {
-                "sizeStr": "25.33 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "000IvjwO1NYczE"
-          },
-          "albumName": "Lukas Graham"
-        },
-        {
-          "id": "tx_004fneUm24gD2c",
-          "title": "爱错",
-          "artist": "王力宏",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:58",
-          "meta": {
-            "songId": "004fneUm24gD2c",
-            "albumName": "心中的日月",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ElVxf43rOue.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.65 MB"
-              },
-              {
-                "type": "320k",
-                "size": "9.11 MB"
-              },
-              {
-                "type": "flac",
-                "size": "26.37 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.65 MB"
-              },
-              "320k": {
-                "size": "9.11 MB"
-              },
-              "flac": {
-                "size": "26.37 MB"
-              }
-            },
-            "albumId": "002ElVxf43rOue",
-            "strMediaMid": "000s4nTA3g90Ot",
-            "albumMid": "002ElVxf43rOue",
-            "id": 105905415
-          },
-          "albumName": "心中的日月"
-        },
-        {
-          "id": "tx_003Pw8y72W4klC",
-          "title": "Clues",
-          "artist": "Ashley Alisha",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:15",
-          "meta": {
-            "songId": "463561985",
-            "albumName": "Clues",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jIrKC2trcfo.jpg",
-            "albumId": "001jIrKC2trcfo",
-            "strMediaMid": "003Pw8y72W4klC",
-            "id": 463561985,
-            "albumMid": "001jIrKC2trcfo",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "2.98 MB"
-              },
-              "320k": {
-                "sizeStr": "7.45 MB"
-              },
-              "flac": {
-                "sizeStr": "20.94 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "003Pw8y72W4klC"
-          },
-          "albumName": "Clues"
-        },
-        {
-          "id": "tx_001qvvgF38HVc4",
-          "title": "说好不哭 (with 五月天阿信)",
-          "artist": "周杰伦",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:42",
-          "meta": {
-            "songId": "001qvvgF38HVc4",
-            "albumName": "说好不哭（with 五月天阿信）",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gBTVk4JEE2T.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.39 MB"
-              },
-              {
-                "type": "320k",
-                "size": "8.48 MB"
-              },
-              {
-                "type": "flac",
-                "size": "41.85 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.39 MB"
-              },
-              "320k": {
-                "size": "8.48 MB"
-              },
-              "flac": {
-                "size": "41.85 MB"
-              }
-            },
-            "albumId": "002gBTVk4JEE2T",
-            "strMediaMid": "000XyvDi3asi7v",
-            "albumMid": "002gBTVk4JEE2T",
-            "id": 237773700
-          },
-          "albumName": "说好不哭（with 五月天阿信）"
-        },
-        {
-          "id": "tx_001OeHvA0NASwT",
-          "title": "关键词",
-          "artist": "林俊杰",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:30",
-          "meta": {
-            "songId": "001OeHvA0NASwT",
-            "albumName": "和自己对话 From M.E. To Myself",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tvu0F207cps.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.21 MB"
-              },
-              {
-                "type": "320k",
-                "size": "8.02 MB"
-              },
-              {
-                "type": "flac",
-                "size": "21.93 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.21 MB"
-              },
-              "320k": {
-                "size": "8.02 MB"
-              },
-              "flac": {
-                "size": "21.93 MB"
-              }
-            },
-            "albumId": "004Tvu0F207cps",
-            "strMediaMid": "0020sxUb2vNhoQ",
-            "albumMid": "004Tvu0F207cps",
-            "id": 105393420
-          },
-          "albumName": "和自己对话 From M.E. To Myself"
-        },
-        {
-          "id": "wy_340376",
-          "title": "夜车",
-          "artist": "曾轶可",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "wy",
-          "interval": "03:11",
-          "meta": {
-            "songId": 340376,
-            "albumName": "一只猫的旅行 Forever 21",
-            "picUrl": "http://p2.music.126.net/s7Cn8bl21KY7kGiBWMdaFg==/109951163105666561.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "2.93 MB"
-              },
-              {
-                "type": "320k",
-                "size": "7.32 MB"
-              },
-              {
-                "type": "flac",
-                "size": "21.06 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "2.93 MB"
-              },
-              "320k": {
-                "size": "7.32 MB"
-              },
-              "flac": {
-                "size": "21.06 MB"
-              }
-            },
-            "albumId": 33473
-          },
-          "albumName": "一只猫的旅行 Forever 21"
-        },
-        {
-          "id": "tx_002popPm0cdIuk",
-          "title": "Wrap Me In Plastic (Spedup)",
-          "artist": "GETBO",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "02:06",
-          "meta": {
-            "songId": "527087489",
-            "albumName": "BOBO10",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000015t46M2YwJxe.jpg",
-            "albumId": "0015t46M2YwJxe",
-            "strMediaMid": "002popPm0cdIuk",
-            "id": 527087489,
-            "albumMid": "0015t46M2YwJxe",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "1.93 MB"
-              },
-              "320k": {
-                "sizeStr": "4.81 MB"
-              },
-              "flac": {
-                "sizeStr": "25.41 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "002popPm0cdIuk"
-          },
-          "albumName": "BOBO10"
-        },
-        {
-          "id": "kw_51551063",
-          "title": "อยากร้องดังดัง",
-          "artist": "Palmy",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "kw",
-          "interval": "03:56",
-          "meta": {
-            "songId": "51551063",
-            "albumName": "Palmy",
-            "picUrl": "http://img1.kwcdn.kuwo.cn/star/albumcover/500/97/10/1621903318.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.61MB"
-              },
-              {
-                "type": "320k",
-                "size": "9.03MB"
-              },
-              {
-                "type": "flac",
-                "size": "28.42MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.61MB"
-              },
-              "320k": {
-                "size": "9.03MB"
-              },
-              "flac": {
-                "size": "28.42MB"
-              }
-            },
-            "albumId": "538555"
-          },
-          "albumName": "Palmy"
-        },
-        {
-          "id": "tx_003R10oC1w6vur",
-          "title": "裹着心的光",
-          "artist": "林俊杰",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:33",
-          "meta": {
-            "songId": "003R10oC1w6vur",
-            "albumName": "裹着心的光",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004LFNMl1kvYuJ.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.17 MB"
-              },
-              {
-                "type": "320k",
-                "size": "10.42 MB"
-              },
-              {
-                "type": "flac",
-                "size": "58.24 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.17 MB"
-              },
-              "320k": {
-                "size": "10.42 MB"
-              },
-              "flac": {
-                "size": "58.24 MB"
-              }
-            },
-            "albumId": "004LFNMl1kvYuJ",
-            "strMediaMid": "000IZZ524R6Isl",
-            "albumMid": "004LFNMl1kvYuJ",
-            "id": 313271033
-          },
-          "albumName": "裹着心的光"
-        },
-        {
-          "id": "tx_000altBZ1T8KCM",
-          "title": "你啊你啊",
-          "artist": "魏如萱",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "05:24",
-          "meta": {
-            "songId": "000altBZ1T8KCM",
-            "albumName": "末路狂花",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004EKT5z1r9bUU.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.96 MB"
-              },
-              {
-                "type": "320k",
-                "size": "12.39 MB"
-              },
-              {
-                "type": "flac",
-                "size": "61.03 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.96 MB"
-              },
-              "320k": {
-                "size": "12.39 MB"
-              },
-              "flac": {
-                "size": "61.03 MB"
-              }
-            },
-            "albumId": "004EKT5z1r9bUU",
-            "strMediaMid": "002KOO0h3EmxSG",
-            "albumMid": "004EKT5z1r9bUU",
-            "id": 109188730
-          },
-          "albumName": "末路狂花"
-        },
-        {
-          "id": "tx_001NEi021azm4G",
-          "title": "慌啥子嘛",
-          "artist": "村口吴老二",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:06",
-          "meta": {
-            "songId": "001NEi021azm4G",
-            "albumName": "慌啥子嘛",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000031Sk0W2VEI37.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "2.84 MiB"
-              },
-              {
-                "type": "320k",
-                "size": "7.10 MiB"
-              },
-              {
-                "type": "flac",
-                "size": "37.72 MiB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "2.84 MiB"
-              },
-              "320k": {
-                "size": "7.10 MiB"
-              },
-              "flac": {
-                "size": "37.72 MiB"
-              }
-            },
-            "albumId": "0031Sk0W2VEI37",
-            "strMediaMid": "001NEi021azm4G",
-            "albumMid": "0031Sk0W2VEI37",
-            "id": 729868334
-          },
-          "albumName": "慌啥子嘛"
-        },
-        {
-          "id": "785444_8690EE66C374167AE45B060CB4F9D5EE",
-          "title": "Because of You",
-          "artist": "Kelly Clarkson",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "kg",
-          "interval": "03:39",
-          "meta": {
-            "songId": 785444,
-            "albumName": "因为你",
-            "picUrl": "http://imge.kugou.com/stdmusic/480/20150717/20150717111906293500.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.35 MB",
-                "hash": "8690EE66C374167AE45B060CB4F9D5EE"
-              },
-              {
-                "type": "320k",
-                "size": "8.38 MB",
-                "hash": "A8DD73DA22D625A435CAF01CC4842308"
-              },
-              {
-                "type": "flac",
-                "size": "26.39 MB",
-                "hash": "72FD7644CA2C14DF2D7C7711B0A729DE"
-              },
-              {
-                "type": "flac24bit",
-                "size": "98.45 MB",
-                "hash": "6FD3A78B280321A13BF355E66ED48C6C"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.35 MB",
-                "hash": "8690EE66C374167AE45B060CB4F9D5EE"
-              },
-              "320k": {
-                "size": "8.38 MB",
-                "hash": "A8DD73DA22D625A435CAF01CC4842308"
-              },
-              "flac": {
-                "size": "26.39 MB",
-                "hash": "72FD7644CA2C14DF2D7C7711B0A729DE"
-              },
-              "flac24bit": {
-                "size": "98.45 MB",
-                "hash": "6FD3A78B280321A13BF355E66ED48C6C"
-              }
-            },
-            "hash": "8690EE66C374167AE45B060CB4F9D5EE",
-            "albumId": "1592158"
-          },
-          "albumName": "因为你"
-        },
-        {
-          "id": "tx_001vsrTz3T07CY",
-          "title": "月亮之矢",
-          "artist": "孤矢、虞娱",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:54",
-          "meta": {
-            "songId": "001vsrTz3T07CY",
-            "albumName": "来次度喂",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000R2o7m1VetTi.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.58 MB"
-              },
-              {
-                "type": "320k",
-                "size": "8.94 MB"
-              },
-              {
-                "type": "flac",
-                "size": "25.34 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.58 MB"
-              },
-              "320k": {
-                "size": "8.94 MB"
-              },
-              "flac": {
-                "size": "25.34 MB"
-              }
-            },
-            "albumId": "000R2o7m1VetTi",
-            "strMediaMid": "000M0Gfa3T9WKA",
-            "albumMid": "000R2o7m1VetTi",
-            "id": 212675141
-          },
-          "albumName": "来次度喂"
-        },
-        {
-          "id": "tx_000DwlYJ09mLoO",
-          "title": "哪里都是你",
-          "artist": "队长",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:42",
-          "meta": {
-            "songId": "000DwlYJ09mLoO",
-            "albumName": "哪里都是你",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Vwygr4Y8BPi.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.40 MB"
-              },
-              {
-                "type": "320k",
-                "size": "8.50 MB"
-              },
-              {
-                "type": "flac",
-                "size": "23.56 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.40 MB"
-              },
-              "320k": {
-                "size": "8.50 MB"
-              },
-              "flac": {
-                "size": "23.56 MB"
-              }
-            },
-            "albumId": "000Vwygr4Y8BPi",
-            "strMediaMid": "003bFUaM0zmS7U",
-            "albumMid": "000Vwygr4Y8BPi",
-            "id": 229103825
-          },
-          "albumName": "哪里都是你"
-        },
-        {
-          "id": "tx_002SB7Aa1k4dhw",
-          "title": "Bleeding Love",
-          "artist": "Ni/Co",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "02:36",
-          "meta": {
-            "songId": "127368825",
-            "albumName": "Bleeding Love",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Zwnnu2u3WIH.jpg",
-            "albumId": "004Zwnnu2u3WIH",
-            "strMediaMid": "0005uUZi2XvjnU",
-            "id": 127368825,
-            "albumMid": "004Zwnnu2u3WIH",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "2.39 MB"
-              },
-              "320k": {
-                "sizeStr": "5.97 MB"
-              },
-              "flac": {
-                "sizeStr": "13.96 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "002SB7Aa1k4dhw"
-          },
-          "albumName": "Bleeding Love"
-        },
-        {
-          "id": "tx_002K4xqW4A7m7q",
-          "title": "不为谁而作的歌",
-          "artist": "林俊杰",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:25",
-          "meta": {
-            "songId": "002K4xqW4A7m7q",
-            "albumName": "不为谁而作的歌",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003nbc0602Tgfx.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.06 MiB"
-              },
-              {
-                "type": "320k",
-                "size": "10.14 MiB"
-              },
-              {
-                "type": "flac",
-                "size": "29.96 MiB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.06 MiB"
-              },
-              "320k": {
-                "size": "10.14 MiB"
-              },
-              "flac": {
-                "size": "29.96 MiB"
-              }
-            },
-            "albumId": "003nbc0602Tgfx",
-            "strMediaMid": "003AOmTK0pL181",
-            "albumMid": "003nbc0602Tgfx",
-            "id": 105095766
-          },
-          "albumName": "不为谁而作的歌"
-        },
-        {
-          "id": "tx_004aJoYT3ia7al",
-          "title": "Letting Go",
-          "artist": "蔡健雅",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "04:23",
-          "meta": {
-            "songId": "004aJoYT3ia7al",
-            "albumName": "说到爱",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001aC9dM35U6KB.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.02 MB"
-              },
-              {
-                "type": "320k",
-                "size": "10.05 MB"
-              },
-              {
-                "type": "flac",
-                "size": "29.49 MB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.02 MB"
-              },
-              "320k": {
-                "size": "10.05 MB"
-              },
-              "flac": {
-                "size": "29.49 MB"
-              }
-            },
-            "albumId": "001aC9dM35U6KB",
-            "strMediaMid": "003BjBI80c1f6f",
-            "albumMid": "001aC9dM35U6KB",
-            "id": 1030353
-          },
-          "albumName": "说到爱"
-        },
-        {
-          "id": "tx_0007fIrR1CEozo",
-          "title": "i walk this earth all by myself (Explicit)",
-          "artist": "EKKSTACY",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "02:25",
-          "meta": {
-            "songId": "297618927",
-            "albumName": "i walk this earth all by myself (Explicit)",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001VagFo0usQZR.jpg",
-            "albumId": "001VagFo0usQZR",
-            "strMediaMid": "0007fIrR1CEozo",
-            "id": 297618927,
-            "albumMid": "001VagFo0usQZR",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "2.22 MB"
-              },
-              "320k": {
-                "sizeStr": "5.56 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "0007fIrR1CEozo"
-          },
-          "albumName": "i walk this earth all by myself (Explicit)"
-        },
-        {
-          "id": "tx_000GgwQs1OteFL",
-          "title": "21",
-          "artist": "Gracie Abrams",
-          "addedAt": "2026-11-27T14:50:34.664Z",
-          "source": "tx",
-          "interval": "03:05",
-          "meta": {
-            "songId": "254228564",
-            "albumName": "21",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001hdYeu3wKHOz.jpg",
-            "albumId": "001hdYeu3wKHOz",
-            "strMediaMid": "000VTep430XSjn",
-            "id": 254228564,
-            "albumMid": "001hdYeu3wKHOz",
-            "source": "tx",
-            "qualitys": {
-              "128k": {
-                "sizeStr": "2.83 MB"
-              },
-              "320k": {
-                "sizeStr": "7.07 MB"
-              },
-              "flac": {
-                "sizeStr": "18.56 MB"
-              }
-            },
-            "createTime": 0,
-            "posTime": 0,
-            "updateTime": 0,
-            "songmid": "000GgwQs1OteFL"
-          },
-          "albumName": "21"
-        }
-      ]
-    },
     {
       "id": "ux766yioed",
       "name": "云溪-英文",
@@ -4538,47 +3315,223 @@
       "updatedAt": "2026-11-18T05:22:47.904Z",
       "tracks": [
         {
-          "id": "tx_002XoASf2UVcBa",
-          "title": "零距离的思念 (Vine)",
-          "artist": "vine",
+          "id": "tx_000fCzhV29mdvP",
+          "title": "下雨天",
+          "artist": "南拳妈妈",
           "addedAt": "2026-11-18T05:22:47.904Z",
           "source": "tx",
-          "interval": "02:46",
+          "interval": "04:13",
           "meta": {
-            "songId": "002XoASf2UVcBa",
-            "albumName": "零距离的思念 (Vine)",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ptMjq2KyFOG.jpg",
+            "songId": "000fCzhV29mdvP",
+            "albumName": "优の良曲 南搞小孩",
+            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001nd5rE0UOHo5.jpg",
             "qualitys": [
               {
                 "type": "128k",
-                "size": "2.54 MiB"
+                "size": "3.86 MiB"
               },
               {
                 "type": "320k",
-                "size": "6.35 MiB"
+                "size": "9.66 MiB"
               },
               {
                 "type": "flac",
-                "size": "8.21 MiB"
+                "size": "27.40 MiB"
               }
             ],
             "_qualitys": {
               "128k": {
-                "size": "2.54 MiB"
+                "size": "3.86 MiB"
               },
               "320k": {
-                "size": "6.35 MiB"
+                "size": "9.66 MiB"
               },
               "flac": {
-                "size": "8.21 MiB"
+                "size": "27.40 MiB"
               }
             },
-            "albumId": "002ptMjq2KyFOG",
-            "strMediaMid": "002XoASf2UVcBa",
-            "albumMid": "002ptMjq2KyFOG",
-            "id": 574670987
+            "albumId": "001nd5rE0UOHo5",
+            "strMediaMid": "001JQxQr1uHmd6",
+            "albumMid": "001nd5rE0UOHo5",
+            "id": 102697748
           },
-          "albumName": "零距离的思念 (Vine)"
+          "albumName": "优の良曲 南搞小孩"
+        },
+        {
+          "id": "wy_1808492017",
+          "title": "错位时空",
+          "artist": "艾辰",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
+          "interval": "03:23",
+          "meta": {
+            "songId": 1808492017,
+            "albumName": "错位时空",
+            "picUrl": "http://p1.music.126.net/8C0lwLE88j9ZwLyPQ9a4FA==/109951165595770076.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.11 MiB"
+              },
+              {
+                "type": "320k",
+                "size": "7.78 MiB"
+              },
+              {
+                "type": "flac",
+                "size": "23.22 MiB"
+              },
+              {
+                "type": "flac24bit",
+                "size": "41.92 MiB"
+              }
+            ],
+            "_qualitys": {
+              "flac24bit": {
+                "size": "41.92 MiB"
+              },
+              "flac": {
+                "size": "23.22 MiB"
+              },
+              "320k": {
+                "size": "7.78 MiB"
+              },
+              "128k": {
+                "size": "3.11 MiB"
+              }
+            },
+            "albumId": 121076375
+          },
+          "albumName": "错位时空"
+        },
+        {
+          "id": "tx_001J4FTi3A2UH8",
+          "title": "你就不要想起我",
+          "artist": "田馥甄",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
+          "interval": "04:41",
+          "meta": {
+            "songId": "001J4FTi3A2UH8",
+            "albumName": "渺小",
+            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001RIii71KURpF.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "4.30 MiB"
+              },
+              {
+                "type": "320k",
+                "size": "10.76 MiB"
+              },
+              {
+                "type": "flac",
+                "size": "54.58 MiB"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "4.30 MiB"
+              },
+              "320k": {
+                "size": "10.76 MiB"
+              },
+              "flac": {
+                "size": "54.58 MiB"
+              }
+            },
+            "albumId": "001RIii71KURpF",
+            "strMediaMid": "004KdxqB1egXM1",
+            "albumMid": "001RIii71KURpF",
+            "id": 5079006
+          },
+          "albumName": "渺小"
+        },
+        {
+          "id": "tx_003gUMnj3mMwLZ",
+          "title": "我还想她",
+          "artist": "林俊杰",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
+          "interval": "04:07",
+          "meta": {
+            "songId": "003gUMnj3mMwLZ",
+            "albumName": "JJ陆",
+            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.78 MiB"
+              },
+              {
+                "type": "320k",
+                "size": "9.44 MiB"
+              },
+              {
+                "type": "flac",
+                "size": "29.56 MiB"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "3.78 MiB"
+              },
+              "320k": {
+                "size": "9.44 MiB"
+              },
+              "flac": {
+                "size": "29.56 MiB"
+              }
+            },
+            "albumId": "002g6zv02X7SNi",
+            "strMediaMid": "002XfMqZ1A2VNQ",
+            "albumMid": "002g6zv02X7SNi",
+            "id": 447260
+          },
+          "albumName": "JJ陆"
+        },
+        {
+          "id": "tx_000yg6pd41Ysc5",
+          "title": "一眼万年",
+          "artist": "林俊杰",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
+          "interval": "04:18",
+          "meta": {
+            "songId": "000yg6pd41Ysc5",
+            "albumName": "她说 概念自选辑",
+            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TuW8h0AH2n4.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.94 MiB"
+              },
+              {
+                "type": "320k",
+                "size": "9.85 MiB"
+              },
+              {
+                "type": "flac",
+                "size": "28.76 MiB"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "3.94 MiB"
+              },
+              "320k": {
+                "size": "9.85 MiB"
+              },
+              "flac": {
+                "size": "28.76 MiB"
+              }
+            },
+            "albumId": "000TuW8h0AH2n4",
+            "strMediaMid": "002Leq512vuozp",
+            "albumMid": "000TuW8h0AH2n4",
+            "id": 764256
+          },
+          "albumName": "她说 概念自选辑"
         },
         {
           "id": "kw_667686600",
@@ -4910,49 +3863,6 @@
             "id": 544759489
           },
           "albumName": "别让我放不下 (纯音版)"
-        },
-        {
-          "id": "tx_004axiFF0pLYmO",
-          "title": "入戏太深",
-          "artist": "马旭东",
-          "addedAt": "2026-11-18T05:22:47.904Z",
-          "source": "tx",
-          "interval": "03:48",
-          "meta": {
-            "songId": "004axiFF0pLYmO",
-            "albumName": "苍白",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003iLv4M4QxxX7.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.48 MiB"
-              },
-              {
-                "type": "320k",
-                "size": "8.70 MiB"
-              },
-              {
-                "type": "flac",
-                "size": "24.46 MiB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.48 MiB"
-              },
-              "320k": {
-                "size": "8.70 MiB"
-              },
-              "flac": {
-                "size": "24.46 MiB"
-              }
-            },
-            "albumId": "003iLv4M4QxxX7",
-            "strMediaMid": "003826Ht1jvlR7",
-            "albumMid": "003iLv4M4QxxX7",
-            "id": 5114766
-          },
-          "albumName": "苍白"
         },
         {
           "id": "tx_002miT7m27YYe9",
