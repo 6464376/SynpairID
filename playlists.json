@@ -1,7 +1,7 @@
 {
   "format": "music-playlists",
-  "version": 1,
-  "updatedAt": "2026-12-21T07:36:16.934Z",
+  "version": 2,
+  "updatedAt": "2026-12-21T07:44:55.087Z",
   "playlists": [
     {
       "id": "userlist_1793149345905",
@@ -10560,6 +10560,62 @@
             "source": "tx"
           },
           "albumName": "听！我们的歌"
+        },
+        {
+          "id": "273409_AEFFBB9A2CFAB59E8E1257E58CD21F22",
+          "title": "我还想她",
+          "artist": "林俊杰",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kg",
+          "interval": "04:07",
+          "meta": {
+            "songId": 273409,
+            "albumName": "JJ陆",
+            "picUrl": null,
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.78 MiB",
+                "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22"
+              },
+              {
+                "type": "320k",
+                "size": "9.44 MiB",
+                "hash": "E149ACB3D9E699B34283F93F03166248"
+              },
+              {
+                "type": "flac",
+                "size": "29.56 MiB",
+                "hash": "50EE4821B1584DEF81491B7C4092A03B"
+              },
+              {
+                "type": "flac24bit",
+                "size": "30.40 MiB",
+                "hash": "8CC90DFF7608A5CC1D0D1D393381D949"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "3.78 MiB",
+                "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22"
+              },
+              "320k": {
+                "size": "9.44 MiB",
+                "hash": "E149ACB3D9E699B34283F93F03166248"
+              },
+              "flac": {
+                "size": "29.56 MiB",
+                "hash": "50EE4821B1584DEF81491B7C4092A03B"
+              },
+              "flac24bit": {
+                "size": "30.40 MiB",
+                "hash": "8CC90DFF7608A5CC1D0D1D393381D949"
+              }
+            },
+            "albumId": "963179",
+            "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22"
+          },
+          "albumName": "JJ陆"
         }
       ]
     },
@@ -10882,6 +10938,62 @@
             "source": "tx"
           },
           "albumName": "一路生花"
+        },
+        {
+          "id": "273409_AEFFBB9A2CFAB59E8E1257E58CD21F22",
+          "title": "我还想她",
+          "artist": "林俊杰",
+          "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "kg",
+          "interval": "04:07",
+          "meta": {
+            "songId": 273409,
+            "albumName": "JJ陆",
+            "picUrl": null,
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.78 MiB",
+                "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22"
+              },
+              {
+                "type": "320k",
+                "size": "9.44 MiB",
+                "hash": "E149ACB3D9E699B34283F93F03166248"
+              },
+              {
+                "type": "flac",
+                "size": "29.56 MiB",
+                "hash": "50EE4821B1584DEF81491B7C4092A03B"
+              },
+              {
+                "type": "flac24bit",
+                "size": "30.40 MiB",
+                "hash": "8CC90DFF7608A5CC1D0D1D393381D949"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "3.78 MiB",
+                "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22"
+              },
+              "320k": {
+                "size": "9.44 MiB",
+                "hash": "E149ACB3D9E699B34283F93F03166248"
+              },
+              "flac": {
+                "size": "29.56 MiB",
+                "hash": "50EE4821B1584DEF81491B7C4092A03B"
+              },
+              "flac24bit": {
+                "size": "30.40 MiB",
+                "hash": "8CC90DFF7608A5CC1D0D1D393381D949"
+              }
+            },
+            "albumId": "963179",
+            "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22"
+          },
+          "albumName": "JJ陆"
         }
       ]
     },
