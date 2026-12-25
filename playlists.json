@@ -1,7 +1,7 @@
 {
   "format": "music-playlists",
   "version": 1,
-  "updatedAt": "2026-12-25T07:29:53.769Z",
+  "updatedAt": "2026-12-25T07:31:00.223Z",
   "playlists": [
     {
       "id": "userlist_1797783907725",
@@ -63,7 +63,7 @@
             "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22",
             "source": "kg",
             "updateTime": 1797839260940,
-            "musicId": 273409
+            "songmid": 273409
           },
           "albumName": "JJ陆"
         },
@@ -72,6 +72,7 @@
           "title": "你曾是少年",
           "artist": "S.H.E",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "04:26",
           "meta": {
             "songId": "000yIGC14RGJ0I",
@@ -105,8 +106,7 @@
             "albumId": "004czGdq3MzC1l",
             "strMediaMid": "002sq6yh0T10AR",
             "albumMid": "004czGdq3MzC1l",
-            "id": 102426570,
-            "musicId": "000yIGC14RGJ0I"
+            "id": 102426570
           },
           "albumName": "你曾是少年"
         },
@@ -115,6 +115,7 @@
           "title": "明天，你好",
           "artist": "牛奶咖啡",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "04:31",
           "meta": {
             "songId": "002OrhQA0bNYFg",
@@ -148,8 +149,7 @@
             "albumId": "003K4mFV3B9UfM",
             "strMediaMid": "002d8m6H38zTx9",
             "albumMid": "003K4mFV3B9UfM",
-            "id": 7109361,
-            "musicId": "002OrhQA0bNYFg"
+            "id": 7109361
           },
           "albumName": "Lost & Found去寻找"
         },
@@ -158,6 +158,7 @@
           "title": "星辰大海",
           "artist": "黄霄雲",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "03:27",
           "meta": {
             "songId": "002LNOds0rYvpK",
@@ -191,8 +192,7 @@
             "albumId": "000HJKHt4gHLtA",
             "strMediaMid": "002g4aUJ413EQB",
             "albumMid": "000HJKHt4gHLtA",
-            "id": 293695482,
-            "musicId": "002LNOds0rYvpK"
+            "id": 293695482
           },
           "albumName": "星辰大海"
         },
@@ -201,6 +201,7 @@
           "title": "Dream It Possible",
           "artist": "Delacey",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "03:24",
           "meta": {
             "songId": "004OU61t2MDxaO",
@@ -234,8 +235,7 @@
             "albumId": "0009CVRZ12EMIE",
             "strMediaMid": "000rRPzA4So941",
             "albumMid": "0009CVRZ12EMIE",
-            "id": 104111402,
-            "musicId": "004OU61t2MDxaO"
+            "id": 104111402
           },
           "albumName": "Dream It Possible"
         },
@@ -244,6 +244,7 @@
           "title": "夜空中最亮的星",
           "artist": "逃跑计划",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "04:12",
           "meta": {
             "songId": "001NmPTG1fVsUw",
@@ -277,8 +278,7 @@
             "albumId": "000wr4zc1gls3e",
             "strMediaMid": "002UGGO24REKn0",
             "albumMid": "000wr4zc1gls3e",
-            "id": 5408217,
-            "musicId": "001NmPTG1fVsUw"
+            "id": 5408217
           },
           "albumName": "世界"
         },
@@ -287,6 +287,7 @@
           "title": "淋雨一直走",
           "artist": "张韶涵",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "03:24",
           "meta": {
             "songId": "000jgeta4Havfd",
@@ -320,8 +321,7 @@
             "albumId": "004NbEqF406qjd",
             "strMediaMid": "004XaH2m0DnA1U",
             "albumMid": "004NbEqF406qjd",
-            "id": 4830917,
-            "musicId": "000jgeta4Havfd"
+            "id": 4830917
           },
           "albumName": "有形的翅膀"
         },
@@ -330,6 +330,7 @@
           "title": "一路生花",
           "artist": "温奕心",
           "addedAt": "2026-12-20T16:25:07.725Z",
+          "source": "tx",
           "interval": "04:16",
           "meta": {
             "songId": "004AxmlM3YihD2",
@@ -363,8 +364,7 @@
             "albumId": "001MyK3Y47zLur",
             "strMediaMid": "001y6GqB07XIjq",
             "albumMid": "001MyK3Y47zLur",
-            "id": 294095266,
-            "musicId": "004AxmlM3YihD2"
+            "id": 294095266
           },
           "albumName": "一路生花"
         }
@@ -402,7 +402,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "21274655"
+            "songmid": "21274655"
           },
           "albumName": "Nana"
         },
@@ -436,7 +436,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004L4JRX3aVLd6"
+            "songmid": "004L4JRX3aVLd6"
           },
           "albumName": "INFJ Breath"
         },
@@ -470,7 +470,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002Jj3at1u52e0"
+            "songmid": "002Jj3at1u52e0"
           },
           "albumName": "Dusk Till Dawn"
         },
@@ -504,7 +504,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000IvjwO1NYczE"
+            "songmid": "000IvjwO1NYczE"
           },
           "albumName": "Lukas Graham"
         },
@@ -538,7 +538,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "2065868022"
+            "songmid": "2065868022"
           },
           "albumName": "Things You Said"
         },
@@ -569,7 +569,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "3956911"
+            "songmid": "3956911"
           },
           "albumName": "Twilight"
         },
@@ -600,7 +600,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "2695458941"
+            "songmid": "2695458941"
           },
           "albumName": "Montagem Nada Tropica"
         },
@@ -631,7 +631,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "28977745"
+            "songmid": "28977745"
           },
           "albumName": "My Everything (Deluxe Version)"
         },
@@ -662,7 +662,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "2051548110"
+            "songmid": "2051548110"
           },
           "albumName": "Nothin' on Me"
         },
@@ -701,7 +701,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "25050056"
+            "songmid": "25050056"
           },
           "albumName": "裂纹"
         },
@@ -736,7 +736,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "83383250"
+            "songmid": "83383250"
           },
           "albumName": "现在跟我联系吧"
         },
@@ -770,7 +770,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003vwnDO1IQELe"
+            "songmid": "003vwnDO1IQELe"
           },
           "albumName": "Xin Đừng Nhấc Máy (Remix)"
         },
@@ -801,7 +801,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "29966565"
+            "songmid": "29966565"
           },
           "albumName": "Love Me Like You Do (From \"Fifty Shades of Grey\")"
         },
@@ -835,7 +835,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "00385oGC04hc0D"
+            "songmid": "00385oGC04hc0D"
           },
           "albumName": "dont smile at me"
         },
@@ -869,7 +869,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "00100C6W12WCLL"
+            "songmid": "00100C6W12WCLL"
           },
           "albumName": "seen 11:23 pm"
         },
@@ -903,7 +903,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000scVuH3iFzX1"
+            "songmid": "000scVuH3iFzX1"
           },
           "albumName": "-R-"
         },
@@ -937,7 +937,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002UtTB51BDgP7"
+            "songmid": "002UtTB51BDgP7"
           },
           "albumName": "Kindred Spirits"
         },
@@ -971,7 +971,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000ycEEA3dM6LQ"
+            "songmid": "000ycEEA3dM6LQ"
           },
           "albumName": "Memories"
         },
@@ -1005,7 +1005,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000GgwQs1OteFL"
+            "songmid": "000GgwQs1OteFL"
           },
           "albumName": "21"
         },
@@ -1039,7 +1039,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001Tz68U2L8Xx7"
+            "songmid": "001Tz68U2L8Xx7"
           },
           "albumName": "Justice (中国豪华特别版)"
         },
@@ -1073,7 +1073,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000oj55D2tU7nT"
+            "songmid": "000oj55D2tU7nT"
           },
           "albumName": "Encore"
         },
@@ -1107,7 +1107,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004ewwlC2ertsX"
+            "songmid": "004ewwlC2ertsX"
           },
           "albumName": "Running Up That Hill"
         },
@@ -1141,7 +1141,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001gip3A1SpQc2"
+            "songmid": "001gip3A1SpQc2"
           },
           "albumName": "Git Fresh"
         },
@@ -1175,7 +1175,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003KJR1N2LNu5x"
+            "songmid": "003KJR1N2LNu5x"
           },
           "albumName": "Attention"
         },
@@ -1209,7 +1209,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003goMP61RK1mV"
+            "songmid": "003goMP61RK1mV"
           },
           "albumName": "Shock Value"
         },
@@ -1243,7 +1243,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001nbBvC2Lw6cA"
+            "songmid": "001nbBvC2Lw6cA"
           },
           "albumName": "Who You Are Is Not Enough"
         },
@@ -1277,7 +1277,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003aZG8l2AI2Ne"
+            "songmid": "003aZG8l2AI2Ne"
           },
           "albumName": "Love Is Gone (Acoustic)"
         },
@@ -1311,7 +1311,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "00352DtG4awfzg"
+            "songmid": "00352DtG4awfzg"
           },
           "albumName": "Hall of Fame"
         },
@@ -1345,7 +1345,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004XmEU34JmaNC"
+            "songmid": "004XmEU34JmaNC"
           },
           "albumName": "BABYDOLL (Explicit)"
         },
@@ -1379,7 +1379,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002SB7Aa1k4dhw"
+            "songmid": "002SB7Aa1k4dhw"
           },
           "albumName": "Bleeding Love"
         },
@@ -1413,7 +1413,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002c6ysE0cxW8K"
+            "songmid": "002c6ysE0cxW8K"
           },
           "albumName": "Seasons"
         },
@@ -1447,7 +1447,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000GOFRN3iw69l"
+            "songmid": "000GOFRN3iw69l"
           },
           "albumName": "222 (Explicit)"
         },
@@ -1478,7 +1478,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0007fIrR1CEozo"
+            "songmid": "0007fIrR1CEozo"
           },
           "albumName": "i walk this earth all by myself (Explicit)"
         },
@@ -1509,7 +1509,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004DAuTp2dXb2q"
+            "songmid": "004DAuTp2dXb2q"
           },
           "albumName": "Drowning"
         },
@@ -1543,7 +1543,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002rmVLy0OV2vp"
+            "songmid": "002rmVLy0OV2vp"
           },
           "albumName": "Here's Your Perfect"
         },
@@ -1577,7 +1577,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0021xXn50Yc7nw"
+            "songmid": "0021xXn50Yc7nw"
           },
           "albumName": "Turn The Page"
         },
@@ -1611,7 +1611,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002XvJwL2PDDz6"
+            "songmid": "002XvJwL2PDDz6"
           },
           "albumName": "I'll Be There"
         },
@@ -1645,7 +1645,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003TB1qd4Gnbuu"
+            "songmid": "003TB1qd4Gnbuu"
           },
           "albumName": "Not Going Under"
         },
@@ -1679,7 +1679,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001nvXbO1avkHt"
+            "songmid": "001nvXbO1avkHt"
           },
           "albumName": "Waves In The Moonlight"
         },
@@ -1713,7 +1713,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000qBcSz47ffPr"
+            "songmid": "000qBcSz47ffPr"
           },
           "albumName": "A Thousand Years"
         },
@@ -1747,7 +1747,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002JenUX4XsYtq"
+            "songmid": "002JenUX4XsYtq"
           },
           "albumName": "Like I Do"
         },
@@ -1781,7 +1781,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0045X0QY160D30"
+            "songmid": "0045X0QY160D30"
           },
           "albumName": "Perception"
         },
@@ -1815,7 +1815,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002kWRCj44i69W"
+            "songmid": "002kWRCj44i69W"
           },
           "albumName": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)"
         },
@@ -1849,7 +1849,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001kqz5b1djDEi"
+            "songmid": "001kqz5b1djDEi"
           },
           "albumName": "BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\""
         },
@@ -1883,7 +1883,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003Pw8y72W4klC"
+            "songmid": "003Pw8y72W4klC"
           },
           "albumName": "Clues"
         },
@@ -1917,7 +1917,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003jy51D16HbuD"
+            "songmid": "003jy51D16HbuD"
           },
           "albumName": "Feeling For My Life"
         },
@@ -1951,7 +1951,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002w3m9J29T5Gh"
+            "songmid": "002w3m9J29T5Gh"
           },
           "albumName": "Closure"
         },
@@ -1985,7 +1985,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001s1dS72Zy2vv"
+            "songmid": "001s1dS72Zy2vv"
           },
           "albumName": "Dehors (Slowed Down, Reverb)"
         },
@@ -2019,7 +2019,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000VNChw3dE5tN"
+            "songmid": "000VNChw3dE5tN"
           },
           "albumName": "3 Strikes"
         },
@@ -2053,7 +2053,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000WdUWo1p4MAt"
+            "songmid": "000WdUWo1p4MAt"
           },
           "albumName": "Psycho, Pt. 2 (Explicit)"
         },
@@ -2087,7 +2087,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0049IjmN1QqEWr"
+            "songmid": "0049IjmN1QqEWr"
           },
           "albumName": "Ginadoll"
         },
@@ -2121,7 +2121,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000IpnIU2r4MTS"
+            "songmid": "000IpnIU2r4MTS"
           },
           "albumName": "Shades of Purple"
         },
@@ -2152,7 +2152,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003vLLvZ3uz6X5"
+            "songmid": "003vLLvZ3uz6X5"
           },
           "albumName": "SONGS THAT WE WROTE"
         },
@@ -2186,7 +2186,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003CYISU04ZauR"
+            "songmid": "003CYISU04ZauR"
           },
           "albumName": "Calling My Phone (Explicit)"
         },
@@ -2220,7 +2220,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004KM1A03NOQfV"
+            "songmid": "004KM1A03NOQfV"
           },
           "albumName": "emails i can't send (Explicit)"
         },
@@ -2254,7 +2254,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "00472drk2HXHK9"
+            "songmid": "00472drk2HXHK9"
           },
           "albumName": "Espresso (Explicit)"
         },
@@ -2285,7 +2285,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000zXTmo2gQgxS"
+            "songmid": "000zXTmo2gQgxS"
           },
           "albumName": "In Your Eyes (Original Motion Picture Soundtrack)"
         },
@@ -2319,7 +2319,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002popPm0cdIuk"
+            "songmid": "002popPm0cdIuk"
           },
           "albumName": "BOBO10"
         },
@@ -2350,7 +2350,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0006aN4s3LvHlV"
+            "songmid": "0006aN4s3LvHlV"
           },
           "albumName": "Why Would I Ever"
         },
@@ -2384,7 +2384,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003uNk7n3Fpu7R"
+            "songmid": "003uNk7n3Fpu7R"
           },
           "albumName": "Nine Track Mind"
         },
@@ -2418,7 +2418,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001x8dZe24DpiD"
+            "songmid": "001x8dZe24DpiD"
           },
           "albumName": "Nellyville (Explicit)"
         },
@@ -2452,7 +2452,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002n4L4m0pTmqR"
+            "songmid": "002n4L4m0pTmqR"
           },
           "albumName": "Neptune (Explicit)"
         },
@@ -2486,7 +2486,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000yVT9t05ZGRt"
+            "songmid": "000yVT9t05ZGRt"
           },
           "albumName": "Call Me Maybe"
         },
@@ -2520,7 +2520,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002JHPWO1FdCVQ"
+            "songmid": "002JHPWO1FdCVQ"
           },
           "albumName": "Payphone"
         },
@@ -2554,7 +2554,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002kbM1O3XAhnk"
+            "songmid": "002kbM1O3XAhnk"
           },
           "albumName": "SOLO"
         },
@@ -2588,7 +2588,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001Vmfb23BTQXG"
+            "songmid": "001Vmfb23BTQXG"
           },
           "albumName": "Die With A Smile"
         },
@@ -2622,7 +2622,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "000RhH6l0YhBcF"
+            "songmid": "000RhH6l0YhBcF"
           },
           "albumName": "Monstercat Instinct Vol. 2"
         },
@@ -2656,7 +2656,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002NkERn2LNVI4"
+            "songmid": "002NkERn2LNVI4"
           },
           "albumName": "Faded"
         },
@@ -2690,7 +2690,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002rZws71mnykf"
+            "songmid": "002rZws71mnykf"
           },
           "albumName": "What Makes You Beautiful"
         },
@@ -2724,7 +2724,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001IDfY80cZ2UH"
+            "songmid": "001IDfY80cZ2UH"
           },
           "albumName": "Run Free"
         },
@@ -2758,7 +2758,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004OU61t2MDxaO"
+            "songmid": "004OU61t2MDxaO"
           },
           "albumName": "Dream It Possible"
         },
@@ -2792,7 +2792,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "00337P762Jmbkc"
+            "songmid": "00337P762Jmbkc"
           },
           "albumName": "Shadow of the Sun"
         },
@@ -2823,7 +2823,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003Pv8iX2gc8mY"
+            "songmid": "003Pv8iX2gc8mY"
           },
           "albumName": "REYNARD SILVA"
         },
@@ -2857,7 +2857,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002L6tbx3pk0WC"
+            "songmid": "002L6tbx3pk0WC"
           },
           "albumName": "This Is What You Came For"
         },
@@ -2891,7 +2891,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004PgwF51nVObL"
+            "songmid": "004PgwF51nVObL"
           },
           "albumName": "Nine Track Mind"
         },
@@ -2925,7 +2925,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002PtoH04KOk2P"
+            "songmid": "002PtoH04KOk2P"
           },
           "albumName": "WONDER Tourism"
         },
@@ -2959,7 +2959,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001lRZ0z3XBRIj"
+            "songmid": "001lRZ0z3XBRIj"
           },
           "albumName": "Wake"
         },
@@ -2993,7 +2993,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0017voRA3bUQjZ"
+            "songmid": "0017voRA3bUQjZ"
           },
           "albumName": "Superficial (Explicit)"
         },
@@ -3027,7 +3027,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003hxfWx21PwlJ"
+            "songmid": "003hxfWx21PwlJ"
           },
           "albumName": "Daniel Powter"
         },
@@ -3061,7 +3061,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001r6DRi0gZlLt"
+            "songmid": "001r6DRi0gZlLt"
           },
           "albumName": "With You (Ngẫu Hứng)"
         },
@@ -3095,7 +3095,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0026n3hF3bJsj6"
+            "songmid": "0026n3hF3bJsj6"
           },
           "albumName": "÷ (Deluxe)"
         },
@@ -3126,7 +3126,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003wOev04RJELP"
+            "songmid": "003wOev04RJELP"
           },
           "albumName": "Covergirl"
         },
@@ -3160,7 +3160,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003uVjet27qfDn"
+            "songmid": "003uVjet27qfDn"
           },
           "albumName": "Sweet but Psycho"
         },
@@ -3194,7 +3194,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0026hpzS3nwh59"
+            "songmid": "0026hpzS3nwh59"
           },
           "albumName": "Recovery (Explicit)"
         },
@@ -3228,7 +3228,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003XFhZF1yG7jD"
+            "songmid": "003XFhZF1yG7jD"
           },
           "albumName": "Wolves"
         },
@@ -3262,7 +3262,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004UioFS3Akr0h"
+            "songmid": "004UioFS3Akr0h"
           },
           "albumName": "Catch My Breath"
         },
@@ -3296,7 +3296,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003F1P942q4lEs"
+            "songmid": "003F1P942q4lEs"
           },
           "albumName": "Native"
         },
@@ -3330,7 +3330,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004anWbm2S4qaq"
+            "songmid": "004anWbm2S4qaq"
           },
           "albumName": "Good Time"
         },
@@ -3364,7 +3364,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001lJV4m0ADchq"
+            "songmid": "001lJV4m0ADchq"
           },
           "albumName": "By Your Side"
         },
@@ -3398,7 +3398,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003A30AL4PmrMx"
+            "songmid": "003A30AL4PmrMx"
           },
           "albumName": "Rather Be"
         },
@@ -3432,7 +3432,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0032bsum4BkVom"
+            "songmid": "0032bsum4BkVom"
           },
           "albumName": "Motion (Explicit)"
         },
@@ -3466,7 +3466,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "0012nFaQ1YGenK"
+            "songmid": "0012nFaQ1YGenK"
           },
           "albumName": "Stronger (Deluxe Version)"
         },
@@ -3500,7 +3500,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "001hsrZP2gu1sf"
+            "songmid": "001hsrZP2gu1sf"
           },
           "albumName": "Temple"
         },
@@ -3534,7 +3534,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003AcnTB2srtFk"
+            "songmid": "003AcnTB2srtFk"
           },
           "albumName": "Best I Never Had"
         },
@@ -3568,7 +3568,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "003cgvUi1axThX"
+            "songmid": "003cgvUi1axThX"
           },
           "albumName": "This Is Acting"
         },
@@ -3602,7 +3602,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004SfKc53kD3T7"
+            "songmid": "004SfKc53kD3T7"
           },
           "albumName": "As Long As You Love Me"
         },
@@ -3636,7 +3636,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "002Zavk91EqZvG"
+            "songmid": "002Zavk91EqZvG"
           },
           "albumName": "Red Pill Blues (Deluxe)"
         },
@@ -3670,7 +3670,7 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "musicId": "004GK4aP4TGbbG"
+            "songmid": "004GK4aP4TGbbG"
           },
           "albumName": "Fearless (Platinum Edition)"
         }
@@ -3681,6 +3681,96 @@
       "name": "云溪",
       "updatedAt": "2026-11-18T05:22:47.904Z",
       "tracks": [
+        {
+          "id": "150329_190E45E9416E20181FBD0FA6CDD27D03",
+          "title": "泪桥",
+          "artist": "伍佰 & China Blue",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kg",
+          "interval": "03:45",
+          "meta": {
+            "songId": 150329,
+            "albumName": "泪桥",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20250221/20250221180726507194.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.44 MiB",
+                "hash": "190E45E9416E20181FBD0FA6CDD27D03"
+              },
+              {
+                "type": "320k",
+                "size": "8.59 MiB",
+                "hash": "E9800BF53C38B17A5AC4806923A7301F"
+              },
+              {
+                "type": "flac",
+                "size": "25.11 MiB",
+                "hash": "6B8F6F7E492802C951F61A32B3D3596A"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "3.44 MiB",
+                "hash": "190E45E9416E20181FBD0FA6CDD27D03"
+              },
+              "320k": {
+                "size": "8.59 MiB",
+                "hash": "E9800BF53C38B17A5AC4806923A7301F"
+              },
+              "flac": {
+                "size": "25.11 MiB",
+                "hash": "6B8F6F7E492802C951F61A32B3D3596A"
+              }
+            },
+            "albumId": "960266",
+            "hash": "190E45E9416E20181FBD0FA6CDD27D03"
+          },
+          "albumName": "泪桥"
+        },
+        {
+          "id": "tx_0029Zemv0kR1ur",
+          "title": "葡萄成熟时",
+          "artist": "陈奕迅",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
+          "interval": "04:37",
+          "meta": {
+            "songId": "0029Zemv0kR1ur",
+            "albumName": "U 87",
+            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003J6fvc0bVJon.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "4.23 MiB"
+              },
+              {
+                "type": "320k",
+                "size": "10.57 MiB"
+              },
+              {
+                "type": "flac",
+                "size": "30.91 MiB"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "4.23 MiB"
+              },
+              "320k": {
+                "size": "10.57 MiB"
+              },
+              "flac": {
+                "size": "30.91 MiB"
+              }
+            },
+            "albumId": "003J6fvc0bVJon",
+            "strMediaMid": "000mVAmc4SRnnN",
+            "albumMid": "003J6fvc0bVJon",
+            "id": 1251167
+          },
+          "albumName": "U 87"
+        },
         {
           "id": "273409_AEFFBB9A2CFAB59E8E1257E58CD21F22",
           "title": "我还想她",
@@ -3735,7 +3825,7 @@
             "albumId": "963179",
             "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22",
             "source": "kg",
-            "musicId": 273409
+            "songmid": 273409
           },
           "albumName": "JJ陆"
         },
@@ -3744,6 +3834,7 @@
           "title": "星辰大海",
           "artist": "黄霄雲",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:27",
           "meta": {
             "songId": "002LNOds0rYvpK",
@@ -3777,8 +3868,7 @@
             "albumId": "000HJKHt4gHLtA",
             "strMediaMid": "002g4aUJ413EQB",
             "albumMid": "000HJKHt4gHLtA",
-            "id": 293695482,
-            "musicId": "002LNOds0rYvpK"
+            "id": 293695482
           },
           "albumName": "星辰大海"
         },
@@ -3787,6 +3877,7 @@
           "title": "Dream It Possible",
           "artist": "Delacey",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:24",
           "meta": {
             "songId": "004OU61t2MDxaO",
@@ -3820,8 +3911,7 @@
             "albumId": "0009CVRZ12EMIE",
             "strMediaMid": "000rRPzA4So941",
             "albumMid": "0009CVRZ12EMIE",
-            "id": 104111402,
-            "musicId": "004OU61t2MDxaO"
+            "id": 104111402
           },
           "albumName": "Dream It Possible"
         },
@@ -3830,6 +3920,7 @@
           "title": "夜空中最亮的星",
           "artist": "逃跑计划",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:12",
           "meta": {
             "songId": "001NmPTG1fVsUw",
@@ -3863,8 +3954,7 @@
             "albumId": "000wr4zc1gls3e",
             "strMediaMid": "002UGGO24REKn0",
             "albumMid": "000wr4zc1gls3e",
-            "id": 5408217,
-            "musicId": "001NmPTG1fVsUw"
+            "id": 5408217
           },
           "albumName": "世界"
         },
@@ -3873,6 +3963,7 @@
           "title": "淋雨一直走",
           "artist": "张韶涵",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:24",
           "meta": {
             "songId": "000jgeta4Havfd",
@@ -3906,8 +3997,7 @@
             "albumId": "004NbEqF406qjd",
             "strMediaMid": "004XaH2m0DnA1U",
             "albumMid": "004NbEqF406qjd",
-            "id": 4830917,
-            "musicId": "000jgeta4Havfd"
+            "id": 4830917
           },
           "albumName": "有形的翅膀"
         },
@@ -3916,6 +4006,7 @@
           "title": "一路生花",
           "artist": "温奕心",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:16",
           "meta": {
             "songId": "004AxmlM3YihD2",
@@ -3949,8 +4040,7 @@
             "albumId": "001MyK3Y47zLur",
             "strMediaMid": "001y6GqB07XIjq",
             "albumMid": "001MyK3Y47zLur",
-            "id": 294095266,
-            "musicId": "004AxmlM3YihD2"
+            "id": 294095266
           },
           "albumName": "一路生花"
         },
@@ -3959,6 +4049,7 @@
           "title": "你在，不在",
           "artist": "郭采洁",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:23",
           "meta": {
             "songId": "002iw9QC0av1jN",
@@ -3992,8 +4083,7 @@
             "albumId": "002RsrhE00WCp7",
             "strMediaMid": "000bRRmU4AlP2l",
             "albumMid": "002RsrhE00WCp7",
-            "id": 472522,
-            "musicId": "002iw9QC0av1jN"
+            "id": 472522
           },
           "albumName": "爱异想"
         },
@@ -4002,6 +4092,7 @@
           "title": "下雨天",
           "artist": "南拳妈妈",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:13",
           "meta": {
             "songId": "000fCzhV29mdvP",
@@ -4035,8 +4126,7 @@
             "albumId": "001nd5rE0UOHo5",
             "strMediaMid": "001JQxQr1uHmd6",
             "albumMid": "001nd5rE0UOHo5",
-            "id": 102697748,
-            "musicId": "000fCzhV29mdvP"
+            "id": 102697748
           },
           "albumName": "优の良曲 南搞小孩"
         },
@@ -4045,6 +4135,7 @@
           "title": "错位时空",
           "artist": "艾辰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:23",
           "meta": {
             "songId": 1808492017,
@@ -4082,8 +4173,7 @@
                 "size": "3.11 MiB"
               }
             },
-            "albumId": 121076375,
-            "musicId": 1808492017
+            "albumId": 121076375
           },
           "albumName": "错位时空"
         },
@@ -4092,6 +4182,7 @@
           "title": "你就不要想起我",
           "artist": "田馥甄",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:41",
           "meta": {
             "songId": "001J4FTi3A2UH8",
@@ -4125,8 +4216,7 @@
             "albumId": "001RIii71KURpF",
             "strMediaMid": "004KdxqB1egXM1",
             "albumMid": "001RIii71KURpF",
-            "id": 5079006,
-            "musicId": "001J4FTi3A2UH8"
+            "id": 5079006
           },
           "albumName": "渺小"
         },
@@ -4135,6 +4225,7 @@
           "title": "我还想她",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:07",
           "meta": {
             "songId": "003gUMnj3mMwLZ",
@@ -4168,8 +4259,7 @@
             "albumId": "002g6zv02X7SNi",
             "strMediaMid": "002XfMqZ1A2VNQ",
             "albumMid": "002g6zv02X7SNi",
-            "id": 447260,
-            "musicId": "003gUMnj3mMwLZ"
+            "id": 447260
           },
           "albumName": "JJ陆"
         },
@@ -4178,6 +4268,7 @@
           "title": "一眼万年",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:18",
           "meta": {
             "songId": "000yg6pd41Ysc5",
@@ -4211,8 +4302,7 @@
             "albumId": "000TuW8h0AH2n4",
             "strMediaMid": "002Leq512vuozp",
             "albumMid": "000TuW8h0AH2n4",
-            "id": 764256,
-            "musicId": "000yg6pd41Ysc5"
+            "id": 764256
           },
           "albumName": "她说 概念自选辑"
         },
@@ -4221,6 +4311,7 @@
           "title": "窗外的泪光 (窗外照着我的月亮)",
           "artist": "浅浅微醺",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "03:03",
           "meta": {
             "songId": "667686600",
@@ -4251,8 +4342,7 @@
                 "size": "2.79MB"
               }
             },
-            "albumId": "107196577",
-            "musicId": "667686600"
+            "albumId": "107196577"
           },
           "albumName": "窗外的泪光（窗外照着我的月亮）"
         },
@@ -4261,6 +4351,7 @@
           "title": "Normal No More",
           "artist": "TYSM",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:19",
           "meta": {
             "songId": 1440570723,
@@ -4291,8 +4382,7 @@
                 "size": "3.05 MiB"
               }
             },
-            "albumId": 88010289,
-            "musicId": 1440570723
+            "albumId": 88010289
           },
           "albumName": "Normal No More"
         },
@@ -4301,6 +4391,7 @@
           "title": "真爱假说",
           "artist": "庄东茹、LvJam",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "02:46",
           "meta": {
             "songId": "000B5PtE3t2oVN",
@@ -4334,8 +4425,7 @@
             "albumId": "001nnpT94MCbTi",
             "strMediaMid": "000B5PtE3t2oVN",
             "albumMid": "001nnpT94MCbTi",
-            "id": 504848889,
-            "musicId": "000B5PtE3t2oVN"
+            "id": 504848889
           },
           "albumName": "真爱假说"
         },
@@ -4344,6 +4434,7 @@
           "title": "偏向",
           "artist": "陈子晴",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:06",
           "meta": {
             "songId": "002cGrsF1n1ToN",
@@ -4377,8 +4468,7 @@
             "albumId": "001QlvQS1pOO4n",
             "strMediaMid": "003jZ6Na3BzgkZ",
             "albumMid": "001QlvQS1pOO4n",
-            "id": 297384084,
-            "musicId": "002cGrsF1n1ToN"
+            "id": 297384084
           },
           "albumName": "偏向"
         },
@@ -4387,6 +4477,7 @@
           "title": "小酒窝",
           "artist": "林俊杰、蔡卓妍",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:38",
           "meta": {
             "songId": "003h3CYS3UxDB4",
@@ -4420,8 +4511,7 @@
             "albumId": "002g6zv02X7SNi",
             "strMediaMid": "002VXrt941eZmc",
             "albumMid": "002g6zv02X7SNi",
-            "id": 447253,
-            "musicId": "003h3CYS3UxDB4"
+            "id": 447253
           },
           "albumName": "JJ陆"
         },
@@ -4430,6 +4520,7 @@
           "title": "黑夜问白天",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:52",
           "meta": {
             "songId": "0023XCz53g0Cdw",
@@ -4463,8 +4554,7 @@
             "albumId": "002kRWck0w3Dp5",
             "strMediaMid": "000xnYcj4fFymT",
             "albumMid": "002kRWck0w3Dp5",
-            "id": 212656958,
-            "musicId": "0023XCz53g0Cdw"
+            "id": 212656958
           },
           "albumName": "黑夜问白天"
         },
@@ -4473,6 +4563,7 @@
           "title": "醉赤壁",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:41",
           "meta": {
             "songId": "003UTRfZ12wGOs",
@@ -4506,8 +4597,7 @@
             "albumId": "002g6zv02X7SNi",
             "strMediaMid": "002QFUiA3OkAtv",
             "albumMid": "002g6zv02X7SNi",
-            "id": 105388642,
-            "musicId": "003UTRfZ12wGOs"
+            "id": 105388642
           },
           "albumName": "JJ陆"
         },
@@ -4516,6 +4606,7 @@
           "title": "别让我放不下 (纯音版)",
           "artist": "DJ小布",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:39",
           "meta": {
             "songId": "004cgV8W1igIp2",
@@ -4542,8 +4633,7 @@
             "albumId": "000WQ2jY1Ue7lQ",
             "strMediaMid": "004cgV8W1igIp2",
             "albumMid": "000WQ2jY1Ue7lQ",
-            "id": 544759489,
-            "musicId": "004cgV8W1igIp2"
+            "id": 544759489
           },
           "albumName": "别让我放不下 (纯音版)"
         },
@@ -4552,6 +4642,7 @@
           "title": "漂洋过海来看你",
           "artist": "刘明湘",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:58",
           "meta": {
             "songId": "002miT7m27YYe9",
@@ -4585,8 +4676,7 @@
             "albumId": "003cpvED39hxmh",
             "strMediaMid": "000gDUb934iU9S",
             "albumMid": "003cpvED39hxmh",
-            "id": 108785412,
-            "musicId": "002miT7m27YYe9"
+            "id": 108785412
           },
           "albumName": "我不要再比了"
         },
@@ -4595,6 +4685,7 @@
           "title": "静悄悄",
           "artist": "曲肖冰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:04",
           "meta": {
             "songId": "000WyUF03DywGy",
@@ -4628,8 +4719,7 @@
             "albumId": "003C00y42dYBCf",
             "strMediaMid": "0041gGQ20ftXLp",
             "albumMid": "003C00y42dYBCf",
-            "id": 218109539,
-            "musicId": "000WyUF03DywGy"
+            "id": 218109539
           },
           "albumName": "静悄悄"
         },
@@ -4638,6 +4728,7 @@
           "title": "雨过后的风景",
           "artist": "Dizzy Dizzo (蔡诗芸)",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:03",
           "meta": {
             "songId": "004GEXe13HYtsE",
@@ -4671,8 +4762,7 @@
             "albumId": "0038xSkp1EcVBf",
             "strMediaMid": "000H5d6V3nTtc4",
             "albumMid": "0038xSkp1EcVBf",
-            "id": 1960263,
-            "musicId": "004GEXe13HYtsE"
+            "id": 1960263
           },
           "albumName": "黑色彩虹"
         },
@@ -4681,6 +4771,7 @@
           "title": "爱情废柴",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:45",
           "meta": {
             "songId": "000eskGX0ijIFi",
@@ -4721,8 +4812,7 @@
             "albumId": "003RMaRI1iFoYd",
             "strMediaMid": "001bbxkX4MpESY",
             "albumMid": "003RMaRI1iFoYd",
-            "id": 107192080,
-            "musicId": "000eskGX0ijIFi"
+            "id": 107192080
           },
           "albumName": "周杰伦的床边故事"
         },
@@ -4731,6 +4821,7 @@
           "title": "我落泪情绪零碎",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:17",
           "meta": {
             "songId": "728676",
@@ -4761,8 +4852,7 @@
                 "size": "3.94MB"
               }
             },
-            "albumId": "49449",
-            "musicId": "728676"
+            "albumId": "49449"
           },
           "albumName": "跨时代"
         },
@@ -4771,6 +4861,7 @@
           "title": "約束",
           "artist": "Lily Sayonara",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:51",
           "meta": {
             "songId": "002kt2ot1PrVnD",
@@ -4804,8 +4895,7 @@
             "albumId": "000QwDKK1CkVvg",
             "strMediaMid": "001HCwN92yuBLd",
             "albumMid": "000QwDKK1CkVvg",
-            "id": 108755909,
-            "musicId": "002kt2ot1PrVnD"
+            "id": 108755909
           },
           "albumName": "リリィ、さよなら。"
         },
@@ -4814,6 +4904,7 @@
           "title": "如果可以",
           "artist": "韦礼安",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:34",
           "meta": {
             "songId": 1890530891,
@@ -4844,8 +4935,7 @@
                 "size": "4.19 MiB"
               }
             },
-            "albumId": 135391759,
-            "musicId": 1890530891
+            "albumId": 135391759
           },
           "albumName": "如果可以"
         },
@@ -4854,6 +4944,7 @@
           "title": "把回忆拼好给你",
           "artist": "王贰浪",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "06:21",
           "meta": {
             "songId": 1403318151,
@@ -4884,8 +4975,7 @@
                 "size": "5.81 MiB"
               }
             },
-            "albumId": 83305009,
-            "musicId": 1403318151
+            "albumId": 83305009
           },
           "albumName": "把回忆拼好给你"
         },
@@ -4894,6 +4984,7 @@
           "title": "唯一",
           "artist": "告五人",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:30",
           "meta": {
             "songId": "0023jgxa0Ym5yo",
@@ -4927,8 +5018,7 @@
             "albumId": "000P4Dod0GzRlM",
             "strMediaMid": "000vK5Zc1s4TCB",
             "albumMid": "000P4Dod0GzRlM",
-            "id": 291692590,
-            "musicId": "0023jgxa0Ym5yo"
+            "id": 291692590
           },
           "albumName": "运气来得若有似无"
         },
@@ -4937,6 +5027,7 @@
           "title": "妈妈的话",
           "artist": "Zyboy忠宇",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "02:50",
           "meta": {
             "songId": "0022U64e09G3CR",
@@ -4970,8 +5061,7 @@
             "albumId": "003noot22ClG8p",
             "strMediaMid": "003Ge8FZ3ge2LZ",
             "albumMid": "003noot22ClG8p",
-            "id": 337085743,
-            "musicId": "0022U64e09G3CR"
+            "id": 337085743
           },
           "albumName": "妈妈的话"
         },
@@ -4980,6 +5070,7 @@
           "title": "走马",
           "artist": "陈粒",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:55",
           "meta": {
             "songId": "002tl5JZ2FERxL",
@@ -5013,8 +5104,7 @@
             "albumId": "004GArUe26PXvZ",
             "strMediaMid": "002z0ZtK3NBKIs",
             "albumMid": "004GArUe26PXvZ",
-            "id": 102068215,
-            "musicId": "002tl5JZ2FERxL"
+            "id": 102068215
           },
           "albumName": "如也"
         },
@@ -5023,6 +5113,7 @@
           "title": "龙卷风",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:10",
           "meta": {
             "songId": "002l8JN71d2Dxy",
@@ -5056,8 +5147,7 @@
             "albumId": "000f01724fd7TH",
             "strMediaMid": "0039Q1KR3RmT3I",
             "albumMid": "000f01724fd7TH",
-            "id": 97758,
-            "musicId": "002l8JN71d2Dxy"
+            "id": 97758
           },
           "albumName": "Jay"
         },
@@ -5066,6 +5156,7 @@
           "title": "如果这就是爱情",
           "artist": "张靓颖",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kg",
           "interval": "04:42",
           "meta": {
             "songId": 312300,
@@ -5112,8 +5203,7 @@
               }
             },
             "hash": "4E871DF1E2034CF6BAAD7B03D2386058",
-            "albumId": "2597425",
-            "musicId": 312300
+            "albumId": "2597425"
           },
           "albumName": "我相信"
         },
@@ -5122,6 +5212,7 @@
           "title": "选择失忆",
           "artist": "季彦林",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:38",
           "meta": {
             "songId": 2134087188,
@@ -5159,8 +5250,7 @@
                 "size": "52.56 MB"
               }
             },
-            "albumId": 188443497,
-            "musicId": 2134087188
+            "albumId": 188443497
           },
           "albumName": "选择失忆"
         },
@@ -5169,6 +5259,7 @@
           "title": "我知道",
           "artist": "BY2",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:10",
           "meta": {
             "songId": "003upMMS1zgYzc",
@@ -5202,8 +5293,7 @@
             "albumId": "001P410a0Iq4K0",
             "strMediaMid": "002oCepO1m6oIV",
             "albumMid": "001P410a0Iq4K0",
-            "id": 470336,
-            "musicId": "003upMMS1zgYzc"
+            "id": 470336
           },
           "albumName": "Twins"
         },
@@ -5212,6 +5302,7 @@
           "title": "给我一首歌的时间",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:13",
           "meta": {
             "songId": "004BhQke4adHcf",
@@ -5245,8 +5336,7 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "000uSJdv1nG6w2",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 101091484,
-            "musicId": "004BhQke4adHcf"
+            "id": 101091484
           },
           "albumName": "魔杰座"
         },
@@ -5255,6 +5345,7 @@
           "title": "说好的幸福呢",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:16",
           "meta": {
             "songId": "0042QMDR1VzSsx",
@@ -5288,8 +5379,7 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "001a8tgu4DggDy",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 449200,
-            "musicId": "0042QMDR1VzSsx"
+            "id": 449200
           },
           "albumName": "魔杰座"
         },
@@ -5298,6 +5388,7 @@
           "title": "雀跃",
           "artist": "任然、小来",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:55",
           "meta": {
             "songId": "0013h3tR2gtweR",
@@ -5331,8 +5422,7 @@
             "albumId": "000YDaGU14nVNs",
             "strMediaMid": "00322chy3NBm6x",
             "albumMid": "000YDaGU14nVNs",
-            "id": 203112589,
-            "musicId": "0013h3tR2gtweR"
+            "id": 203112589
           },
           "albumName": "雀跃"
         },
@@ -5341,6 +5431,7 @@
           "title": "听见下雨的声音",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:39",
           "meta": {
             "songId": "6187933",
@@ -5371,8 +5462,7 @@
                 "size": "32.21MB"
               }
             },
-            "albumId": "439471",
-            "musicId": "6187933"
+            "albumId": "439471"
           },
           "albumName": "哎呦，不错哦"
         },
@@ -5381,6 +5471,7 @@
           "title": "错过的烟火",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:17",
           "meta": {
             "songId": "001RtHic1PivYc",
@@ -5414,8 +5505,7 @@
             "albumId": "0042cH172YJ0mz",
             "strMediaMid": "00367GPe2sPANY",
             "albumMid": "0042cH172YJ0mz",
-            "id": 361947422,
-            "musicId": "001RtHic1PivYc"
+            "id": 361947422
           },
           "albumName": "最伟大的作品"
         },
@@ -5424,6 +5514,7 @@
           "title": "明明就",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:20",
           "meta": {
             "songId": "000oW8J53xPhZA",
@@ -5457,8 +5548,7 @@
             "albumId": "003Ow85E3pnoqi",
             "strMediaMid": "001mxHU44PEhTP",
             "albumMid": "003Ow85E3pnoqi",
-            "id": 3585884,
-            "musicId": "000oW8J53xPhZA"
+            "id": 3585884
           },
           "albumName": "十二新作"
         },
@@ -5467,6 +5557,7 @@
           "title": "失语者",
           "artist": "蔡健雅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:41",
           "meta": {
             "songId": "003ORoAd0ouPQn",
@@ -5500,8 +5591,7 @@
             "albumId": "0034B8NY4LoJ7G",
             "strMediaMid": "001e7UIO0rz78S",
             "albumMid": "0034B8NY4LoJ7G",
-            "id": 104882784,
-            "musicId": "003ORoAd0ouPQn"
+            "id": 104882784
           },
           "albumName": "失语者"
         },
@@ -5510,6 +5600,7 @@
           "title": "珊瑚海",
           "artist": "周杰伦、Lara梁心颐",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:15",
           "meta": {
             "songId": "001K0AjL2huSxx",
@@ -5543,8 +5634,7 @@
             "albumId": "0024bjiL2aocxT",
             "strMediaMid": "001pcURc0YZlCM",
             "albumMid": "0024bjiL2aocxT",
-            "id": 718486,
-            "musicId": "001K0AjL2huSxx"
+            "id": 718486
           },
           "albumName": "十一月的萧邦"
         },
@@ -5553,6 +5643,7 @@
           "title": "爱情讯息",
           "artist": "郭静",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:40",
           "meta": {
             "songId": "000DOpDe2GfLaq",
@@ -5586,8 +5677,7 @@
             "albumId": "003PKZMI1Wyx1A",
             "strMediaMid": "002AS0nD4RB6zt",
             "albumMid": "003PKZMI1Wyx1A",
-            "id": 876549,
-            "musicId": "000DOpDe2GfLaq"
+            "id": 876549
           },
           "albumName": "下一个天亮"
         },
@@ -5596,6 +5686,7 @@
           "title": "爱的就是你",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:49",
           "meta": {
             "songId": "001r6hgU3tImQA",
@@ -5629,8 +5720,7 @@
             "albumId": "000D1ceU2ibOvS",
             "strMediaMid": "004ANM880W7H4V",
             "albumMid": "000D1ceU2ibOvS",
-            "id": 157549,
-            "musicId": "001r6hgU3tImQA"
+            "id": 157549
           },
           "albumName": "唯一"
         },
@@ -5639,6 +5729,7 @@
           "title": "天亮以前说再见",
           "artist": "徐化文（四熹丸子）",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:53",
           "meta": {
             "songId": 2659565914,
@@ -5669,8 +5760,7 @@
                 "size": "23.59 MB"
               }
             },
-            "albumId": 257808580,
-            "musicId": 2659565914
+            "albumId": 257808580
           },
           "albumName": "天亮以前说再见"
         },
@@ -5679,6 +5769,7 @@
           "title": "Letting Go",
           "artist": "蔡健雅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:23",
           "meta": {
             "songId": "004aJoYT3ia7al",
@@ -5712,8 +5803,7 @@
             "albumId": "001aC9dM35U6KB",
             "strMediaMid": "003BjBI80c1f6f",
             "albumMid": "001aC9dM35U6KB",
-            "id": 1030353,
-            "musicId": "004aJoYT3ia7al"
+            "id": 1030353
           },
           "albumName": "说到爱"
         },
@@ -5722,6 +5812,7 @@
           "title": "爱在西元前",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:54",
           "meta": {
             "songId": "002usg9o4GTAKf",
@@ -5755,8 +5846,7 @@
             "albumId": "000I5jJB3blWeN",
             "strMediaMid": "004I6V6C3OjmqV",
             "albumMid": "000I5jJB3blWeN",
-            "id": 97740,
-            "musicId": "002usg9o4GTAKf"
+            "id": 97740
           },
           "albumName": "范特西"
         },
@@ -5765,6 +5855,7 @@
           "title": "唯一",
           "artist": "G.E.M.邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:13",
           "meta": {
             "songId": 2083785152,
@@ -5802,8 +5893,7 @@
                 "size": "49.02 MB"
               }
             },
-            "albumId": 174925713,
-            "musicId": 2083785152
+            "albumId": 174925713
           },
           "albumName": "T.I.M.E."
         },
@@ -5812,6 +5902,7 @@
           "title": "手写的从前",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:57",
           "meta": {
             "songId": "002u8ZOM4C7QF4",
@@ -5845,8 +5936,7 @@
             "albumId": "001uqejs3d6EID",
             "strMediaMid": "003O7E1P146WIF",
             "albumMid": "001uqejs3d6EID",
-            "id": 101787870,
-            "musicId": "002u8ZOM4C7QF4"
+            "id": 101787870
           },
           "albumName": "哎呦，不错哦"
         },
@@ -5855,6 +5945,7 @@
           "title": "舍得",
           "artist": "王唯旖",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:22",
           "meta": {
             "songId": "0037sebg23jTFg",
@@ -5888,8 +5979,7 @@
             "albumId": "0015NN8K2RJVPv",
             "strMediaMid": "001mY64c40Tj2C",
             "albumMid": "0015NN8K2RJVPv",
-            "id": 200150419,
-            "musicId": "0037sebg23jTFg"
+            "id": 200150419
           },
           "albumName": "舍得"
         },
@@ -5898,6 +5988,7 @@
           "title": "罗生门（Follow）",
           "artist": "梨冻紧、Wiz_H张子豪",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:03",
           "meta": {
             "songId": 1456890009,
@@ -5935,8 +6026,7 @@
                 "size": "3.72 MiB"
               }
             },
-            "albumId": 91237927,
-            "musicId": 1456890009
+            "albumId": 91237927
           },
           "albumName": "罗生门（Follow）"
         },
@@ -5945,6 +6035,7 @@
           "title": "少一点天份",
           "artist": "孙盛希",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:34",
           "meta": {
             "songId": "000UaAy11msAFA",
@@ -5978,8 +6069,7 @@
             "albumId": "002it5e70SbdpH",
             "strMediaMid": "002EYYOu0pUdn4",
             "albumMid": "002it5e70SbdpH",
-            "id": 101104624,
-            "musicId": "000UaAy11msAFA"
+            "id": 101104624
           },
           "albumName": "|希。O2 | 初雪限定"
         },
@@ -5988,6 +6078,7 @@
           "title": "そばにいるね",
           "artist": "青山テルマ、SoulJa",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:59",
           "meta": {
             "songId": "5388399",
@@ -6018,8 +6109,7 @@
                 "size": "34.46MB"
               }
             },
-            "albumId": "19070",
-            "musicId": "5388399"
+            "albumId": "19070"
           },
           "albumName": "DIARY"
         },
@@ -6028,6 +6118,7 @@
           "title": "倒数",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:49",
           "meta": {
             "songId": "003jjoM94WLiTf",
@@ -6061,8 +6152,7 @@
             "albumId": "003cKIKZ1J4Yyu",
             "strMediaMid": "003P8ovk2lOp2v",
             "albumMid": "003cKIKZ1J4Yyu",
-            "id": 215540451,
-            "musicId": "003jjoM94WLiTf"
+            "id": 215540451
           },
           "albumName": "另一个童话"
         },
@@ -6071,6 +6161,7 @@
           "title": "青花瓷",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:59",
           "meta": {
             "songId": "002qU5aY3Qu24y",
@@ -6104,8 +6195,7 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "0015zR8B3gjJLl",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 410316,
-            "musicId": "002qU5aY3Qu24y"
+            "id": 410316
           },
           "albumName": "我很忙"
         },
@@ -6114,6 +6204,7 @@
           "title": "老男孩",
           "artist": "筷子兄弟",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:59",
           "meta": {
             "songId": "001xXUin4eaeA4",
@@ -6140,8 +6231,7 @@
             "albumId": "000anHZA2CuwxK",
             "strMediaMid": "0017bcwt38GHZ5",
             "albumMid": "000anHZA2CuwxK",
-            "id": 1067128,
-            "musicId": "001xXUin4eaeA4"
+            "id": 1067128
           },
           "albumName": "父亲"
         },
@@ -6150,6 +6240,7 @@
           "title": "泡沫",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:18",
           "meta": {
             "songId": "001X0PDf0W4lBq",
@@ -6183,8 +6274,7 @@
             "albumId": "002YFufr4bXZyI",
             "strMediaMid": "000HjG8v1DTWRO",
             "albumMid": "002YFufr4bXZyI",
-            "id": 1530858,
-            "musicId": "001X0PDf0W4lBq"
+            "id": 1530858
           },
           "albumName": "Xposed"
         },
@@ -6193,6 +6283,7 @@
           "title": "时过境迁",
           "artist": "苏艺馨Chency",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:56",
           "meta": {
             "songId": "002TTnfc13TkgO",
@@ -6226,8 +6317,7 @@
             "albumId": "001zUnnV4T1qwb",
             "strMediaMid": "002TTnfc13TkgO",
             "albumMid": "001zUnnV4T1qwb",
-            "id": 728722164,
-            "musicId": "002TTnfc13TkgO"
+            "id": 728722164
           },
           "albumName": "时过境迁"
         },
@@ -6236,6 +6326,7 @@
           "title": "最长的电影",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:55",
           "meta": {
             "songId": "003ZrdgZ0UnjDl",
@@ -6269,8 +6360,7 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "001y7CaR29k6YP",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 5177785,
-            "musicId": "003ZrdgZ0UnjDl"
+            "id": 5177785
           },
           "albumName": "我很忙"
         },
@@ -6279,6 +6369,7 @@
           "title": "Only Love",
           "artist": "七元",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:06",
           "meta": {
             "songId": "003zwofG3XStLd",
@@ -6312,8 +6403,7 @@
             "albumId": "0000xPdJ1Z0xZR",
             "strMediaMid": "001Va5l82anfpT",
             "albumMid": "0000xPdJ1Z0xZR",
-            "id": 412685880,
-            "musicId": "003zwofG3XStLd"
+            "id": 412685880
           },
           "albumName": "Only Love"
         },
@@ -6322,6 +6412,7 @@
           "title": "小宇",
           "artist": "张震岳",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "mg",
           "interval": "03:52",
           "meta": {
             "songId": "72491",
@@ -6360,8 +6451,7 @@
               }
             },
             "albumId": "18250",
-            "copyrightId": "63378002128",
-            "musicId": "72491"
+            "copyrightId": "63378002128"
           },
           "albumName": "OK"
         },
@@ -6370,6 +6460,7 @@
           "title": "天龙八部之宿敌",
           "artist": "许嵩",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:23",
           "meta": {
             "songId": 167691,
@@ -6400,8 +6491,7 @@
                 "size": "48.54 MB"
               }
             },
-            "albumId": 16936,
-            "musicId": 167691
+            "albumId": 16936
           },
           "albumName": "天龙八部之宿敌"
         },
@@ -6410,6 +6500,7 @@
           "title": "Because of You",
           "artist": "Kelly Clarkson",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kg",
           "interval": "03:39",
           "meta": {
             "songId": 785444,
@@ -6456,8 +6547,7 @@
               }
             },
             "hash": "8690EE66C374167AE45B060CB4F9D5EE",
-            "albumId": "1592158",
-            "musicId": 785444
+            "albumId": "1592158"
           },
           "albumName": "因为你"
         },
@@ -6466,6 +6556,7 @@
           "title": "稳稳的幸福 (钢琴治愈版)",
           "artist": "大师",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "02:22",
           "meta": {
             "songId": "000M6c3039E8tu",
@@ -6499,8 +6590,7 @@
             "albumId": "000i68tu0gpf0A",
             "strMediaMid": "000M6c3039E8tu",
             "albumMid": "000i68tu0gpf0A",
-            "id": 497611483,
-            "musicId": "000M6c3039E8tu"
+            "id": 497611483
           },
           "albumName": "稳稳的幸福 (钢琴治愈版)"
         },
@@ -6509,6 +6599,7 @@
           "title": "美人鱼",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:14",
           "meta": {
             "songId": "002ASCKm3ROw7t",
@@ -6542,8 +6633,7 @@
             "albumId": "000y5gq7449K9I",
             "strMediaMid": "000GrcWv13HYiR",
             "albumMid": "000y5gq7449K9I",
-            "id": 95292,
-            "musicId": "002ASCKm3ROw7t"
+            "id": 95292
           },
           "albumName": "第二天堂"
         },
@@ -6552,6 +6642,7 @@
           "title": "多远都要在一起",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:37",
           "meta": {
             "songId": "003S1hgM2asCye",
@@ -6585,8 +6676,7 @@
             "albumId": "003c616O2Zlswm",
             "strMediaMid": "000n57Y03eNvvF",
             "albumMid": "003c616O2Zlswm",
-            "id": 102174489,
-            "musicId": "003S1hgM2asCye"
+            "id": 102174489
           },
           "albumName": "新的心跳"
         },
@@ -6595,6 +6685,7 @@
           "title": "春泥",
           "artist": "余超颖",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:00",
           "meta": {
             "songId": "002Ligxa3bhNPa",
@@ -6628,8 +6719,7 @@
             "albumId": "001XsGCe15Yj9t",
             "strMediaMid": "000EEMRX3qYQvR",
             "albumMid": "001XsGCe15Yj9t",
-            "id": 347563250,
-            "musicId": "002Ligxa3bhNPa"
+            "id": 347563250
           },
           "albumName": "春泥"
         },
@@ -6638,6 +6728,7 @@
           "title": "一个人想着一个人",
           "artist": "曾沛慈",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:03",
           "meta": {
             "songId": "000rbvem3t8eDE",
@@ -6671,8 +6762,7 @@
             "albumId": "003wP0m32WRVql",
             "strMediaMid": "000NbmJU2NE1oL",
             "albumMid": "003wP0m32WRVql",
-            "id": 4716045,
-            "musicId": "000rbvem3t8eDE"
+            "id": 4716045
           },
           "albumName": "终极一班2 电视剧原声带"
         },
@@ -6681,6 +6771,7 @@
           "title": "爱你（把我们衣服纽扣互扣）",
           "artist": "徐俊雅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:26",
           "meta": {
             "songId": "001OKasF2hhpiE",
@@ -6707,8 +6798,7 @@
             "albumId": "001oYWi00kPv4V",
             "strMediaMid": "003LiLAR4bAgfR",
             "albumMid": "001oYWi00kPv4V",
-            "id": 278198183,
-            "musicId": "001OKasF2hhpiE"
+            "id": 278198183
           },
           "albumName": "我的秘密"
         },
@@ -6717,6 +6807,7 @@
           "title": "句号",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:55",
           "meta": {
             "songId": "001QJyJ32zybEe",
@@ -6750,8 +6841,7 @@
             "albumId": "0049MVh824D7bM",
             "strMediaMid": "001QJyJ32zybEe",
             "albumMid": "0049MVh824D7bM",
-            "id": 247347346,
-            "musicId": "001QJyJ32zybEe"
+            "id": 247347346
           },
           "albumName": "摩天动物园"
         },
@@ -6760,6 +6850,7 @@
           "title": "再次爱上你",
           "artist": "金润吉",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:33",
           "meta": {
             "songId": 1936095074,
@@ -6790,8 +6881,7 @@
                 "size": "23.91 MB"
               }
             },
-            "albumId": 143156950,
-            "musicId": 1936095074
+            "albumId": 143156950
           },
           "albumName": "再次爱上你"
         },
@@ -6800,6 +6890,7 @@
           "title": "简单爱",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:30",
           "meta": {
             "songId": "0009BCJK1nRaad",
@@ -6833,8 +6924,7 @@
             "albumId": "000I5jJB3blWeN",
             "strMediaMid": "001ndYJ83Nmalf",
             "albumMid": "000I5jJB3blWeN",
-            "id": 97744,
-            "musicId": "0009BCJK1nRaad"
+            "id": 97744
           },
           "albumName": "范特西"
         },
@@ -6843,6 +6933,7 @@
           "title": "Where Did U Go",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:54",
           "meta": {
             "songId": "002ZmSyB2zTqE6",
@@ -6876,8 +6967,7 @@
             "albumId": "003FBC9b4XV8i9",
             "strMediaMid": "003qwksQ07tzEX",
             "albumMid": "003FBC9b4XV8i9",
-            "id": 447623,
-            "musicId": "002ZmSyB2zTqE6"
+            "id": 447623
           },
           "albumName": "G.E.M."
         },
@@ -6886,6 +6976,7 @@
           "title": "搁浅",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:00",
           "meta": {
             "songId": "001Bbywq2gicae",
@@ -6919,8 +7010,7 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "004UlK9x0jeuow",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065750,
-            "musicId": "001Bbywq2gicae"
+            "id": 102065750
           },
           "albumName": "七里香"
         },
@@ -6929,6 +7019,7 @@
           "title": "不需要挽留(Move On)",
           "artist": "Mr.16罗隽永、Simyee陈芯怡",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kg",
           "interval": "03:14",
           "meta": {
             "songId": 251949551,
@@ -6976,8 +7067,7 @@
             },
             "hash": "3012CCF6B530F5A6A6D139E285F9712E",
             "albumId": "74585180",
-            "albumAudioId": "521874883",
-            "musicId": 251949551
+            "albumAudioId": "521874883"
           },
           "albumName": "不需要挽留（Move On）"
         },
@@ -6986,6 +7076,7 @@
           "title": "我发誓我要美丽",
           "artist": "贺予彤",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:06",
           "meta": {
             "songId": 2728528319,
@@ -7023,8 +7114,7 @@
                 "size": "34.57 MB"
               }
             },
-            "albumId": 279191551,
-            "musicId": 2728528319
+            "albumId": 279191551
           },
           "albumName": "我发誓我要美丽"
         },
@@ -7033,6 +7123,7 @@
           "title": "爱要坦荡荡",
           "artist": "萧萧",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:58",
           "meta": {
             "songId": "000esGLW1b72hs",
@@ -7066,8 +7157,7 @@
             "albumId": "00010R6N2OrqGB",
             "strMediaMid": "002BQQmS2DOaWq",
             "albumMid": "00010R6N2OrqGB",
-            "id": 102204546,
-            "musicId": "000esGLW1b72hs"
+            "id": 102204546
           },
           "albumName": "Beautiful Angel"
         },
@@ -7076,6 +7166,7 @@
           "title": "素颜",
           "artist": "许嵩、何曼婷",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:58",
           "meta": {
             "songId": "004Gq0xE1YC8xp",
@@ -7109,8 +7200,7 @@
             "albumId": "0035f8nw11cjkf",
             "strMediaMid": "002neNom2SIopx",
             "albumMid": "0035f8nw11cjkf",
-            "id": 101813361,
-            "musicId": "004Gq0xE1YC8xp"
+            "id": 101813361
           },
           "albumName": "素颜"
         },
@@ -7119,6 +7209,7 @@
           "title": "樱花草",
           "artist": "Sweety",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:43",
           "meta": {
             "songId": 376971,
@@ -7149,8 +7240,7 @@
                 "size": "31.30 MB"
               }
             },
-            "albumId": 37290,
-            "musicId": 376971
+            "albumId": 37290
           },
           "albumName": "花言乔语"
         },
@@ -7159,6 +7249,7 @@
           "title": "爱怎么了",
           "artist": "陈村长",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:59",
           "meta": {
             "songId": "004HxcuV22Yo6m",
@@ -7192,8 +7283,7 @@
             "albumId": "002bB9qV312CgU",
             "strMediaMid": "0014mVND2UnV5y",
             "albumMid": "002bB9qV312CgU",
-            "id": 352961758,
-            "musicId": "004HxcuV22Yo6m"
+            "id": 352961758
           },
           "albumName": "爱怎么了"
         },
@@ -7202,6 +7292,7 @@
           "title": "红色高跟鞋",
           "artist": "蔡健雅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:26",
           "meta": {
             "songId": "003IGhQO0JdnuC",
@@ -7235,8 +7326,7 @@
             "albumId": "002dOge41xlS8x",
             "strMediaMid": "0048DHuW1mB0uJ",
             "albumMid": "002dOge41xlS8x",
-            "id": 624649,
-            "musicId": "003IGhQO0JdnuC"
+            "id": 624649
           },
           "albumName": "若你碰到他"
         },
@@ -7245,6 +7335,7 @@
           "title": "我们的歌",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:07",
           "meta": {
             "songId": 25642952,
@@ -7275,8 +7366,7 @@
                 "size": "27.60 MB"
               }
             },
-            "albumId": 2263157,
-            "musicId": 25642952
+            "albumId": 2263157
           },
           "albumName": "改变自己"
         },
@@ -7285,6 +7375,7 @@
           "title": "願い〜あの頃のキミへ〜 (祈愿～致那个时候的你～)",
           "artist": "當山みれい",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:40",
           "meta": {
             "songId": "002WVrdR35jlP4",
@@ -7318,8 +7409,7 @@
             "albumId": "002TOVre3tDgBD",
             "strMediaMid": "0023eFqV4FgNlz",
             "albumMid": "002TOVre3tDgBD",
-            "id": 203014070,
-            "musicId": "002WVrdR35jlP4"
+            "id": 203014070
           },
           "albumName": "Negai - EP"
         },
@@ -7328,6 +7418,7 @@
           "title": "你啊你啊",
           "artist": "魏如萱",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:24",
           "meta": {
             "songId": "000altBZ1T8KCM",
@@ -7361,8 +7452,7 @@
             "albumId": "004EKT5z1r9bUU",
             "strMediaMid": "002KOO0h3EmxSG",
             "albumMid": "004EKT5z1r9bUU",
-            "id": 109188730,
-            "musicId": "000altBZ1T8KCM"
+            "id": 109188730
           },
           "albumName": "末路狂花"
         },
@@ -7371,6 +7461,7 @@
           "title": "我怀念的",
           "artist": "孙燕姿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:49",
           "meta": {
             "songId": "000BO3xy4fd8BJ",
@@ -7404,8 +7495,7 @@
             "albumId": "000P3l050Olt27",
             "strMediaMid": "004bMbn60bGrcg",
             "albumMid": "000P3l050Olt27",
-            "id": 5211338,
-            "musicId": "000BO3xy4fd8BJ"
+            "id": 5211338
           },
           "albumName": "逆光"
         },
@@ -7414,6 +7504,7 @@
           "title": "晴天",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:29",
           "meta": {
             "songId": "0039MnYb0qxYhV",
@@ -7447,8 +7538,7 @@
             "albumId": "000MkMni19ClKG",
             "strMediaMid": "002202B43Cq4V4",
             "albumMid": "000MkMni19ClKG",
-            "id": 97773,
-            "musicId": "0039MnYb0qxYhV"
+            "id": 97773
           },
           "albumName": "叶惠美"
         },
@@ -7457,6 +7547,7 @@
           "title": "坏女孩",
           "artist": "徐良、小凌",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:06",
           "meta": {
             "songId": "0001oIjs0YFIf7",
@@ -7490,8 +7581,7 @@
             "albumId": "002apRhZ4Bq99d",
             "strMediaMid": "0003QzLv1kzY7F",
             "albumMid": "002apRhZ4Bq99d",
-            "id": 7112749,
-            "musicId": "0001oIjs0YFIf7"
+            "id": 7112749
           },
           "albumName": "不良少年"
         },
@@ -7500,6 +7590,7 @@
           "title": "稳稳的幸福",
           "artist": "陈奕迅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:43",
           "meta": {
             "songId": "000bH81S2utAy7",
@@ -7533,8 +7624,7 @@
             "albumId": "004fJfR91RAkCt",
             "strMediaMid": "001JsUfx2GvkLr",
             "albumMid": "004fJfR91RAkCt",
-            "id": 104121187,
-            "musicId": "000bH81S2utAy7"
+            "id": 104121187
           },
           "albumName": "稳稳的幸福"
         },
@@ -7543,6 +7633,7 @@
           "title": "Gotta Have You",
           "artist": "The Weepies、Deb Talan、Steve Tannen",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:19",
           "meta": {
             "songId": "004gYuAQ32mzY9",
@@ -7576,8 +7667,7 @@
             "albumId": "002rdLZO3fmeCC",
             "strMediaMid": "004gYuAQ32mzY9",
             "albumMid": "002rdLZO3fmeCC",
-            "id": 341931046,
-            "musicId": "004gYuAQ32mzY9"
+            "id": 341931046
           },
           "albumName": "Say I Am You"
         },
@@ -7586,6 +7676,7 @@
           "title": "Try",
           "artist": "Colbie Caillat",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:44",
           "meta": {
             "songId": "000k1XBL418ihA",
@@ -7619,8 +7710,7 @@
             "albumId": "001pJZM12HuDid",
             "strMediaMid": "003VZS2S3Za33a",
             "albumMid": "001pJZM12HuDid",
-            "id": 6379886,
-            "musicId": "000k1XBL418ihA"
+            "id": 6379886
           },
           "albumName": "Gypsy Heart Side A"
         },
@@ -7629,6 +7719,7 @@
           "title": "夜曲",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:46",
           "meta": {
             "songId": "001zMQr71F1Qo8",
@@ -7662,8 +7753,7 @@
             "albumId": "0024bjiL2aocxT",
             "strMediaMid": "0024jrso28p8VA",
             "albumMid": "0024bjiL2aocxT",
-            "id": 718477,
-            "musicId": "001zMQr71F1Qo8"
+            "id": 718477
           },
           "albumName": "十一月的萧邦"
         },
@@ -7672,6 +7762,7 @@
           "title": "借口",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:20",
           "meta": {
             "songId": "002XWgfo0IKPOH",
@@ -7705,8 +7796,7 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "003GHu5O1neO0J",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065757,
-            "musicId": "002XWgfo0IKPOH"
+            "id": 102065757
           },
           "albumName": "七里香"
         },
@@ -7715,6 +7805,7 @@
           "title": "Brown Eyes",
           "artist": "Destiny's Child",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:36",
           "meta": {
             "songId": "003GZ3L414wIe7",
@@ -7748,8 +7839,7 @@
             "albumId": "002i2fEZ3Zodni",
             "strMediaMid": "001TjjLJ1CRJq6",
             "albumMid": "002i2fEZ3Zodni",
-            "id": 292774355,
-            "musicId": "003GZ3L414wIe7"
+            "id": 292774355
           },
           "albumName": "Survivor"
         },
@@ -7758,6 +7848,7 @@
           "title": "毒药",
           "artist": "Zealot周星星",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:35",
           "meta": {
             "songId": "002xgR8j2XIQLx",
@@ -7791,8 +7882,7 @@
             "albumId": "002PYAox24DahC",
             "strMediaMid": "000YYFiY3w0PjU",
             "albumMid": "002PYAox24DahC",
-            "id": 423655610,
-            "musicId": "002xgR8j2XIQLx"
+            "id": 423655610
           },
           "albumName": "毒药"
         },
@@ -7801,6 +7891,7 @@
           "title": "红豆",
           "artist": "王菲",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:16",
           "meta": {
             "songId": "0011nEwm2XPayS",
@@ -7834,8 +7925,7 @@
             "albumId": "001gn7g54ZEIKb",
             "strMediaMid": "0045WzXO2EcvI3",
             "albumMid": "001gn7g54ZEIKb",
-            "id": 1255742,
-            "musicId": "0011nEwm2XPayS"
+            "id": 1255742
           },
           "albumName": "唱游"
         },
@@ -7844,6 +7934,7 @@
           "title": "天天",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:15",
           "meta": {
             "songId": 150633,
@@ -7874,8 +7965,7 @@
                 "size": "28.39 MB"
               }
             },
-            "albumId": 15196,
-            "musicId": 150633
+            "albumId": 15196
           },
           "albumName": "I'm OK"
         },
@@ -7884,6 +7974,7 @@
           "title": "孤单心事",
           "artist": "蓝又时",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:28",
           "meta": {
             "songId": "000r7tET44xXjJ",
@@ -7917,8 +8008,7 @@
             "albumId": "000CVQke1bQj6f",
             "strMediaMid": "0029Dx3e1g7XTg",
             "albumMid": "000CVQke1bQj6f",
-            "id": 101304,
-            "musicId": "000r7tET44xXjJ"
+            "id": 101304
           },
           "albumName": "终极一班 电视剧原声带"
         },
@@ -7927,6 +8017,7 @@
           "title": "海阔天空",
           "artist": "BEYOND",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:24",
           "meta": {
             "songId": "001yS0N33yPm1B",
@@ -7960,8 +8051,7 @@
             "albumId": "002qcJuX3lO3EZ",
             "strMediaMid": "002MX8Ea4e5RDS",
             "albumMid": "002qcJuX3lO3EZ",
-            "id": 4835784,
-            "musicId": "001yS0N33yPm1B"
+            "id": 4835784
           },
           "albumName": "乐与怒"
         },
@@ -7970,6 +8060,7 @@
           "title": "Off The Hook",
           "artist": "Jeff Jarvis",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:52",
           "meta": {
             "songId": 2673161004,
@@ -8000,8 +8091,7 @@
                 "size": "27.27 MB"
               }
             },
-            "albumId": 271445417,
-            "musicId": 2673161004
+            "albumId": 271445417
           },
           "albumName": "Off The Hook"
         },
@@ -8010,6 +8100,7 @@
           "title": "平凡之路",
           "artist": "朴树",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:01",
           "meta": {
             "songId": "000T1Ws32MWrUj",
@@ -8043,8 +8134,7 @@
             "albumId": "002aRnZM0garaC",
             "strMediaMid": "002gKWXE1w1uv4",
             "albumMid": "002aRnZM0garaC",
-            "id": 7072290,
-            "musicId": "000T1Ws32MWrUj"
+            "id": 7072290
           },
           "albumName": "猎户星座"
         },
@@ -8053,6 +8143,7 @@
           "title": "起风了 (旧版)",
           "artist": "买辣椒也用券",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:12",
           "meta": {
             "songId": "0004jPDk2eB2dt",
@@ -8079,8 +8170,7 @@
             "albumId": "003j3NMw1ZBpsv",
             "strMediaMid": "000VlmgY2Xlput",
             "albumMid": "003j3NMw1ZBpsv",
-            "id": 202371397,
-            "musicId": "0004jPDk2eB2dt"
+            "id": 202371397
           },
           "albumName": "起风了 (旧版)"
         },
@@ -8089,6 +8179,7 @@
           "title": "最初的记忆",
           "artist": "徐佳莹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:16",
           "meta": {
             "songId": "000Ycay22sAWGR",
@@ -8122,8 +8213,7 @@
             "albumId": "001qHmKU29WX7K",
             "strMediaMid": "004LYtNE0drUYI",
             "albumMid": "001qHmKU29WX7K",
-            "id": 202474457,
-            "musicId": "000Ycay22sAWGR"
+            "id": 202474457
           },
           "albumName": "夏至未至 电视剧原声带"
         },
@@ -8132,6 +8222,7 @@
           "title": "轨迹",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:26",
           "meta": {
             "songId": "0036g6g628i2gI",
@@ -8165,8 +8256,7 @@
             "albumId": "001BGzMs369FzU",
             "strMediaMid": "0021XVFE34Wsbw",
             "albumMid": "001BGzMs369FzU",
-            "id": 97784,
-            "musicId": "0036g6g628i2gI"
+            "id": 97784
           },
           "albumName": "寻找周杰伦"
         },
@@ -8175,6 +8265,7 @@
           "title": "晚风",
           "artist": "Copy、BT07",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:22",
           "meta": {
             "songId": 1441758494,
@@ -8205,8 +8296,7 @@
                 "size": "38.76 MB"
               }
             },
-            "albumId": 88188476,
-            "musicId": 1441758494
+            "albumId": 88188476
           },
           "albumName": "晚风"
         },
@@ -8215,6 +8305,7 @@
           "title": "爱错",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:58",
           "meta": {
             "songId": "004fneUm24gD2c",
@@ -8248,8 +8339,7 @@
             "albumId": "002ElVxf43rOue",
             "strMediaMid": "000s4nTA3g90Ot",
             "albumMid": "002ElVxf43rOue",
-            "id": 105905415,
-            "musicId": "004fneUm24gD2c"
+            "id": 105905415
           },
           "albumName": "心中的日月"
         },
@@ -8258,6 +8348,7 @@
           "title": "偏爱",
           "artist": "张芸京",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:32",
           "meta": {
             "songId": "003Ho2cO2RXwUc",
@@ -8291,8 +8382,7 @@
             "albumId": "003ha6C92GRuVE",
             "strMediaMid": "000UA33L3tgRFz",
             "albumMid": "003ha6C92GRuVE",
-            "id": 473137,
-            "musicId": "003Ho2cO2RXwUc"
+            "id": 473137
           },
           "albumName": "破天荒"
         },
@@ -8301,6 +8391,7 @@
           "title": "海海海",
           "artist": "阿悄",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:06",
           "meta": {
             "songId": "003zgIEp0IaErZ",
@@ -8334,8 +8425,7 @@
             "albumId": "000O9iLI27iUFD",
             "strMediaMid": "001oYJcd4W5ZQA",
             "albumMid": "000O9iLI27iUFD",
-            "id": 4799985,
-            "musicId": "003zgIEp0IaErZ"
+            "id": 4799985
           },
           "albumName": "陪我去流浪"
         },
@@ -8344,6 +8434,7 @@
           "title": "恋人",
           "artist": "李荣浩",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:35",
           "meta": {
             "songId": 2600493765,
@@ -8381,8 +8472,7 @@
                 "size": "53.92 MB"
               }
             },
-            "albumId": 250748750,
-            "musicId": 2600493765
+            "albumId": 250748750
           },
           "albumName": "黑马"
         },
@@ -8391,6 +8481,7 @@
           "title": "蒲公英的约定",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:07",
           "meta": {
             "songId": "004Yi5BD3ksoAN",
@@ -8424,8 +8515,7 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "00140o6q3Jvfzr",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 102340965,
-            "musicId": "004Yi5BD3ksoAN"
+            "id": 102340965
           },
           "albumName": "我很忙"
         },
@@ -8434,6 +8524,7 @@
           "title": "带我去找夜生活",
           "artist": "告五人",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:59",
           "meta": {
             "songId": "000lu1gN36aAO9",
@@ -8467,8 +8558,7 @@
             "albumId": "000hAGW34YY1lL",
             "strMediaMid": "001tdtZt3xNXlh",
             "albumMid": "000hAGW34YY1lL",
-            "id": 247817510,
-            "musicId": "000lu1gN36aAO9"
+            "id": 247817510
           },
           "albumName": "带我去找夜生活"
         },
@@ -8477,6 +8567,7 @@
           "title": "Call of Silence",
           "artist": "澤野弘之",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "02:58",
           "meta": {
             "songId": "001W4LsO0FHzS6",
@@ -8510,8 +8601,7 @@
             "albumId": "003KlbID0ty3NB",
             "strMediaMid": "003Yq16w0xgYwq",
             "albumMid": "003KlbID0ty3NB",
-            "id": 202603056,
-            "musicId": "001W4LsO0FHzS6"
+            "id": 202603056
           },
           "albumName": "TVアニメ「進撃の巨人」Season 2 オリジナルサウンドトラック 音楽:澤野弘之"
         },
@@ -8520,6 +8610,7 @@
           "title": "爱的飞行日记",
           "artist": "周杰伦、杨瑞代",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:15",
           "meta": {
             "songId": "003CxS6w14OQyM",
@@ -8553,8 +8644,7 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "002AqbS73P79QU",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680285,
-            "musicId": "003CxS6w14OQyM"
+            "id": 680285
           },
           "albumName": "跨时代"
         },
@@ -8563,6 +8653,7 @@
           "title": "兰亭序",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:13",
           "meta": {
             "songId": "00128N3r2SYKMF",
@@ -8596,8 +8687,7 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "003VLsik0ztbIb",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 449201,
-            "musicId": "00128N3r2SYKMF"
+            "id": 449201
           },
           "albumName": "魔杰座"
         },
@@ -8606,6 +8696,7 @@
           "title": "倒影",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:54",
           "meta": {
             "songId": "003QrnHn2kR4FD",
@@ -8639,8 +8730,7 @@
             "albumId": "0042cH172YJ0mz",
             "strMediaMid": "004Ezp6D1zpR8V",
             "albumMid": "0042cH172YJ0mz",
-            "id": 361947427,
-            "musicId": "003QrnHn2kR4FD"
+            "id": 361947427
           },
           "albumName": "最伟大的作品"
         },
@@ -8649,6 +8739,7 @@
           "title": "絆",
           "artist": "miu-clips",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:30",
           "meta": {
             "songId": "004dipJ33HAegd",
@@ -8682,8 +8773,7 @@
             "albumId": "001Xyus70xgmxk",
             "strMediaMid": "001Rz5ke4V11Rz",
             "albumMid": "001Xyus70xgmxk",
-            "id": 7410195,
-            "musicId": "004dipJ33HAegd"
+            "id": 7410195
           },
           "albumName": "Rhythm of My Heart"
         },
@@ -8692,6 +8782,7 @@
           "title": "爱的回归线",
           "artist": "陈韵若、陈每文",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:17",
           "meta": {
             "songId": "002xpBxA13oPjq",
@@ -8725,8 +8816,7 @@
             "albumId": "0021xPKd4ZNJTU",
             "strMediaMid": "0021daQi4GRU8q",
             "albumMid": "0021xPKd4ZNJTU",
-            "id": 103002617,
-            "musicId": "002xpBxA13oPjq"
+            "id": 103002617
           },
           "albumName": "爱情公寓3 电视剧原声带"
         },
@@ -8735,6 +8825,7 @@
           "title": "Melody",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:29",
           "meta": {
             "songId": 150520,
@@ -8765,8 +8856,7 @@
                 "size": "25.95 MB"
               }
             },
-            "albumId": 15189,
-            "musicId": 150520
+            "albumId": 15189
           },
           "albumName": "Ultrasound 乐之路 1997-2003"
         },
@@ -8775,6 +8865,7 @@
           "title": "我爱你但是我要回家",
           "artist": "邵甲天 ET、Happer、无面小生、口古口古",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:14",
           "meta": {
             "songId": "0005MqU82hUztO",
@@ -8808,8 +8899,7 @@
             "albumId": "00450XP71D7GVA",
             "strMediaMid": "000GTqPj1uXJnE",
             "albumMid": "00450XP71D7GVA",
-            "id": 545065009,
-            "musicId": "0005MqU82hUztO"
+            "id": 545065009
           },
           "albumName": "我爱你但是我要回家"
         },
@@ -8818,6 +8908,7 @@
           "title": "INVITATION (Feat. 개코)",
           "artist": "JUNNY、GAEKO (개코)",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:11",
           "meta": {
             "songId": "001CCMTV3zldEx",
@@ -8851,8 +8942,7 @@
             "albumId": "002Oj5cK2sDXiy",
             "strMediaMid": "001CCMTV3zldEx",
             "albumMid": "002Oj5cK2sDXiy",
-            "id": 420367999,
-            "musicId": "001CCMTV3zldEx"
+            "id": 420367999
           },
           "albumName": "INVITATION (Feat. 개코)"
         },
@@ -8861,6 +8951,7 @@
           "title": "春娇与志明",
           "artist": "街道办GDC、欧阳耀莹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:24",
           "meta": {
             "songId": "004Uln1G2Aunqw",
@@ -8894,8 +8985,7 @@
             "albumId": "000lrXyA0MlEEo",
             "strMediaMid": "002w7V442Zlc1I",
             "albumMid": "000lrXyA0MlEEo",
-            "id": 205357640,
-            "musicId": "004Uln1G2Aunqw"
+            "id": 205357640
           },
           "albumName": "春娇与志明"
         },
@@ -8904,6 +8994,7 @@
           "title": "匆匆那年",
           "artist": "王菲",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:00",
           "meta": {
             "songId": "003KExF60zMMGK",
@@ -8937,8 +9028,7 @@
             "albumId": "0036eU2A4VBjo2",
             "strMediaMid": "001eUOj20fEQlk",
             "albumMid": "0036eU2A4VBjo2",
-            "id": 9103820,
-            "musicId": "003KExF60zMMGK"
+            "id": 9103820
           },
           "albumName": "匆匆那年"
         },
@@ -8947,6 +9037,7 @@
           "title": "说了再见",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:42",
           "meta": {
             "songId": "00265Jxe3JzXOJ",
@@ -8980,8 +9071,7 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "0031mygQ27fzdS",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680278,
-            "musicId": "00265Jxe3JzXOJ"
+            "id": 680278
           },
           "albumName": "跨时代"
         },
@@ -8990,6 +9080,7 @@
           "title": "情歌",
           "artist": "梁静茹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:20",
           "meta": {
             "songId": "0010BrWk2SucQr",
@@ -9023,8 +9114,7 @@
             "albumId": "002E4IXe1ESUij",
             "strMediaMid": "004bnTBJ3swyhU",
             "albumMid": "002E4IXe1ESUij",
-            "id": 462188,
-            "musicId": "0010BrWk2SucQr"
+            "id": 462188
           },
           "albumName": "静茹 & 情歌 别再为他流泪"
         },
@@ -9033,6 +9123,7 @@
           "title": "光辉岁月",
           "artist": "BEYOND",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:02",
           "meta": {
             "songId": "003JJd7a3kd908",
@@ -9066,8 +9157,7 @@
             "albumId": "001fyfTp1AzDni",
             "strMediaMid": "00009arN45BswN",
             "albumMid": "001fyfTp1AzDni",
-            "id": 100526346,
-            "musicId": "003JJd7a3kd908"
+            "id": 100526346
           },
           "albumName": "命运派对 - BEYOND"
         },
@@ -9076,6 +9166,7 @@
           "title": "还是分开",
           "artist": "张叶蕾",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:49",
           "meta": {
             "songId": "001s7VHs4KJR5f",
@@ -9095,8 +9186,7 @@
             "albumId": "001uFRm54Ij0cp",
             "strMediaMid": "000CuzOt3Lto80",
             "albumMid": "001uFRm54Ij0cp",
-            "id": 246017346,
-            "musicId": "001s7VHs4KJR5f"
+            "id": 246017346
           },
           "albumName": "还是分开"
         },
@@ -9105,6 +9195,7 @@
           "title": "浆果（one piece）",
           "artist": "Shake9.",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:21",
           "meta": {
             "songId": "0014uMof22aYOS",
@@ -9138,8 +9229,7 @@
             "albumId": "004ecxSG3meS62",
             "strMediaMid": "0014uMof22aYOS",
             "albumMid": "004ecxSG3meS62",
-            "id": 555014875,
-            "musicId": "0014uMof22aYOS"
+            "id": 555014875
           },
           "albumName": "浆果（one piece）"
         },
@@ -9148,6 +9238,7 @@
           "title": "感谢你曾来过",
           "artist": "Ayo97、周思涵",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:10",
           "meta": {
             "songId": "0042xeq137FRKW",
@@ -9181,8 +9272,7 @@
             "albumId": "000a933P3Ipjln",
             "strMediaMid": "004a7tbO3TFcO5",
             "albumMid": "000a933P3Ipjln",
-            "id": 205137019,
-            "musicId": "0042xeq137FRKW"
+            "id": 205137019
           },
           "albumName": "卧龙与酒"
         },
@@ -9191,6 +9281,7 @@
           "title": "特别的人",
           "artist": "方大同",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:19",
           "meta": {
             "songId": 28403111,
@@ -9221,8 +9312,7 @@
                 "size": "26.05 MB"
               }
             },
-            "albumId": 2759704,
-            "musicId": 28403111
+            "albumId": 2759704
           },
           "albumName": "危险世界"
         },
@@ -9231,6 +9321,7 @@
           "title": "匿名的好友",
           "artist": "杨丞琳",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:22",
           "meta": {
             "songId": "004XNJ8Y2iD3VL",
@@ -9264,8 +9355,7 @@
             "albumId": "000jcKFG0sQrD0",
             "strMediaMid": "001PS2xd3gLKyW",
             "albumMid": "000jcKFG0sQrD0",
-            "id": 648765,
-            "musicId": "004XNJ8Y2iD3VL"
+            "id": 648765
           },
           "albumName": "雨爱"
         },
@@ -9274,6 +9364,7 @@
           "title": "我们的爱",
           "artist": "F.I.R.飞儿乐团",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:47",
           "meta": {
             "songId": "000wyGAY1FfsZ9",
@@ -9307,8 +9398,7 @@
             "albumId": "0015qGHu3KjkCl",
             "strMediaMid": "000keYak2WajZA",
             "albumMid": "0015qGHu3KjkCl",
-            "id": 233557,
-            "musicId": "000wyGAY1FfsZ9"
+            "id": 233557
           },
           "albumName": "飞儿乐团"
         },
@@ -9317,6 +9407,7 @@
           "title": "不该 (with aMEI)",
           "artist": "周杰伦、张惠妹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:51",
           "meta": {
             "songId": "000sxzol11raSd",
@@ -9350,8 +9441,7 @@
             "albumId": "003RMaRI1iFoYd",
             "strMediaMid": "002c2zmA1yYLLl",
             "albumMid": "003RMaRI1iFoYd",
-            "id": 107192076,
-            "musicId": "000sxzol11raSd"
+            "id": 107192076
           },
           "albumName": "周杰伦的床边故事"
         },
@@ -9360,6 +9450,7 @@
           "title": "背对背拥抱",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "03:54",
           "meta": {
             "songId": "992040",
@@ -9390,8 +9481,7 @@
                 "size": "25.78MB"
               }
             },
-            "albumId": "64199",
-            "musicId": "992040"
+            "albumId": "64199"
           },
           "albumName": "100天"
         },
@@ -9400,6 +9490,7 @@
           "title": "最好的我",
           "artist": "房祖名、龚芝怡",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:13",
           "meta": {
             "songId": "003L3pwn1k2nzr",
@@ -9433,8 +9524,7 @@
             "albumId": "003AyZA81iG7nx",
             "strMediaMid": "0018ZPFM1QM1Tf",
             "albumMid": "003AyZA81iG7nx",
-            "id": 669564,
-            "musicId": "003L3pwn1k2nzr"
+            "id": 669564
           },
           "albumName": "乱"
         },
@@ -9443,6 +9533,7 @@
           "title": "七里香",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:59",
           "meta": {
             "songId": "004Z8Ihr0JIu5s",
@@ -9476,8 +9567,7 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "0012Ez0a1tFcOI",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065756,
-            "musicId": "004Z8Ihr0JIu5s"
+            "id": 102065756
           },
           "albumName": "七里香"
         },
@@ -9486,6 +9576,7 @@
           "title": "你听得到",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:50",
           "meta": {
             "songId": "002elTc93yuXu2",
@@ -9519,8 +9610,7 @@
             "albumId": "000MkMni19ClKG",
             "strMediaMid": "00282pUH3hzqBr",
             "albumMid": "000MkMni19ClKG",
-            "id": 5244390,
-            "musicId": "002elTc93yuXu2"
+            "id": 5244390
           },
           "albumName": "叶惠美"
         },
@@ -9529,6 +9619,7 @@
           "title": "你不知道的事",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:39",
           "meta": {
             "songId": 33497044,
@@ -9559,8 +9650,7 @@
                 "size": "51.26 MB"
               }
             },
-            "albumId": 3213252,
-            "musicId": 33497044
+            "albumId": 3213252
           },
           "albumName": "力宏二十 二十周年唯一精选"
         },
@@ -9569,6 +9659,7 @@
           "title": "红尘客栈",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:34",
           "meta": {
             "songId": "003xv4w313tZHV",
@@ -9602,8 +9693,7 @@
             "albumId": "003Ow85E3pnoqi",
             "strMediaMid": "000d5VXa1mFK4G",
             "albumMid": "003Ow85E3pnoqi",
-            "id": 5177680,
-            "musicId": "003xv4w313tZHV"
+            "id": 5177680
           },
           "albumName": "十二新作"
         },
@@ -9612,6 +9702,7 @@
           "title": "谁",
           "artist": "曲肖冰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:37",
           "meta": {
             "songId": "0011LjbJ0Jc26m",
@@ -9645,8 +9736,7 @@
             "albumId": "000WDNPt4XUrXs",
             "strMediaMid": "002aj3930j8Y6Q",
             "albumMid": "000WDNPt4XUrXs",
-            "id": 393949802,
-            "musicId": "0011LjbJ0Jc26m"
+            "id": 393949802
           },
           "albumName": "谁"
         },
@@ -9655,6 +9745,7 @@
           "title": "心墙",
           "artist": "郭静",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:47",
           "meta": {
             "songId": "001r8VMR24xJHa",
@@ -9688,8 +9779,7 @@
             "albumId": "003EHcB24J8t9Z",
             "strMediaMid": "001wfOff25XqLa",
             "albumMid": "003EHcB24J8t9Z",
-            "id": 474797,
-            "musicId": "001r8VMR24xJHa"
+            "id": 474797
           },
           "albumName": "在树上唱歌"
         },
@@ -9698,6 +9788,7 @@
           "title": "倒带 (Live)",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:36",
           "meta": {
             "songId": "0023O1LH0Ha1OO",
@@ -9731,8 +9822,7 @@
             "albumId": "0032ezFm3F53yO",
             "strMediaMid": "000RMljB3uJb2b",
             "albumMid": "0032ezFm3F53yO",
-            "id": 4962988,
-            "musicId": "0023O1LH0Ha1OO"
+            "id": 4962988
           },
           "albumName": "周杰伦 2004 无与伦比 演唱会 Live CD"
         },
@@ -9741,6 +9831,7 @@
           "title": "อยากร้องดังดัง",
           "artist": "Palmy",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "03:56",
           "meta": {
             "songId": "51551063",
@@ -9771,8 +9862,7 @@
                 "size": "28.42MB"
               }
             },
-            "albumId": "538555",
-            "musicId": "51551063"
+            "albumId": "538555"
           },
           "albumName": "Palmy"
         },
@@ -9781,6 +9871,7 @@
           "title": "如果的事",
           "artist": "夏城南",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:38",
           "meta": {
             "songId": "004JumfB2105J4",
@@ -9814,8 +9905,7 @@
             "albumId": "000Zuudz1wnuQQ",
             "strMediaMid": "003gz1KJ4Hc23W",
             "albumMid": "000Zuudz1wnuQQ",
-            "id": 507773683,
-            "musicId": "004JumfB2105J4"
+            "id": 507773683
           },
           "albumName": "如果的事"
         },
@@ -9824,6 +9914,7 @@
           "title": "好久不见",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:11",
           "meta": {
             "songId": "002RqWle4FvqRy",
@@ -9857,8 +9948,7 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "004237Ub3zJ0T7",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680281,
-            "musicId": "002RqWle4FvqRy"
+            "id": 680281
           },
           "albumName": "跨时代"
         },
@@ -9867,6 +9957,7 @@
           "title": "Cry For Me (feat. Ami) (为我哭泣)",
           "artist": "Michita",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:02",
           "meta": {
             "songId": "004Drt082CV5gf",
@@ -9900,8 +9991,7 @@
             "albumId": "004Tm0RJ36QLOF",
             "strMediaMid": "0018C5n51EwDfY",
             "albumMid": "004Tm0RJ36QLOF",
-            "id": 201288138,
-            "musicId": "004Drt082CV5gf"
+            "id": 201288138
           },
           "albumName": "Pureness"
         },
@@ -9910,6 +10000,7 @@
           "title": "越来越不懂",
           "artist": "蔡健雅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:09",
           "meta": {
             "songId": "0037OKVx2ybIUT",
@@ -9943,8 +10034,7 @@
             "albumId": "001VqGlj2Oj52k",
             "strMediaMid": "004YYtAr14KOwr",
             "albumMid": "001VqGlj2Oj52k",
-            "id": 102191338,
-            "musicId": "0037OKVx2ybIUT"
+            "id": 102191338
           },
           "albumName": "Goodbye & Hello"
         },
@@ -9953,6 +10043,7 @@
           "title": "我想念",
           "artist": "汪苏泷",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:44",
           "meta": {
             "songId": "000bDqin1gYB66",
@@ -9986,8 +10077,7 @@
             "albumId": "001PSxRj3szxIV",
             "strMediaMid": "002OvJsQ4Pl9R7",
             "albumMid": "001PSxRj3szxIV",
-            "id": 423519525,
-            "musicId": "000bDqin1gYB66"
+            "id": 423519525
           },
           "albumName": "我想念"
         },
@@ -9996,6 +10086,7 @@
           "title": "梦中的婚礼",
           "artist": "Richard Clayderman",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "02:42",
           "meta": {
             "songId": "003BiYM71E0j7X",
@@ -10029,8 +10120,7 @@
             "albumId": "003iw6EK2YWEju",
             "strMediaMid": "000AQNVz26uG6D",
             "albumMid": "003iw6EK2YWEju",
-            "id": 777379,
-            "musicId": "003BiYM71E0j7X"
+            "id": 777379
           },
           "albumName": "理查德·克莱德曼钢琴曲全集-水边的阿狄丽娜"
         },
@@ -10039,6 +10129,7 @@
           "title": "东风破",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:15",
           "meta": {
             "songId": "003uEbEr0jcW7c",
@@ -10072,8 +10163,7 @@
             "albumId": "000MkMni19ClKG",
             "strMediaMid": "002DidUP2OXR90",
             "albumMid": "000MkMni19ClKG",
-            "id": 97775,
-            "musicId": "003uEbEr0jcW7c"
+            "id": 97775
           },
           "albumName": "叶惠美"
         },
@@ -10082,6 +10172,7 @@
           "title": "普通朋友",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:15",
           "meta": {
             "songId": "004FITZG2U6rAF",
@@ -10115,8 +10206,7 @@
             "albumId": "002PjDkE14OUkV",
             "strMediaMid": "001UqObA1rYpDp",
             "albumMid": "002PjDkE14OUkV",
-            "id": 4966546,
-            "musicId": "004FITZG2U6rAF"
+            "id": 4966546
           },
           "albumName": "I'm OK"
         },
@@ -10125,6 +10215,7 @@
           "title": "那些你很冒险的梦",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:04",
           "meta": {
             "songId": "002kADrZ01iC2L",
@@ -10158,8 +10249,7 @@
             "albumId": "002PQCmo2azasb",
             "strMediaMid": "001d0uA21Z3ySv",
             "albumMid": "002PQCmo2azasb",
-            "id": 102388808,
-            "musicId": "002kADrZ01iC2L"
+            "id": 102388808
           },
           "albumName": "学不会"
         },
@@ -10168,6 +10258,7 @@
           "title": "最好的安排",
           "artist": "曲婉婷",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:10",
           "meta": {
             "songId": "000XKR0V01Q3dd",
@@ -10201,8 +10292,7 @@
             "albumId": "001OagqO2X2XiO",
             "strMediaMid": "001z4EMU0nN2kF",
             "albumMid": "001OagqO2X2XiO",
-            "id": 107699505,
-            "musicId": "000XKR0V01Q3dd"
+            "id": 107699505
           },
           "albumName": "最好的安排"
         },
@@ -10211,6 +10301,7 @@
           "title": "夜的第七章",
           "artist": "周杰伦、潘儿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:48",
           "meta": {
             "songId": "0010ibBn4bYFTk",
@@ -10244,8 +10335,7 @@
             "albumId": "002jLGWe16Tf1H",
             "strMediaMid": "003uJhTW0AubI7",
             "albumMid": "002jLGWe16Tf1H",
-            "id": 466722,
-            "musicId": "0010ibBn4bYFTk"
+            "id": 466722
           },
           "albumName": "依然范特西"
         },
@@ -10254,6 +10344,7 @@
           "title": "我是真的爱上你",
           "artist": "王杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "05:02",
           "meta": {
             "songId": 156820,
@@ -10284,8 +10375,7 @@
                 "size": "31.19 MB"
               }
             },
-            "albumId": 15785,
-            "musicId": 156820
+            "albumId": 15785
           },
           "albumName": "爱与梦"
         },
@@ -10294,6 +10384,7 @@
           "title": "烟花易冷",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:23",
           "meta": {
             "songId": "004emQMs09Z1lz",
@@ -10327,8 +10418,7 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "004O8FM52iGQnX",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680279,
-            "musicId": "004emQMs09Z1lz"
+            "id": 680279
           },
           "albumName": "跨时代"
         },
@@ -10337,6 +10427,7 @@
           "title": "空心",
           "artist": "光泽",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:39",
           "meta": {
             "songId": "22874360",
@@ -10367,8 +10458,7 @@
                 "size": "29.56MB"
               }
             },
-            "albumId": "2175761",
-            "musicId": "22874360"
+            "albumId": "2175761"
           },
           "albumName": "光泽"
         },
@@ -10377,6 +10467,7 @@
           "title": "反方向的钟",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:18",
           "meta": {
             "songId": "0017K7gL4WYnw2",
@@ -10410,8 +10501,7 @@
             "albumId": "000f01724fd7TH",
             "strMediaMid": "00400jk23JDWwJ",
             "albumMid": "000f01724fd7TH",
-            "id": 97759,
-            "musicId": "0017K7gL4WYnw2"
+            "id": 97759
           },
           "albumName": "Jay"
         },
@@ -10420,6 +10510,7 @@
           "title": "不能说的秘密",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:56",
           "meta": {
             "songId": "002MXZNu1GToOk",
@@ -10453,8 +10544,7 @@
             "albumId": "001UP7mW458ipG",
             "strMediaMid": "000cZNr42YkLl1",
             "albumMid": "001UP7mW458ipG",
-            "id": 403778,
-            "musicId": "002MXZNu1GToOk"
+            "id": 403778
           },
           "albumName": "不能说的秘密 电影原声带"
         },
@@ -10463,6 +10553,7 @@
           "title": "身骑白马",
           "artist": "徐佳莹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:13",
           "meta": {
             "songId": "004coY9R3he5Oh",
@@ -10496,8 +10587,7 @@
             "albumId": "000cchEp2CGNEf",
             "strMediaMid": "000sy6U01nQY9w",
             "albumMid": "000cchEp2CGNEf",
-            "id": 7063431,
-            "musicId": "004coY9R3he5Oh"
+            "id": 7063431
           },
           "albumName": "LaLa首张创作专辑"
         },
@@ -10506,6 +10596,7 @@
           "title": "一路向北",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:55",
           "meta": {
             "songId": "001xd0HI0X9GNq",
@@ -10539,8 +10630,7 @@
             "albumId": "002MAeob3zLXwZ",
             "strMediaMid": "004cZvLj1qDq4A",
             "albumMid": "002MAeob3zLXwZ",
-            "id": 5105986,
-            "musicId": "001xd0HI0X9GNq"
+            "id": 5105986
           },
           "albumName": "J III MP3 Player"
         },
@@ -10549,6 +10639,7 @@
           "title": "太聪明",
           "artist": "陈绮贞",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:23",
           "meta": {
             "songId": "001z3G5r2M3KZj",
@@ -10582,8 +10673,7 @@
             "albumId": "000zebjW3TlPWh",
             "strMediaMid": "003tiVqE2QAoEa",
             "albumMid": "000zebjW3TlPWh",
-            "id": 4830076,
-            "musicId": "001z3G5r2M3KZj"
+            "id": 4830076
           },
           "albumName": "Groupies 吉他手"
         },
@@ -10592,6 +10682,7 @@
           "title": "一样的月光",
           "artist": "徐佳莹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:00",
           "meta": {
             "songId": "001KyJTt1kbkfP",
@@ -10625,8 +10716,7 @@
             "albumId": "000cchEp2CGNEf",
             "strMediaMid": "0017KotJ046cMc",
             "albumMid": "000cchEp2CGNEf",
-            "id": 7063423,
-            "musicId": "001KyJTt1kbkfP"
+            "id": 7063423
           },
           "albumName": "LaLa首张创作专辑"
         },
@@ -10635,6 +10725,7 @@
           "title": "富士山下",
           "artist": "陈奕迅",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:19",
           "meta": {
             "songId": "003aAPj81VWrbL",
@@ -10668,8 +10759,7 @@
             "albumId": "004Z85XP1c25b7",
             "strMediaMid": "001dXZ352YGvqU",
             "albumMid": "004Z85XP1c25b7",
-            "id": 260678,
-            "musicId": "003aAPj81VWrbL"
+            "id": 260678
           },
           "albumName": "What's Going On...?"
         },
@@ -10678,6 +10768,7 @@
           "title": "我不难过",
           "artist": "孙燕姿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:20",
           "meta": {
             "songId": "001fsNdn1zuZnA",
@@ -10711,8 +10802,7 @@
             "albumId": "004VSvF52mQoQp",
             "strMediaMid": "000ao2Na47ZtsG",
             "albumMid": "004VSvF52mQoQp",
-            "id": 8136,
-            "musicId": "001fsNdn1zuZnA"
+            "id": 8136
           },
           "albumName": "未完成"
         },
@@ -10721,6 +10811,7 @@
           "title": "后来",
           "artist": "刘若英",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:41",
           "meta": {
             "songId": "000XeLXA3X8CTH",
@@ -10754,8 +10845,7 @@
             "albumId": "0017zqT34WuQwa",
             "strMediaMid": "004ZBSIW3ExpkS",
             "albumMid": "0017zqT34WuQwa",
-            "id": 4830150,
-            "musicId": "000XeLXA3X8CTH"
+            "id": 4830150
           },
           "albumName": "我等你"
         },
@@ -10764,6 +10854,7 @@
           "title": "最后一页",
           "artist": "江语晨",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:05",
           "meta": {
             "songId": "004INdnu0H2fok",
@@ -10797,8 +10888,7 @@
             "albumId": "003FO4XF40Ky8L",
             "strMediaMid": "001PUobI1fa8n5",
             "albumMid": "003FO4XF40Ky8L",
-            "id": 721636,
-            "musicId": "004INdnu0H2fok"
+            "id": 721636
           },
           "albumName": "恋习"
         },
@@ -10807,6 +10897,7 @@
           "title": "讨厌红楼梦",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:02",
           "meta": {
             "songId": 150560,
@@ -10837,8 +10928,7 @@
                 "size": "26.98 MB"
               }
             },
-            "albumId": 15190,
-            "musicId": 150560
+            "albumId": 15190
           },
           "albumName": "黑色柳丁"
         },
@@ -10847,6 +10937,7 @@
           "title": "我不配",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:48",
           "meta": {
             "songId": "001T3JAT15palI",
@@ -10880,8 +10971,7 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "001JSgnB2LDUqI",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 102700397,
-            "musicId": "001T3JAT15palI"
+            "id": 102700397
           },
           "albumName": "我很忙"
         },
@@ -10890,6 +10980,7 @@
           "title": "曹操",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:02",
           "meta": {
             "songId": 108795,
@@ -10920,8 +11011,7 @@
                 "size": "28.22 MB"
               }
             },
-            "albumId": 10792,
-            "musicId": 108795
+            "albumId": 10792
           },
           "albumName": "曹操"
         },
@@ -10930,6 +11020,7 @@
           "title": "戒不掉 (原声版)",
           "artist": "欧阳耀莹",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:06",
           "meta": {
             "songId": "004gXnCs2d1vUu",
@@ -10963,8 +11054,7 @@
             "albumId": "0026Sa931ixlKN",
             "strMediaMid": "002ms5mp2ORFeo",
             "albumMid": "0026Sa931ixlKN",
-            "id": 215442358,
-            "musicId": "004gXnCs2d1vUu"
+            "id": 215442358
           },
           "albumName": "戒不掉（原声版）"
         },
@@ -10973,6 +11063,7 @@
           "title": "园游会",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:15",
           "meta": {
             "songId": "003nEQHr3Ceet5",
@@ -11006,8 +11097,7 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "003RCeQW4JBZi3",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065753,
-            "musicId": "003nEQHr3Ceet5"
+            "id": 102065753
           },
           "albumName": "七里香"
         },
@@ -11016,6 +11106,7 @@
           "title": "安静",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:34",
           "meta": {
             "songId": "000amRvH3wxv56",
@@ -11049,8 +11140,7 @@
             "albumId": "000I5jJB3blWeN",
             "strMediaMid": "003QLRda0tLCuz",
             "albumMid": "000I5jJB3blWeN",
-            "id": 97743,
-            "musicId": "000amRvH3wxv56"
+            "id": 97743
           },
           "albumName": "范特西"
         },
@@ -11059,6 +11149,7 @@
           "title": "遗失的心跳",
           "artist": "萧亚轩",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:36",
           "meta": {
             "songId": "001SfWuO0R59UB",
@@ -11092,8 +11183,7 @@
             "albumId": "0015urWx3D6MVh",
             "strMediaMid": "001jcEXQ1kcE6D",
             "albumMid": "0015urWx3D6MVh",
-            "id": 3583636,
-            "musicId": "001SfWuO0R59UB"
+            "id": 3583636
           },
           "albumName": "SUPER GIRL 爱无畏"
         },
@@ -11102,6 +11192,7 @@
           "title": "我的歌声里",
           "artist": "曲婉婷",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:36",
           "meta": {
             "songId": "003lIGUw2EDXaG",
@@ -11135,8 +11226,7 @@
             "albumId": "001ZEgp33CTpK9",
             "strMediaMid": "002fvzbK16IOfO",
             "albumMid": "001ZEgp33CTpK9",
-            "id": 1319051,
-            "musicId": "003lIGUw2EDXaG"
+            "id": 1319051
           },
           "albumName": "Everything In The World (Deluxe Version)"
         },
@@ -11145,6 +11235,7 @@
           "title": "江南",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:27",
           "meta": {
             "songId": "004TXEXY2G2c7C",
@@ -11178,8 +11269,7 @@
             "albumId": "000y5gq7449K9I",
             "strMediaMid": "003NikJo0a0uzm",
             "albumMid": "000y5gq7449K9I",
-            "id": 9063002,
-            "musicId": "004TXEXY2G2c7C"
+            "id": 9063002
           },
           "albumName": "第二天堂"
         },
@@ -11188,6 +11278,7 @@
           "title": "我们俩",
           "artist": "郭顶",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:13",
           "meta": {
             "songId": "003MASv802hpJ7",
@@ -11221,8 +11312,7 @@
             "albumId": "003sMyYb4HZAAz",
             "strMediaMid": "003Fdjnl1Zft7e",
             "albumMid": "003sMyYb4HZAAz",
-            "id": 105413206,
-            "musicId": "003MASv802hpJ7"
+            "id": 105413206
           },
           "albumName": "微微"
         },
@@ -11231,6 +11321,7 @@
           "title": "南山南",
           "artist": "马頔",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "05:23",
           "meta": {
             "songId": 29436904,
@@ -11261,8 +11352,7 @@
                 "size": "29.48 MB"
               }
             },
-            "albumId": 3027098,
-            "musicId": 29436904
+            "albumId": 3027098
           },
           "albumName": "南山南"
         },
@@ -11271,6 +11361,7 @@
           "title": "我是如此相信",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:26",
           "meta": {
             "songId": "001PLl3C4gPSCI",
@@ -11304,8 +11395,7 @@
             "albumId": "001hGx1Z0so1YX",
             "strMediaMid": "0026vygJ4CU55Z",
             "albumMid": "001hGx1Z0so1YX",
-            "id": 247261229,
-            "musicId": "001PLl3C4gPSCI"
+            "id": 247261229
           },
           "albumName": "我是如此相信"
         },
@@ -11314,6 +11404,7 @@
           "title": "爱，很简单",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:29",
           "meta": {
             "songId": "001yZ7Tf0kudte",
@@ -11347,8 +11438,7 @@
             "albumId": "003ROVwj4PqLPa",
             "strMediaMid": "000Unckg0rpEGg",
             "albumMid": "003ROVwj4PqLPa",
-            "id": 7090,
-            "musicId": "001yZ7Tf0kudte"
+            "id": 7090
           },
           "albumName": "陶喆同名专辑"
         },
@@ -11357,6 +11447,7 @@
           "title": "哪里都是你",
           "artist": "队长",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:42",
           "meta": {
             "songId": "000DwlYJ09mLoO",
@@ -11390,8 +11481,7 @@
             "albumId": "000Vwygr4Y8BPi",
             "strMediaMid": "003bFUaM0zmS7U",
             "albumMid": "000Vwygr4Y8BPi",
-            "id": 229103825,
-            "musicId": "000DwlYJ09mLoO"
+            "id": 229103825
           },
           "albumName": "哪里都是你"
         },
@@ -11400,6 +11490,7 @@
           "title": "阳光下的星星",
           "artist": "金海心",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:43",
           "meta": {
             "songId": "003qg14v0f1gf2",
@@ -11433,8 +11524,7 @@
             "albumId": "002GztkF3XGiCw",
             "strMediaMid": "0041pq8M36pQPL",
             "albumMid": "002GztkF3XGiCw",
-            "id": 100654,
-            "musicId": "003qg14v0f1gf2"
+            "id": 100654
           },
           "albumName": "独立日"
         },
@@ -11443,6 +11533,7 @@
           "title": "我看过",
           "artist": "Zealot周星星",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "02:44",
           "meta": {
             "songId": "003YSyOz0zXwF3",
@@ -11476,8 +11567,7 @@
             "albumId": "003TNFK24Go1p2",
             "strMediaMid": "0021GcJG1265WM",
             "albumMid": "003TNFK24Go1p2",
-            "id": 270350377,
-            "musicId": "003YSyOz0zXwF3"
+            "id": 270350377
           },
           "albumName": "我看过"
         },
@@ -11486,6 +11576,7 @@
           "title": "说好不哭 (with 五月天阿信)",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:42",
           "meta": {
             "songId": "001qvvgF38HVc4",
@@ -11519,8 +11610,7 @@
             "albumId": "002gBTVk4JEE2T",
             "strMediaMid": "000XyvDi3asi7v",
             "albumMid": "002gBTVk4JEE2T",
-            "id": 237773700,
-            "musicId": "001qvvgF38HVc4"
+            "id": 237773700
           },
           "albumName": "说好不哭（with 五月天阿信）"
         },
@@ -11529,6 +11619,7 @@
           "title": "盛夏的果实",
           "artist": "莫文蔚",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:10",
           "meta": {
             "songId": 277382,
@@ -11559,8 +11650,7 @@
                 "size": "23.71 MB"
               }
             },
-            "albumId": 27539,
-            "musicId": 277382
+            "albumId": 27539
           },
           "albumName": "含情莫莫 莫文蔚全精选辑"
         },
@@ -11569,6 +11659,7 @@
           "title": "写不完的温柔",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:58",
           "meta": {
             "songId": "002O1ZfK1pIVK2",
@@ -11602,8 +11693,7 @@
             "albumId": "000HZzEx0QIMNM",
             "strMediaMid": "0007nUJH3DxZbB",
             "albumMid": "000HZzEx0QIMNM",
-            "id": 680055,
-            "musicId": "002O1ZfK1pIVK2"
+            "id": 680055
           },
           "albumName": "18..."
         },
@@ -11612,6 +11702,7 @@
           "title": "曾经的你",
           "artist": "许巍",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:21",
           "meta": {
             "songId": "004XcdPX08dOus",
@@ -11645,8 +11736,7 @@
             "albumId": "000lrk6m1fk7tl",
             "strMediaMid": "001mcnKR2Vhzhk",
             "albumMid": "000lrk6m1fk7tl",
-            "id": 95199,
-            "musicId": "004XcdPX08dOus"
+            "id": 95199
           },
           "albumName": "每一刻都是崭新的"
         },
@@ -11655,6 +11745,7 @@
           "title": "time machine (feat. aren park) (Original Mix)",
           "artist": "mj apanay、aren park",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:45",
           "meta": {
             "songId": "0041nTYP2qqXlT",
@@ -11688,8 +11779,7 @@
             "albumId": "003WnsEM19sUJx",
             "strMediaMid": "002bP0wh0eMuNH",
             "albumMid": "003WnsEM19sUJx",
-            "id": 504985691,
-            "musicId": "0041nTYP2qqXlT"
+            "id": 504985691
           },
           "albumName": "time machine (feat. aren park) (Original Mix)"
         },
@@ -11698,6 +11788,7 @@
           "title": "我的美丽 (feat.海洋Bo)",
           "artist": "海洋Bo、高睿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:04",
           "meta": {
             "songId": "003H4Ctm1YPELn",
@@ -11731,8 +11822,7 @@
             "albumId": "004CPZur1J9EnO",
             "strMediaMid": "001GvOTY14O43e",
             "albumMid": "004CPZur1J9EnO",
-            "id": 434152989,
-            "musicId": "003H4Ctm1YPELn"
+            "id": 434152989
           },
           "albumName": "我的美丽 (feat.海洋Bo)"
         },
@@ -11741,6 +11831,7 @@
           "title": "遇见",
           "artist": "孙燕姿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:30",
           "meta": {
             "songId": "001xJbdb2MBaaz",
@@ -11774,8 +11865,7 @@
             "albumId": "002ehzTm0TxXC2",
             "strMediaMid": "000LBTkR0Wn7Qt",
             "albumMid": "002ehzTm0TxXC2",
-            "id": 8145,
-            "musicId": "001xJbdb2MBaaz"
+            "id": 8145
           },
           "albumName": "The Moment"
         },
@@ -11784,6 +11874,7 @@
           "title": "小小",
           "artist": "容祖儿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:24",
           "meta": {
             "songId": "002ReDzj13wRz0",
@@ -11817,8 +11908,7 @@
             "albumId": "0045sZAv2PGNvH",
             "strMediaMid": "002PhRiv0U7n34",
             "albumMid": "0045sZAv2PGNvH",
-            "id": 4829843,
-            "musicId": "002ReDzj13wRz0"
+            "id": 4829843
           },
           "albumName": "小小"
         },
@@ -11827,6 +11917,7 @@
           "title": "太阳",
           "artist": "邱振哲 (Qiu Pika)",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:22",
           "meta": {
             "songId": "0020EsCs3jHwB8",
@@ -11860,8 +11951,7 @@
             "albumId": "003UYXH30UI0jl",
             "strMediaMid": "001NquRs25fbTj",
             "albumMid": "003UYXH30UI0jl",
-            "id": 200711958,
-            "musicId": "0020EsCs3jHwB8"
+            "id": 200711958
           },
           "albumName": "太阳"
         },
@@ -11870,6 +11960,7 @@
           "title": "天黑黑",
           "artist": "孙燕姿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:56",
           "meta": {
             "songId": "000CbUE00I998M",
@@ -11903,8 +11994,7 @@
             "albumId": "002UZ9ob4Ecg0S",
             "strMediaMid": "002w002b3rlbU9",
             "albumMid": "002UZ9ob4Ecg0S",
-            "id": 5211222,
-            "musicId": "000CbUE00I998M"
+            "id": 5211222
           },
           "albumName": "孙燕姿同名专辑"
         },
@@ -11913,6 +12003,7 @@
           "title": "心跳",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:23",
           "meta": {
             "songId": "459553",
@@ -11943,8 +12034,7 @@
                 "size": "28.99MB"
               }
             },
-            "albumId": "31784",
-            "musicId": "459553"
+            "albumId": "31784"
           },
           "albumName": "心·跳"
         },
@@ -11953,6 +12043,7 @@
           "title": "半句再见",
           "artist": "孙燕姿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:02",
           "meta": {
             "songId": "0042ih853gboG4",
@@ -11986,8 +12077,7 @@
             "albumId": "003c8Hsp0OrnXY",
             "strMediaMid": "004ebJ1X0O1yl6",
             "albumMid": "003c8Hsp0OrnXY",
-            "id": 213446637,
-            "musicId": "0042ih853gboG4"
+            "id": 213446637
           },
           "albumName": "半句再见"
         },
@@ -11996,6 +12086,7 @@
           "title": "봄눈 (春雪)",
           "artist": "10CM",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:21",
           "meta": {
             "songId": "003VkWnt4HgUfC",
@@ -12029,8 +12120,7 @@
             "albumId": "002BEQZM2XQORG",
             "strMediaMid": "003VkWnt4HgUfC",
             "albumMid": "002BEQZM2XQORG",
-            "id": 489447473,
-            "musicId": "003VkWnt4HgUfC"
+            "id": 489447473
           },
           "albumName": "선재 업고 튀어 OST Part 8 (Lovely Runner, Pt. 8 (Original Soundtrack))"
         },
@@ -12039,6 +12129,7 @@
           "title": "关键词",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:30",
           "meta": {
             "songId": "001OeHvA0NASwT",
@@ -12072,8 +12163,7 @@
             "albumId": "004Tvu0F207cps",
             "strMediaMid": "0020sxUb2vNhoQ",
             "albumMid": "004Tvu0F207cps",
-            "id": 105393420,
-            "musicId": "001OeHvA0NASwT"
+            "id": 105393420
           },
           "albumName": "和自己对话 From M.E. To Myself"
         },
@@ -12082,6 +12172,7 @@
           "title": "裹着心的光",
           "artist": "林俊杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:33",
           "meta": {
             "songId": "003R10oC1w6vur",
@@ -12115,8 +12206,7 @@
             "albumId": "004LFNMl1kvYuJ",
             "strMediaMid": "000IZZ524R6Isl",
             "albumMid": "004LFNMl1kvYuJ",
-            "id": 313271033,
-            "musicId": "003R10oC1w6vur"
+            "id": 313271033
           },
           "albumName": "裹着心的光"
         },
@@ -12125,6 +12215,7 @@
           "title": "枫",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:35",
           "meta": {
             "songId": "118987",
@@ -12155,8 +12246,7 @@
                 "size": "29.18MB"
               }
             },
-            "albumId": "14466",
-            "musicId": "118987"
+            "albumId": "14466"
           },
           "albumName": "十一月的萧邦"
         },
@@ -12165,6 +12255,7 @@
           "title": "你走以后1.0",
           "artist": "王恩信Est、二胖u（王訫）",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:54",
           "meta": {
             "songId": 1363205817,
@@ -12195,8 +12286,7 @@
                 "size": "24.31 MB"
               }
             },
-            "albumId": 78883169,
-            "musicId": 1363205817
+            "albumId": 78883169
           },
           "albumName": "你走以后1.0"
         },
@@ -12205,6 +12295,7 @@
           "title": "春雨里洗过的太阳",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:51",
           "meta": {
             "songId": 25642139,
@@ -12235,8 +12326,7 @@
                 "size": "55.43 MB"
               }
             },
-            "albumId": 2263099,
-            "musicId": 25642139
+            "albumId": 2263099
           },
           "albumName": "火力全开 (新歌+精选)"
         },
@@ -12245,6 +12335,7 @@
           "title": "你在 不在",
           "artist": "郭采洁",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:23",
           "meta": {
             "songId": 233921,
@@ -12275,8 +12366,7 @@
                 "size": "29.66 MB"
               }
             },
-            "albumId": 23495,
-            "musicId": 233921
+            "albumId": 23495
           },
           "albumName": "爱异想"
         },
@@ -12285,6 +12375,7 @@
           "title": "开始懂了",
           "artist": "孙燕姿",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:31",
           "meta": {
             "songId": "003PSWcB4EDl6P",
@@ -12318,8 +12409,7 @@
             "albumId": "004KRIQr1oCp2A",
             "strMediaMid": "003YaA2o3gdwCd",
             "albumMid": "004KRIQr1oCp2A",
-            "id": 5646,
-            "musicId": "003PSWcB4EDl6P"
+            "id": 5646
           },
           "albumName": "我要的幸福"
         },
@@ -12328,6 +12418,7 @@
           "title": "后会无期",
           "artist": "汪苏泷、徐良",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:31",
           "meta": {
             "songId": "004gZy7l1GYJ1Q",
@@ -12361,8 +12452,7 @@
             "albumId": "002apRhZ4Bq99d",
             "strMediaMid": "002SiqQJ2siqXp",
             "albumMid": "002apRhZ4Bq99d",
-            "id": 7112743,
-            "musicId": "004gZy7l1GYJ1Q"
+            "id": 7112743
           },
           "albumName": "不良少年"
         },
@@ -12371,6 +12461,7 @@
           "title": "就是爱你",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:23",
           "meta": {
             "songId": "004W7UED0x3pqD",
@@ -12404,8 +12495,7 @@
             "albumId": "003ofGzS3C23Ow",
             "strMediaMid": "000c72vs0aRony",
             "albumMid": "003ofGzS3C23Ow",
-            "id": 5110,
-            "musicId": "004W7UED0x3pqD"
+            "id": 5110
           },
           "albumName": "太平盛世"
         },
@@ -12414,6 +12504,7 @@
           "title": "ありがとう…",
           "artist": "KOKIA",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:08",
           "meta": {
             "songId": "002gcAdb31SCb6",
@@ -12447,8 +12538,7 @@
             "albumId": "002Umlj94bTmHQ",
             "strMediaMid": "002gcAdb31SCb6",
             "albumMid": "002Umlj94bTmHQ",
-            "id": 216483178,
-            "musicId": "002gcAdb31SCb6"
+            "id": 216483178
           },
           "albumName": "ありがとう..."
         },
@@ -12457,6 +12547,7 @@
           "title": "天使的翅膀",
           "artist": "安琥",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:40",
           "meta": {
             "songId": 60102,
@@ -12487,8 +12578,7 @@
                 "size": "23.53 MB"
               }
             },
-            "albumId": 5846,
-            "musicId": 60102
+            "albumId": 5846
           },
           "albumName": "天使的翅膀"
         },
@@ -12497,6 +12587,7 @@
           "title": "如果爱忘了",
           "artist": "戚薇",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:59",
           "meta": {
             "songId": "002qKq0c25SbYq",
@@ -12530,8 +12621,7 @@
             "albumId": "001AJcVl2JB8DD",
             "strMediaMid": "000QXzmA20LzBl",
             "albumMid": "001AJcVl2JB8DD",
-            "id": 938054,
-            "musicId": "002qKq0c25SbYq"
+            "id": 938054
           },
           "albumName": "如果爱忘了"
         },
@@ -12540,6 +12630,7 @@
           "title": "月亮之矢",
           "artist": "孤矢、虞娱",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:54",
           "meta": {
             "songId": "001vsrTz3T07CY",
@@ -12573,8 +12664,7 @@
             "albumId": "000R2o7m1VetTi",
             "strMediaMid": "000M0Gfa3T9WKA",
             "albumMid": "000R2o7m1VetTi",
-            "id": 212675141,
-            "musicId": "001vsrTz3T07CY"
+            "id": 212675141
           },
           "albumName": "来次度喂"
         },
@@ -12583,6 +12673,7 @@
           "title": "寂寞烟火",
           "artist": "蓝心羽",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:12",
           "meta": {
             "songId": "0004zcfr0neC9O",
@@ -12616,8 +12707,7 @@
             "albumId": "001fqR3749jFpE",
             "strMediaMid": "0007sbDk23uNVG",
             "albumMid": "001fqR3749jFpE",
-            "id": 219165837,
-            "musicId": "0004zcfr0neC9O"
+            "id": 219165837
           },
           "albumName": "寂寞烟火"
         },
@@ -12626,6 +12716,7 @@
           "title": "我们的明天",
           "artist": "鹿晗",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:52",
           "meta": {
             "songId": "000aKw3L1eVeys",
@@ -12659,8 +12750,7 @@
             "albumId": "000YgAKk1pRwSr",
             "strMediaMid": "000Q62PF0voGyW",
             "albumMid": "000YgAKk1pRwSr",
-            "id": 101125834,
-            "musicId": "000aKw3L1eVeys"
+            "id": 101125834
           },
           "albumName": "重返20岁 电影原声带"
         },
@@ -12669,6 +12759,7 @@
           "title": "答案",
           "artist": "杨坤、郭采洁",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:51",
           "meta": {
             "songId": 29129428,
@@ -12699,8 +12790,7 @@
                 "size": "25.10 MB"
               }
             },
-            "albumId": 2923028,
-            "musicId": 29129428
+            "albumId": 2923028
           },
           "albumName": "今夜二十岁"
         },
@@ -12709,6 +12799,7 @@
           "title": "阴天",
           "artist": "莫文蔚",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:02",
           "meta": {
             "songId": 108640,
@@ -12739,8 +12830,7 @@
                 "size": "25.88 MB"
               }
             },
-            "albumId": 10780,
-            "musicId": 108640
+            "albumId": 10780
           },
           "albumName": "作品李宗盛"
         },
@@ -12749,6 +12839,7 @@
           "title": "默",
           "artist": "那英",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "05:25",
           "meta": {
             "songId": "003sZvDE2mWkvD",
@@ -12782,8 +12873,7 @@
             "albumId": "003YaJPm3IojAP",
             "strMediaMid": "003NkZLw115X5p",
             "albumMid": "003YaJPm3IojAP",
-            "id": 102349482,
-            "musicId": "003sZvDE2mWkvD"
+            "id": 102349482
           },
           "albumName": "默"
         },
@@ -12792,6 +12882,7 @@
           "title": "这叫爱",
           "artist": "BY2",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:30",
           "meta": {
             "songId": "000LrL8e4JqWod",
@@ -12825,8 +12916,7 @@
             "albumId": "001V8OuV35LJe5",
             "strMediaMid": "002xNu9U1BB7I5",
             "albumMid": "001V8OuV35LJe5",
-            "id": 665004,
-            "musicId": "000LrL8e4JqWod"
+            "id": 665004
           },
           "albumName": "成人礼"
         },
@@ -12835,6 +12925,7 @@
           "title": "The Start",
           "artist": "七元",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:44",
           "meta": {
             "songId": "000zTdXx2qxaZQ",
@@ -12868,8 +12959,7 @@
             "albumId": "002Alj0L4gAvvZ",
             "strMediaMid": "001Jv6Tq31wgLd",
             "albumMid": "002Alj0L4gAvvZ",
-            "id": 533218251,
-            "musicId": "000zTdXx2qxaZQ"
+            "id": 533218251
           },
           "albumName": "The Start"
         },
@@ -12878,6 +12968,7 @@
           "title": "蓝莲花",
           "artist": "许巍",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:30",
           "meta": {
             "songId": "001tcduI48ozWY",
@@ -12911,8 +13002,7 @@
             "albumId": "003GDQSA1c4k5T",
             "strMediaMid": "002Zm0qP2LQsVh",
             "albumMid": "003GDQSA1c4k5T",
-            "id": 1007827,
-            "musicId": "001tcduI48ozWY"
+            "id": 1007827
           },
           "albumName": "时光, 漫步"
         },
@@ -12921,6 +13011,7 @@
           "title": "The Truth That You Leave",
           "artist": "Pianoboy高至豪",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "mg",
           "interval": "03:43",
           "meta": {
             "songId": "3811907",
@@ -12952,8 +13043,7 @@
               }
             },
             "albumId": "1106921714",
-            "copyrightId": "69078812029",
-            "musicId": "3811907"
+            "copyrightId": "69078812029"
           },
           "albumName": "Pianoboy"
         },
@@ -12962,6 +13052,7 @@
           "title": "夜车",
           "artist": "曾轶可",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "03:11",
           "meta": {
             "songId": 340376,
@@ -12992,8 +13083,7 @@
                 "size": "21.06 MB"
               }
             },
-            "albumId": 33473,
-            "musicId": 340376
+            "albumId": 33473
           },
           "albumName": "一只猫的旅行 Forever 21"
         },
@@ -13002,6 +13092,7 @@
           "title": "一直很安静",
           "artist": "阿桑",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kw",
           "interval": "04:10",
           "meta": {
             "songId": "104595",
@@ -13032,8 +13123,7 @@
                 "size": "23.69MB"
               }
             },
-            "albumId": "15898",
-            "musicId": "104595"
+            "albumId": "15898"
           },
           "albumName": "寂寞在唱歌"
         },
@@ -13042,6 +13132,7 @@
           "title": "告白气球",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:35",
           "meta": {
             "songId": "003OUlho2HcRHC",
@@ -13075,8 +13166,7 @@
             "albumId": "003RMaRI1iFoYd",
             "strMediaMid": "003gbY6c0g1L4Q",
             "albumMid": "003RMaRI1iFoYd",
-            "id": 107192078,
-            "musicId": "003OUlho2HcRHC"
+            "id": 107192078
           },
           "albumName": "周杰伦的床边故事"
         },
@@ -13085,6 +13175,7 @@
           "title": "喜欢你",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:59",
           "meta": {
             "songId": "002G0sJY2wThyx",
@@ -13118,8 +13209,7 @@
             "albumId": "000cFPKx3ZGzks",
             "strMediaMid": "000ME7es0ihTlN",
             "albumMid": "000cFPKx3ZGzks",
-            "id": 7168586,
-            "musicId": "002G0sJY2wThyx"
+            "id": 7168586
           },
           "albumName": "喜欢你"
         },
@@ -13128,6 +13218,7 @@
           "title": "桃花诺",
           "artist": "G.E.M. 邓紫棋",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:39",
           "meta": {
             "songId": "004TEo4m1cwCtf",
@@ -13161,8 +13252,7 @@
             "albumId": "000Vk6tG2kuHDU",
             "strMediaMid": "001UVbfz2A0biM",
             "albumMid": "000Vk6tG2kuHDU",
-            "id": 202553248,
-            "musicId": "004TEo4m1cwCtf"
+            "id": 202553248
           },
           "albumName": "上古情歌 电视剧原声带"
         },
@@ -13171,6 +13261,7 @@
           "title": "今天你要嫁给我",
           "artist": "陶喆、蔡依林",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:32",
           "meta": {
             "songId": "0008aOkA3v4X0Q",
@@ -13204,8 +13295,7 @@
             "albumId": "002apirq425EZr",
             "strMediaMid": "000Fuy2K2cxIlL",
             "albumMid": "002apirq425EZr",
-            "id": 145881,
-            "musicId": "0008aOkA3v4X0Q"
+            "id": 145881
           },
           "albumName": "太美丽"
         },
@@ -13214,6 +13304,7 @@
           "title": "等你下课 (with 杨瑞代)",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:30",
           "meta": {
             "songId": "001J5QJL1pRQYB",
@@ -13247,8 +13338,7 @@
             "albumId": "003bSL0v4bpKAx",
             "strMediaMid": "004CGU9O0GidGz",
             "albumMid": "003bSL0v4bpKAx",
-            "id": 212877900,
-            "musicId": "001J5QJL1pRQYB"
+            "id": 212877900
           },
           "albumName": "等你下课"
         },
@@ -13257,6 +13347,7 @@
           "title": "花海",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:24",
           "meta": {
             "songId": "003cI52o4daJJL",
@@ -13290,8 +13381,7 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "003okWvo1qZu9c",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 449198,
-            "musicId": "003cI52o4daJJL"
+            "id": 449198
           },
           "albumName": "魔杰座"
         },
@@ -13300,6 +13390,7 @@
           "title": "依然爱你",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:06",
           "meta": {
             "songId": 25642129,
@@ -13330,8 +13421,7 @@
                 "size": "42.65 MB"
               }
             },
-            "albumId": 2263099,
-            "musicId": 25642129
+            "albumId": 2263099
           },
           "albumName": "火力全开 (新歌+精选)"
         },
@@ -13340,6 +13430,7 @@
           "title": "心似烟火",
           "artist": "陈壹千",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:34",
           "meta": {
             "songId": "003EqL230a1t1U",
@@ -13373,8 +13464,7 @@
             "albumId": "002vTVRc3MxQjC",
             "strMediaMid": "002CplfH3hseCu",
             "albumMid": "002vTVRc3MxQjC",
-            "id": 666418250,
-            "musicId": "003EqL230a1t1U"
+            "id": 666418250
           },
           "albumName": "心似烟火"
         },
@@ -13383,6 +13473,7 @@
           "title": "流沙",
           "artist": "陶喆",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "wy",
           "interval": "04:02",
           "meta": {
             "songId": 150667,
@@ -13413,8 +13504,7 @@
                 "size": "44.95 MB"
               }
             },
-            "albumId": 15199,
-            "musicId": 150667
+            "albumId": 15199
           },
           "albumName": "David Tao"
         },
@@ -13423,6 +13513,7 @@
           "title": "苦咖啡·唯一",
           "artist": "那奇沃夫、KKECHO",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:03",
           "meta": {
             "songId": "000f4tEK2nPjSG",
@@ -13456,8 +13547,7 @@
             "albumId": "0027gqTJ2vh1Fz",
             "strMediaMid": "000f4tEK2nPjSG",
             "albumMid": "0027gqTJ2vh1Fz",
-            "id": 396710011,
-            "musicId": "000f4tEK2nPjSG"
+            "id": 396710011
           },
           "albumName": "「想念你」音乐特别企划"
         },
@@ -13466,6 +13556,7 @@
           "title": "虚拟",
           "artist": "陈粒",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:00",
           "meta": {
             "songId": "002CqtaC3jYZpu",
@@ -13499,8 +13590,7 @@
             "albumId": "004fAhFe0fdHYF",
             "strMediaMid": "002HXqlP1z7G8V",
             "albumMid": "004fAhFe0fdHYF",
-            "id": 107762076,
-            "musicId": "002CqtaC3jYZpu"
+            "id": 107762076
           },
           "albumName": "小梦大半"
         },
@@ -13509,6 +13599,7 @@
           "title": "回到过去",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:53",
           "meta": {
             "songId": "003rxgIM2eOFSF",
@@ -13542,8 +13633,7 @@
             "albumId": "004MGitN0zEHpb",
             "strMediaMid": "002QIaEM3LrC0c",
             "albumMid": "004MGitN0zEHpb",
-            "id": 97767,
-            "musicId": "003rxgIM2eOFSF"
+            "id": 97767
           },
           "albumName": "八度空间"
         },
@@ -13552,6 +13642,7 @@
           "title": "大城小爱",
           "artist": "王力宏",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:44",
           "meta": {
             "songId": "004O1DHG4MjYOi",
@@ -13585,8 +13676,7 @@
             "albumId": "001a0Dts37jw2M",
             "strMediaMid": "0007hw2n3c9shA",
             "albumMid": "001a0Dts37jw2M",
-            "id": 105905352,
-            "musicId": "004O1DHG4MjYOi"
+            "id": 105905352
           },
           "albumName": "盖世英雄"
         },
@@ -13595,6 +13685,7 @@
           "title": "暗号",
           "artist": "周杰伦",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:31",
           "meta": {
             "songId": "000NQDjk4BA0W3",
@@ -13628,8 +13719,7 @@
             "albumId": "004MGitN0zEHpb",
             "strMediaMid": "000w5Hsz0bO0bx",
             "albumMid": "004MGitN0zEHpb",
-            "id": 97762,
-            "musicId": "000NQDjk4BA0W3"
+            "id": 97762
           },
           "albumName": "八度空间"
         },
@@ -13638,6 +13728,7 @@
           "title": "不将就",
           "artist": "李荣浩",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "kg",
           "interval": "05:12",
           "meta": {
             "songId": 12146615,
@@ -13685,8 +13776,7 @@
             },
             "hash": "E5F0905C662872A9B05A423FD1ED48B5",
             "albumId": "1004040",
-            "albumAudioId": "32443094",
-            "musicId": 12146615
+            "albumAudioId": "32443094"
           },
           "albumName": "有理想"
         },
@@ -13695,6 +13785,7 @@
           "title": "我的梦",
           "artist": "张靓颖",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:39",
           "meta": {
             "songId": "003FIqDQ0xyaGF",
@@ -13728,8 +13819,7 @@
             "albumId": "002JsU5q10jUBt",
             "strMediaMid": "002ASqZy0YXb6I",
             "albumMid": "002JsU5q10jUBt",
-            "id": 105044366,
-            "musicId": "003FIqDQ0xyaGF"
+            "id": 105044366
           },
           "albumName": "我的梦"
         },
@@ -13738,6 +13828,7 @@
           "title": "童话镇",
           "artist": "小野来了",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "04:20",
           "meta": {
             "songId": "003wX7YZ2DD2dm",
@@ -13771,8 +13862,7 @@
             "albumId": "001MyFJr4BVjIJ",
             "strMediaMid": "003wX7YZ2DD2dm",
             "albumMid": "001MyFJr4BVjIJ",
-            "id": 498447185,
-            "musicId": "003wX7YZ2DD2dm"
+            "id": 498447185
           },
           "albumName": "童话镇"
         },
@@ -13781,6 +13871,7 @@
           "title": "他不懂",
           "artist": "张杰",
           "addedAt": "2026-11-18T05:22:47.904Z",
+          "source": "tx",
           "interval": "03:51",
           "meta": {
             "songId": "002CtuAm1i0pI3",
@@ -13814,108 +13905,11 @@
             "albumId": "000pVkCf3KsUQ9",
             "strMediaMid": "004ARZzF3rePr7",
             "albumMid": "000pVkCf3KsUQ9",
-            "id": 273032705,
-            "musicId": "002CtuAm1i0pI3"
+            "id": 273032705
           },
           "albumName": "听！我们的歌"
-        },
-        {
-          "id": "150329_190E45E9416E20181FBD0FA6CDD27D03",
-          "title": "泪桥",
-          "artist": "伍佰 & China Blue",
-          "addedAt": "2026-11-18T05:22:47.904Z",
-          "interval": "03:45",
-          "meta": {
-            "songId": 150329,
-            "albumName": "泪桥",
-            "picUrl": "http://imge.kugou.com/stdmusic/480/20250221/20250221180726507194.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "3.44 MiB",
-                "hash": "190E45E9416E20181FBD0FA6CDD27D03"
-              },
-              {
-                "type": "320k",
-                "size": "8.59 MiB",
-                "hash": "E9800BF53C38B17A5AC4806923A7301F"
-              },
-              {
-                "type": "flac",
-                "size": "25.11 MiB",
-                "hash": "6B8F6F7E492802C951F61A32B3D3596A"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "3.44 MiB",
-                "hash": "190E45E9416E20181FBD0FA6CDD27D03"
-              },
-              "320k": {
-                "size": "8.59 MiB",
-                "hash": "E9800BF53C38B17A5AC4806923A7301F"
-              },
-              "flac": {
-                "size": "25.11 MiB",
-                "hash": "6B8F6F7E492802C951F61A32B3D3596A"
-              }
-            },
-            "albumId": "960266",
-            "hash": "190E45E9416E20181FBD0FA6CDD27D03",
-            "musicId": 150329
-          },
-          "albumName": "泪桥"
-        },
-        {
-          "id": "tx_0029Zemv0kR1ur",
-          "title": "葡萄成熟时",
-          "artist": "陈奕迅",
-          "addedAt": "2026-11-18T05:22:47.904Z",
-          "interval": "04:37",
-          "meta": {
-            "songId": "0029Zemv0kR1ur",
-            "albumName": "U 87",
-            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003J6fvc0bVJon.jpg",
-            "qualitys": [
-              {
-                "type": "128k",
-                "size": "4.23 MiB"
-              },
-              {
-                "type": "320k",
-                "size": "10.57 MiB"
-              },
-              {
-                "type": "flac",
-                "size": "30.91 MiB"
-              }
-            ],
-            "_qualitys": {
-              "128k": {
-                "size": "4.23 MiB"
-              },
-              "320k": {
-                "size": "10.57 MiB"
-              },
-              "flac": {
-                "size": "30.91 MiB"
-              }
-            },
-            "albumId": "003J6fvc0bVJon",
-            "strMediaMid": "000mVAmc4SRnnN",
-            "albumMid": "003J6fvc0bVJon",
-            "id": 1251167,
-            "musicId": "0029Zemv0kR1ur"
-          },
-          "albumName": "U 87"
         }
       ]
-    },
-    {
-      "id": "tlmi6qspzk",
-      "name": "222",
-      "updatedAt": "2026-12-21T07:40:43.750Z",
-      "tracks": []
     }
   ]
 }
