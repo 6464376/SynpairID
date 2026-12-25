@@ -1,7 +1,7 @@
 {
   "format": "music-playlists",
   "version": 1,
-  "updatedAt": "2026-12-21T08:40:37.041Z",
+  "updatedAt": "2026-12-25T07:29:19.605Z",
   "playlists": [
     {
       "id": "userlist_1797783907725",
@@ -13818,6 +13818,96 @@
             "musicId": "002CtuAm1i0pI3"
           },
           "albumName": "听！我们的歌"
+        },
+        {
+          "id": "150329_190E45E9416E20181FBD0FA6CDD27D03",
+          "title": "泪桥",
+          "artist": "伍佰 & China Blue",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "interval": "03:45",
+          "meta": {
+            "songId": 150329,
+            "albumName": "泪桥",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20250221/20250221180726507194.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "3.44 MiB",
+                "hash": "190E45E9416E20181FBD0FA6CDD27D03"
+              },
+              {
+                "type": "320k",
+                "size": "8.59 MiB",
+                "hash": "E9800BF53C38B17A5AC4806923A7301F"
+              },
+              {
+                "type": "flac",
+                "size": "25.11 MiB",
+                "hash": "6B8F6F7E492802C951F61A32B3D3596A"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "3.44 MiB",
+                "hash": "190E45E9416E20181FBD0FA6CDD27D03"
+              },
+              "320k": {
+                "size": "8.59 MiB",
+                "hash": "E9800BF53C38B17A5AC4806923A7301F"
+              },
+              "flac": {
+                "size": "25.11 MiB",
+                "hash": "6B8F6F7E492802C951F61A32B3D3596A"
+              }
+            },
+            "albumId": "960266",
+            "hash": "190E45E9416E20181FBD0FA6CDD27D03",
+            "musicId": 150329
+          },
+          "albumName": "泪桥"
+        },
+        {
+          "id": "tx_0029Zemv0kR1ur",
+          "title": "葡萄成熟时",
+          "artist": "陈奕迅",
+          "addedAt": "2026-11-18T05:22:47.904Z",
+          "interval": "04:37",
+          "meta": {
+            "songId": "0029Zemv0kR1ur",
+            "albumName": "U 87",
+            "picUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003J6fvc0bVJon.jpg",
+            "qualitys": [
+              {
+                "type": "128k",
+                "size": "4.23 MiB"
+              },
+              {
+                "type": "320k",
+                "size": "10.57 MiB"
+              },
+              {
+                "type": "flac",
+                "size": "30.91 MiB"
+              }
+            ],
+            "_qualitys": {
+              "128k": {
+                "size": "4.23 MiB"
+              },
+              "320k": {
+                "size": "10.57 MiB"
+              },
+              "flac": {
+                "size": "30.91 MiB"
+              }
+            },
+            "albumId": "003J6fvc0bVJon",
+            "strMediaMid": "000mVAmc4SRnnN",
+            "albumMid": "003J6fvc0bVJon",
+            "id": 1251167,
+            "musicId": "0029Zemv0kR1ur"
+          },
+          "albumName": "U 87"
         }
       ]
     },
