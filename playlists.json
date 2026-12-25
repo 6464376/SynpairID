@@ -1,7 +1,7 @@
 {
   "format": "music-playlists",
   "version": 1,
-  "updatedAt": "2026-12-25T07:31:21.802Z",
+  "updatedAt": "2026-12-25T09:43:08.855Z",
   "playlists": [
     {
       "id": "userlist_1797783907725",
@@ -3898,7 +3898,7 @@
           "meta": {
             "songId": 273409,
             "albumName": "JJ陆",
-            "picUrl": null,
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20241118/20241118160625225560.jpg",
             "qualitys": [
               {
                 "type": "128k",
@@ -3943,7 +3943,8 @@
             "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22",
             "source": "kg",
             "songmid": 273409,
-            "musicId": 273409
+            "musicId": 273409,
+            "updateTime": 1798183881147
           },
           "albumName": "JJ陆"
         },
@@ -6705,7 +6706,7 @@
           "meta": {
             "songId": 167691,
             "albumName": "天龙八部之宿敌",
-            "picUrl": "http://p1.music.126.net/Ezo6K3rPFowvnkDtxf-w6Q==/109951172321459335.jpg",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20250125/20250125121806952929.jpg",
             "qualitys": [
               {
                 "type": "128k",
@@ -6733,7 +6734,8 @@
             },
             "albumId": 16936,
             "musicId": 167691,
-            "source": "wy"
+            "source": "wy",
+            "updateTime": 1798183906077
           },
           "albumName": "天龙八部之宿敌"
         },
@@ -7113,7 +7115,7 @@
           "meta": {
             "songId": 1936095074,
             "albumName": "再次爱上你",
-            "picUrl": "http://p1.music.126.net/CpFGqvJQILqbN44t6cfF3g==/109951167287280308.jpg",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20220415/20220415105946758670.jpg",
             "qualitys": [
               {
                 "type": "128k",
@@ -7141,7 +7143,8 @@
             },
             "albumId": 143156950,
             "musicId": 1936095074,
-            "source": "wy"
+            "source": "wy",
+            "updateTime": 1798183906343
           },
           "albumName": "再次爱上你"
         },
@@ -7349,7 +7352,7 @@
           "meta": {
             "songId": 2728528319,
             "albumName": "我发誓我要美丽",
-            "picUrl": "https://p1.music.126.net/odlEwW7XK2V-P3CUF9VfCA==/109951171501595316.jpg",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20250914/20250914131347569807.jpg",
             "qualitys": [
               {
                 "type": "128k",
@@ -7384,7 +7387,8 @@
             },
             "albumId": 279191551,
             "musicId": 2728528319,
-            "source": "wy"
+            "source": "wy",
+            "updateTime": 1798183906682
           },
           "albumName": "我发誓我要美丽"
         },
@@ -7620,7 +7624,7 @@
           "meta": {
             "songId": 25642952,
             "albumName": "改变自己",
-            "picUrl": "http://p1.music.126.net/lHab-TuxFpGuCCv661i7eg==/109951163095170102.jpg",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20231227/20231227141903921664.jpg",
             "qualitys": [
               {
                 "type": "128k",
@@ -7648,7 +7652,8 @@
             },
             "albumId": 2263157,
             "musicId": 25642952,
-            "source": "wy"
+            "source": "wy",
+            "updateTime": 1798183906280
           },
           "albumName": "改变自己"
         },
@@ -8247,7 +8252,7 @@
           "meta": {
             "songId": 150633,
             "albumName": "I'm OK",
-            "picUrl": "http://p1.music.126.net/tMQXBMTy8pGjGggX1j0YNQ==/109951169389595068.jpg?param=500y500",
+            "picUrl": "http://imge.kugou.com/stdmusic/480/20201125/20201125120208674986.jpg",
             "qualitys": [
               {
                 "type": "128k",
@@ -8275,7 +8280,8 @@
             },
             "albumId": 15196,
             "musicId": 150633,
-            "source": "wy"
+            "source": "wy",
+            "updateTime": 1798183906420
           },
           "albumName": "I'm OK"
         },
