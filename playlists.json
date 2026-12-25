@@ -1,7 +1,7 @@
 {
   "format": "music-playlists",
   "version": 1,
-  "updatedAt": "2026-12-25T07:31:00.223Z",
+  "updatedAt": "2026-12-25T07:31:21.802Z",
   "playlists": [
     {
       "id": "userlist_1797783907725",
@@ -63,7 +63,8 @@
             "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22",
             "source": "kg",
             "updateTime": 1797839260940,
-            "songmid": 273409
+            "songmid": 273409,
+            "musicId": 273409
           },
           "albumName": "JJ陆"
         },
@@ -106,7 +107,9 @@
             "albumId": "004czGdq3MzC1l",
             "strMediaMid": "002sq6yh0T10AR",
             "albumMid": "004czGdq3MzC1l",
-            "id": 102426570
+            "id": 102426570,
+            "musicId": "000yIGC14RGJ0I",
+            "source": "tx"
           },
           "albumName": "你曾是少年"
         },
@@ -149,7 +152,9 @@
             "albumId": "003K4mFV3B9UfM",
             "strMediaMid": "002d8m6H38zTx9",
             "albumMid": "003K4mFV3B9UfM",
-            "id": 7109361
+            "id": 7109361,
+            "musicId": "002OrhQA0bNYFg",
+            "source": "tx"
           },
           "albumName": "Lost & Found去寻找"
         },
@@ -192,7 +197,9 @@
             "albumId": "000HJKHt4gHLtA",
             "strMediaMid": "002g4aUJ413EQB",
             "albumMid": "000HJKHt4gHLtA",
-            "id": 293695482
+            "id": 293695482,
+            "musicId": "002LNOds0rYvpK",
+            "source": "tx"
           },
           "albumName": "星辰大海"
         },
@@ -235,7 +242,9 @@
             "albumId": "0009CVRZ12EMIE",
             "strMediaMid": "000rRPzA4So941",
             "albumMid": "0009CVRZ12EMIE",
-            "id": 104111402
+            "id": 104111402,
+            "musicId": "004OU61t2MDxaO",
+            "source": "tx"
           },
           "albumName": "Dream It Possible"
         },
@@ -278,7 +287,9 @@
             "albumId": "000wr4zc1gls3e",
             "strMediaMid": "002UGGO24REKn0",
             "albumMid": "000wr4zc1gls3e",
-            "id": 5408217
+            "id": 5408217,
+            "musicId": "001NmPTG1fVsUw",
+            "source": "tx"
           },
           "albumName": "世界"
         },
@@ -321,7 +332,9 @@
             "albumId": "004NbEqF406qjd",
             "strMediaMid": "004XaH2m0DnA1U",
             "albumMid": "004NbEqF406qjd",
-            "id": 4830917
+            "id": 4830917,
+            "musicId": "000jgeta4Havfd",
+            "source": "tx"
           },
           "albumName": "有形的翅膀"
         },
@@ -364,7 +377,9 @@
             "albumId": "001MyK3Y47zLur",
             "strMediaMid": "001y6GqB07XIjq",
             "albumMid": "001MyK3Y47zLur",
-            "id": 294095266
+            "id": 294095266,
+            "musicId": "004AxmlM3YihD2",
+            "source": "tx"
           },
           "albumName": "一路生花"
         }
@@ -402,7 +417,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "21274655"
+            "songmid": "21274655",
+            "musicId": 21274655
           },
           "albumName": "Nana"
         },
@@ -436,7 +452,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004L4JRX3aVLd6"
+            "songmid": "004L4JRX3aVLd6",
+            "musicId": "616351510"
           },
           "albumName": "INFJ Breath"
         },
@@ -470,7 +487,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002Jj3at1u52e0"
+            "songmid": "002Jj3at1u52e0",
+            "musicId": "203787489"
           },
           "albumName": "Dusk Till Dawn"
         },
@@ -504,7 +522,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000IvjwO1NYczE"
+            "songmid": "000IvjwO1NYczE",
+            "musicId": "105641738"
           },
           "albumName": "Lukas Graham"
         },
@@ -538,7 +557,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "2065868022"
+            "songmid": "2065868022",
+            "musicId": 2065868022
           },
           "albumName": "Things You Said"
         },
@@ -569,7 +589,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "3956911"
+            "songmid": "3956911",
+            "musicId": 3956911
           },
           "albumName": "Twilight"
         },
@@ -600,7 +621,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "2695458941"
+            "songmid": "2695458941",
+            "musicId": 2695458941
           },
           "albumName": "Montagem Nada Tropica"
         },
@@ -631,7 +653,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "28977745"
+            "songmid": "28977745",
+            "musicId": 28977745
           },
           "albumName": "My Everything (Deluxe Version)"
         },
@@ -662,7 +685,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "2051548110"
+            "songmid": "2051548110",
+            "musicId": 2051548110
           },
           "albumName": "Nothin' on Me"
         },
@@ -701,7 +725,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "25050056"
+            "songmid": "25050056",
+            "musicId": 25050056
           },
           "albumName": "裂纹"
         },
@@ -736,7 +761,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "83383250"
+            "songmid": "83383250",
+            "musicId": 83383250
           },
           "albumName": "现在跟我联系吧"
         },
@@ -770,7 +796,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003vwnDO1IQELe"
+            "songmid": "003vwnDO1IQELe",
+            "musicId": "357783834"
           },
           "albumName": "Xin Đừng Nhấc Máy (Remix)"
         },
@@ -801,7 +828,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "29966565"
+            "songmid": "29966565",
+            "musicId": 29966565
           },
           "albumName": "Love Me Like You Do (From \"Fifty Shades of Grey\")"
         },
@@ -835,7 +863,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "00385oGC04hc0D"
+            "songmid": "00385oGC04hc0D",
+            "musicId": "203616272"
           },
           "albumName": "dont smile at me"
         },
@@ -869,7 +898,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "00100C6W12WCLL"
+            "songmid": "00100C6W12WCLL",
+            "musicId": "234272638"
           },
           "albumName": "seen 11:23 pm"
         },
@@ -903,7 +933,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000scVuH3iFzX1"
+            "songmid": "000scVuH3iFzX1",
+            "musicId": "300568980"
           },
           "albumName": "-R-"
         },
@@ -937,7 +968,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002UtTB51BDgP7"
+            "songmid": "002UtTB51BDgP7",
+            "musicId": "203106432"
           },
           "albumName": "Kindred Spirits"
         },
@@ -971,7 +1003,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000ycEEA3dM6LQ"
+            "songmid": "000ycEEA3dM6LQ",
+            "musicId": "352285658"
           },
           "albumName": "Memories"
         },
@@ -1005,7 +1038,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000GgwQs1OteFL"
+            "songmid": "000GgwQs1OteFL",
+            "musicId": "254228564"
           },
           "albumName": "21"
         },
@@ -1039,7 +1073,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001Tz68U2L8Xx7"
+            "songmid": "001Tz68U2L8Xx7",
+            "musicId": "300113884"
           },
           "albumName": "Justice (中国豪华特别版)"
         },
@@ -1073,7 +1108,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000oj55D2tU7nT"
+            "songmid": "000oj55D2tU7nT",
+            "musicId": "107666847"
           },
           "albumName": "Encore"
         },
@@ -1107,7 +1143,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004ewwlC2ertsX"
+            "songmid": "004ewwlC2ertsX",
+            "musicId": "229374816"
           },
           "albumName": "Running Up That Hill"
         },
@@ -1141,7 +1178,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001gip3A1SpQc2"
+            "songmid": "001gip3A1SpQc2",
+            "musicId": "103824181"
           },
           "albumName": "Git Fresh"
         },
@@ -1175,7 +1213,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003KJR1N2LNu5x"
+            "songmid": "003KJR1N2LNu5x",
+            "musicId": "201818118"
           },
           "albumName": "Attention"
         },
@@ -1209,7 +1248,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003goMP61RK1mV"
+            "songmid": "003goMP61RK1mV",
+            "musicId": "1316878"
           },
           "albumName": "Shock Value"
         },
@@ -1243,7 +1283,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001nbBvC2Lw6cA"
+            "songmid": "001nbBvC2Lw6cA",
+            "musicId": "101441547"
           },
           "albumName": "Who You Are Is Not Enough"
         },
@@ -1277,7 +1318,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003aZG8l2AI2Ne"
+            "songmid": "003aZG8l2AI2Ne",
+            "musicId": "340719295"
           },
           "albumName": "Love Is Gone (Acoustic)"
         },
@@ -1311,7 +1353,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "00352DtG4awfzg"
+            "songmid": "00352DtG4awfzg",
+            "musicId": "1783988"
           },
           "albumName": "Hall of Fame"
         },
@@ -1345,7 +1388,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004XmEU34JmaNC"
+            "songmid": "004XmEU34JmaNC",
+            "musicId": "340340303"
           },
           "albumName": "BABYDOLL (Explicit)"
         },
@@ -1379,7 +1423,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002SB7Aa1k4dhw"
+            "songmid": "002SB7Aa1k4dhw",
+            "musicId": "127368825"
           },
           "albumName": "Bleeding Love"
         },
@@ -1413,7 +1458,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002c6ysE0cxW8K"
+            "songmid": "002c6ysE0cxW8K",
+            "musicId": "218054918"
           },
           "albumName": "Seasons"
         },
@@ -1447,7 +1493,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000GOFRN3iw69l"
+            "songmid": "000GOFRN3iw69l",
+            "musicId": "421188780"
           },
           "albumName": "222 (Explicit)"
         },
@@ -1478,7 +1525,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0007fIrR1CEozo"
+            "songmid": "0007fIrR1CEozo",
+            "musicId": "297618927"
           },
           "albumName": "i walk this earth all by myself (Explicit)"
         },
@@ -1509,7 +1557,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004DAuTp2dXb2q"
+            "songmid": "004DAuTp2dXb2q",
+            "musicId": "252737062"
           },
           "albumName": "Drowning"
         },
@@ -1543,7 +1592,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002rmVLy0OV2vp"
+            "songmid": "002rmVLy0OV2vp",
+            "musicId": "308238004"
           },
           "albumName": "Here's Your Perfect"
         },
@@ -1577,7 +1627,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0021xXn50Yc7nw"
+            "songmid": "0021xXn50Yc7nw",
+            "musicId": "448690458"
           },
           "albumName": "Turn The Page"
         },
@@ -1611,7 +1662,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002XvJwL2PDDz6"
+            "songmid": "002XvJwL2PDDz6",
+            "musicId": "415644440"
           },
           "albumName": "I'll Be There"
         },
@@ -1645,7 +1697,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003TB1qd4Gnbuu"
+            "songmid": "003TB1qd4Gnbuu",
+            "musicId": "432263"
           },
           "albumName": "Not Going Under"
         },
@@ -1679,7 +1732,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001nvXbO1avkHt"
+            "songmid": "001nvXbO1avkHt",
+            "musicId": "239696340"
           },
           "albumName": "Waves In The Moonlight"
         },
@@ -1713,7 +1767,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000qBcSz47ffPr"
+            "songmid": "000qBcSz47ffPr",
+            "musicId": "103072469"
           },
           "albumName": "A Thousand Years"
         },
@@ -1747,7 +1802,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002JenUX4XsYtq"
+            "songmid": "002JenUX4XsYtq",
+            "musicId": "342193769"
           },
           "albumName": "Like I Do"
         },
@@ -1781,7 +1837,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0045X0QY160D30"
+            "songmid": "0045X0QY160D30",
+            "musicId": "204285771"
           },
           "albumName": "Perception"
         },
@@ -1815,7 +1872,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002kWRCj44i69W"
+            "songmid": "002kWRCj44i69W",
+            "musicId": "225090194"
           },
           "albumName": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)"
         },
@@ -1849,7 +1907,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001kqz5b1djDEi"
+            "songmid": "001kqz5b1djDEi",
+            "musicId": "230398738"
           },
           "albumName": "BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\""
         },
@@ -1883,7 +1942,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003Pw8y72W4klC"
+            "songmid": "003Pw8y72W4klC",
+            "musicId": "463561985"
           },
           "albumName": "Clues"
         },
@@ -1917,7 +1977,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003jy51D16HbuD"
+            "songmid": "003jy51D16HbuD",
+            "musicId": "328929815"
           },
           "albumName": "Feeling For My Life"
         },
@@ -1951,7 +2012,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002w3m9J29T5Gh"
+            "songmid": "002w3m9J29T5Gh",
+            "musicId": "304079181"
           },
           "albumName": "Closure"
         },
@@ -1985,7 +2047,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001s1dS72Zy2vv"
+            "songmid": "001s1dS72Zy2vv",
+            "musicId": "424908490"
           },
           "albumName": "Dehors (Slowed Down, Reverb)"
         },
@@ -2019,7 +2082,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000VNChw3dE5tN"
+            "songmid": "000VNChw3dE5tN",
+            "musicId": "105935747"
           },
           "albumName": "3 Strikes"
         },
@@ -2053,7 +2117,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000WdUWo1p4MAt"
+            "songmid": "000WdUWo1p4MAt",
+            "musicId": "201816491"
           },
           "albumName": "Psycho, Pt. 2 (Explicit)"
         },
@@ -2087,7 +2152,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0049IjmN1QqEWr"
+            "songmid": "0049IjmN1QqEWr",
+            "musicId": "105645505"
           },
           "albumName": "Ginadoll"
         },
@@ -2121,7 +2187,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000IpnIU2r4MTS"
+            "songmid": "000IpnIU2r4MTS",
+            "musicId": "7117701"
           },
           "albumName": "Shades of Purple"
         },
@@ -2152,7 +2219,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003vLLvZ3uz6X5"
+            "songmid": "003vLLvZ3uz6X5",
+            "musicId": "1187389"
           },
           "albumName": "SONGS THAT WE WROTE"
         },
@@ -2186,7 +2254,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003CYISU04ZauR"
+            "songmid": "003CYISU04ZauR",
+            "musicId": "297657116"
           },
           "albumName": "Calling My Phone (Explicit)"
         },
@@ -2220,7 +2289,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004KM1A03NOQfV"
+            "songmid": "004KM1A03NOQfV",
+            "musicId": "363432118"
           },
           "albumName": "emails i can't send (Explicit)"
         },
@@ -2254,7 +2324,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "00472drk2HXHK9"
+            "songmid": "00472drk2HXHK9",
+            "musicId": "483138560"
           },
           "albumName": "Espresso (Explicit)"
         },
@@ -2285,7 +2356,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000zXTmo2gQgxS"
+            "songmid": "000zXTmo2gQgxS",
+            "musicId": "105756566"
           },
           "albumName": "In Your Eyes (Original Motion Picture Soundtrack)"
         },
@@ -2319,7 +2391,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002popPm0cdIuk"
+            "songmid": "002popPm0cdIuk",
+            "musicId": "527087489"
           },
           "albumName": "BOBO10"
         },
@@ -2350,7 +2423,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0006aN4s3LvHlV"
+            "songmid": "0006aN4s3LvHlV",
+            "musicId": "213448147"
           },
           "albumName": "Why Would I Ever"
         },
@@ -2384,7 +2458,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003uNk7n3Fpu7R"
+            "songmid": "003uNk7n3Fpu7R",
+            "musicId": "105539541"
           },
           "albumName": "Nine Track Mind"
         },
@@ -2418,7 +2493,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001x8dZe24DpiD"
+            "songmid": "001x8dZe24DpiD",
+            "musicId": "519992"
           },
           "albumName": "Nellyville (Explicit)"
         },
@@ -2452,7 +2528,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002n4L4m0pTmqR"
+            "songmid": "002n4L4m0pTmqR",
+            "musicId": "345531588"
           },
           "albumName": "Neptune (Explicit)"
         },
@@ -2486,7 +2563,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000yVT9t05ZGRt"
+            "songmid": "000yVT9t05ZGRt",
+            "musicId": "968338"
           },
           "albumName": "Call Me Maybe"
         },
@@ -2520,7 +2598,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002JHPWO1FdCVQ"
+            "songmid": "002JHPWO1FdCVQ",
+            "musicId": "1281953"
           },
           "albumName": "Payphone"
         },
@@ -2554,7 +2633,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002kbM1O3XAhnk"
+            "songmid": "002kbM1O3XAhnk",
+            "musicId": "219641446"
           },
           "albumName": "SOLO"
         },
@@ -2588,7 +2668,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001Vmfb23BTQXG"
+            "songmid": "001Vmfb23BTQXG",
+            "musicId": "509076686"
           },
           "albumName": "Die With A Smile"
         },
@@ -2622,7 +2703,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "000RhH6l0YhBcF"
+            "songmid": "000RhH6l0YhBcF",
+            "musicId": "226803931"
           },
           "albumName": "Monstercat Instinct Vol. 2"
         },
@@ -2656,7 +2738,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002NkERn2LNVI4"
+            "songmid": "002NkERn2LNVI4",
+            "musicId": "105030812"
           },
           "albumName": "Faded"
         },
@@ -2690,7 +2773,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002rZws71mnykf"
+            "songmid": "002rZws71mnykf",
+            "musicId": "963579"
           },
           "albumName": "What Makes You Beautiful"
         },
@@ -2724,7 +2808,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001IDfY80cZ2UH"
+            "songmid": "001IDfY80cZ2UH",
+            "musicId": "205684555"
           },
           "albumName": "Run Free"
         },
@@ -2758,7 +2843,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004OU61t2MDxaO"
+            "songmid": "004OU61t2MDxaO",
+            "musicId": "104111402"
           },
           "albumName": "Dream It Possible"
         },
@@ -2792,7 +2878,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "00337P762Jmbkc"
+            "songmid": "00337P762Jmbkc",
+            "musicId": "5163043"
           },
           "albumName": "Shadow of the Sun"
         },
@@ -2823,7 +2910,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003Pv8iX2gc8mY"
+            "songmid": "003Pv8iX2gc8mY",
+            "musicId": "105164046"
           },
           "albumName": "REYNARD SILVA"
         },
@@ -2857,7 +2945,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002L6tbx3pk0WC"
+            "songmid": "002L6tbx3pk0WC",
+            "musicId": "106163986"
           },
           "albumName": "This Is What You Came For"
         },
@@ -2891,7 +2980,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004PgwF51nVObL"
+            "songmid": "004PgwF51nVObL",
+            "musicId": "105539549"
           },
           "albumName": "Nine Track Mind"
         },
@@ -2925,7 +3015,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002PtoH04KOk2P"
+            "songmid": "002PtoH04KOk2P",
+            "musicId": "101794245"
           },
           "albumName": "WONDER Tourism"
         },
@@ -2959,7 +3050,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001lRZ0z3XBRIj"
+            "songmid": "001lRZ0z3XBRIj",
+            "musicId": "213889676"
           },
           "albumName": "Wake"
         },
@@ -2993,7 +3085,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0017voRA3bUQjZ"
+            "songmid": "0017voRA3bUQjZ",
+            "musicId": "970826"
           },
           "albumName": "Superficial (Explicit)"
         },
@@ -3027,7 +3120,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003hxfWx21PwlJ"
+            "songmid": "003hxfWx21PwlJ",
+            "musicId": "331182719"
           },
           "albumName": "Daniel Powter"
         },
@@ -3061,7 +3155,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001r6DRi0gZlLt"
+            "songmid": "001r6DRi0gZlLt",
+            "musicId": "278521018"
           },
           "albumName": "With You (Ngẫu Hứng)"
         },
@@ -3095,7 +3190,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0026n3hF3bJsj6"
+            "songmid": "0026n3hF3bJsj6",
+            "musicId": "200732335"
           },
           "albumName": "÷ (Deluxe)"
         },
@@ -3126,7 +3222,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003wOev04RJELP"
+            "songmid": "003wOev04RJELP",
+            "musicId": "235936079"
           },
           "albumName": "Covergirl"
         },
@@ -3160,7 +3257,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003uVjet27qfDn"
+            "songmid": "003uVjet27qfDn",
+            "musicId": "215641395"
           },
           "albumName": "Sweet but Psycho"
         },
@@ -3194,7 +3292,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0026hpzS3nwh59"
+            "songmid": "0026hpzS3nwh59",
+            "musicId": "269101266"
           },
           "albumName": "Recovery (Explicit)"
         },
@@ -3228,7 +3327,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003XFhZF1yG7jD"
+            "songmid": "003XFhZF1yG7jD",
+            "musicId": "205348257"
           },
           "albumName": "Wolves"
         },
@@ -3262,7 +3362,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004UioFS3Akr0h"
+            "songmid": "004UioFS3Akr0h",
+            "musicId": "1938434"
           },
           "albumName": "Catch My Breath"
         },
@@ -3296,7 +3397,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003F1P942q4lEs"
+            "songmid": "003F1P942q4lEs",
+            "musicId": "229660624"
           },
           "albumName": "Native"
         },
@@ -3330,7 +3432,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004anWbm2S4qaq"
+            "songmid": "004anWbm2S4qaq",
+            "musicId": "1511180"
           },
           "albumName": "Good Time"
         },
@@ -3364,7 +3467,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001lJV4m0ADchq"
+            "songmid": "001lJV4m0ADchq",
+            "musicId": "109001955"
           },
           "albumName": "By Your Side"
         },
@@ -3398,7 +3502,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003A30AL4PmrMx"
+            "songmid": "003A30AL4PmrMx",
+            "musicId": "5106579"
           },
           "albumName": "Rather Be"
         },
@@ -3432,7 +3537,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0032bsum4BkVom"
+            "songmid": "0032bsum4BkVom",
+            "musicId": "9059604"
           },
           "albumName": "Motion (Explicit)"
         },
@@ -3466,7 +3572,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "0012nFaQ1YGenK"
+            "songmid": "0012nFaQ1YGenK",
+            "musicId": "1005894"
           },
           "albumName": "Stronger (Deluxe Version)"
         },
@@ -3500,7 +3607,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "001hsrZP2gu1sf"
+            "songmid": "001hsrZP2gu1sf",
+            "musicId": "286802940"
           },
           "albumName": "Temple"
         },
@@ -3534,7 +3642,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003AcnTB2srtFk"
+            "songmid": "003AcnTB2srtFk",
+            "musicId": "8129508"
           },
           "albumName": "Best I Never Had"
         },
@@ -3568,7 +3677,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "003cgvUi1axThX"
+            "songmid": "003cgvUi1axThX",
+            "musicId": "105355378"
           },
           "albumName": "This Is Acting"
         },
@@ -3602,7 +3712,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004SfKc53kD3T7"
+            "songmid": "004SfKc53kD3T7",
+            "musicId": "203644351"
           },
           "albumName": "As Long As You Love Me"
         },
@@ -3636,7 +3747,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "002Zavk91EqZvG"
+            "songmid": "002Zavk91EqZvG",
+            "musicId": "108836628"
           },
           "albumName": "Red Pill Blues (Deluxe)"
         },
@@ -3670,7 +3782,8 @@
             "createTime": 0,
             "posTime": 0,
             "updateTime": 0,
-            "songmid": "004GK4aP4TGbbG"
+            "songmid": "004GK4aP4TGbbG",
+            "musicId": "639141"
           },
           "albumName": "Fearless (Platinum Edition)"
         }
@@ -3724,7 +3837,9 @@
               }
             },
             "albumId": "960266",
-            "hash": "190E45E9416E20181FBD0FA6CDD27D03"
+            "hash": "190E45E9416E20181FBD0FA6CDD27D03",
+            "musicId": 150329,
+            "source": "kg"
           },
           "albumName": "泪桥"
         },
@@ -3767,7 +3882,9 @@
             "albumId": "003J6fvc0bVJon",
             "strMediaMid": "000mVAmc4SRnnN",
             "albumMid": "003J6fvc0bVJon",
-            "id": 1251167
+            "id": 1251167,
+            "musicId": "0029Zemv0kR1ur",
+            "source": "tx"
           },
           "albumName": "U 87"
         },
@@ -3825,7 +3942,8 @@
             "albumId": "963179",
             "hash": "AEFFBB9A2CFAB59E8E1257E58CD21F22",
             "source": "kg",
-            "songmid": 273409
+            "songmid": 273409,
+            "musicId": 273409
           },
           "albumName": "JJ陆"
         },
@@ -3868,7 +3986,9 @@
             "albumId": "000HJKHt4gHLtA",
             "strMediaMid": "002g4aUJ413EQB",
             "albumMid": "000HJKHt4gHLtA",
-            "id": 293695482
+            "id": 293695482,
+            "musicId": "002LNOds0rYvpK",
+            "source": "tx"
           },
           "albumName": "星辰大海"
         },
@@ -3911,7 +4031,9 @@
             "albumId": "0009CVRZ12EMIE",
             "strMediaMid": "000rRPzA4So941",
             "albumMid": "0009CVRZ12EMIE",
-            "id": 104111402
+            "id": 104111402,
+            "musicId": "004OU61t2MDxaO",
+            "source": "tx"
           },
           "albumName": "Dream It Possible"
         },
@@ -3954,7 +4076,9 @@
             "albumId": "000wr4zc1gls3e",
             "strMediaMid": "002UGGO24REKn0",
             "albumMid": "000wr4zc1gls3e",
-            "id": 5408217
+            "id": 5408217,
+            "musicId": "001NmPTG1fVsUw",
+            "source": "tx"
           },
           "albumName": "世界"
         },
@@ -3997,7 +4121,9 @@
             "albumId": "004NbEqF406qjd",
             "strMediaMid": "004XaH2m0DnA1U",
             "albumMid": "004NbEqF406qjd",
-            "id": 4830917
+            "id": 4830917,
+            "musicId": "000jgeta4Havfd",
+            "source": "tx"
           },
           "albumName": "有形的翅膀"
         },
@@ -4040,7 +4166,9 @@
             "albumId": "001MyK3Y47zLur",
             "strMediaMid": "001y6GqB07XIjq",
             "albumMid": "001MyK3Y47zLur",
-            "id": 294095266
+            "id": 294095266,
+            "musicId": "004AxmlM3YihD2",
+            "source": "tx"
           },
           "albumName": "一路生花"
         },
@@ -4083,7 +4211,9 @@
             "albumId": "002RsrhE00WCp7",
             "strMediaMid": "000bRRmU4AlP2l",
             "albumMid": "002RsrhE00WCp7",
-            "id": 472522
+            "id": 472522,
+            "musicId": "002iw9QC0av1jN",
+            "source": "tx"
           },
           "albumName": "爱异想"
         },
@@ -4126,7 +4256,9 @@
             "albumId": "001nd5rE0UOHo5",
             "strMediaMid": "001JQxQr1uHmd6",
             "albumMid": "001nd5rE0UOHo5",
-            "id": 102697748
+            "id": 102697748,
+            "musicId": "000fCzhV29mdvP",
+            "source": "tx"
           },
           "albumName": "优の良曲 南搞小孩"
         },
@@ -4173,7 +4305,9 @@
                 "size": "3.11 MiB"
               }
             },
-            "albumId": 121076375
+            "albumId": 121076375,
+            "musicId": 1808492017,
+            "source": "wy"
           },
           "albumName": "错位时空"
         },
@@ -4216,7 +4350,9 @@
             "albumId": "001RIii71KURpF",
             "strMediaMid": "004KdxqB1egXM1",
             "albumMid": "001RIii71KURpF",
-            "id": 5079006
+            "id": 5079006,
+            "musicId": "001J4FTi3A2UH8",
+            "source": "tx"
           },
           "albumName": "渺小"
         },
@@ -4259,7 +4395,9 @@
             "albumId": "002g6zv02X7SNi",
             "strMediaMid": "002XfMqZ1A2VNQ",
             "albumMid": "002g6zv02X7SNi",
-            "id": 447260
+            "id": 447260,
+            "musicId": "003gUMnj3mMwLZ",
+            "source": "tx"
           },
           "albumName": "JJ陆"
         },
@@ -4302,7 +4440,9 @@
             "albumId": "000TuW8h0AH2n4",
             "strMediaMid": "002Leq512vuozp",
             "albumMid": "000TuW8h0AH2n4",
-            "id": 764256
+            "id": 764256,
+            "musicId": "000yg6pd41Ysc5",
+            "source": "tx"
           },
           "albumName": "她说 概念自选辑"
         },
@@ -4342,7 +4482,9 @@
                 "size": "2.79MB"
               }
             },
-            "albumId": "107196577"
+            "albumId": "107196577",
+            "musicId": "667686600",
+            "source": "kw"
           },
           "albumName": "窗外的泪光（窗外照着我的月亮）"
         },
@@ -4382,7 +4524,9 @@
                 "size": "3.05 MiB"
               }
             },
-            "albumId": 88010289
+            "albumId": 88010289,
+            "musicId": 1440570723,
+            "source": "wy"
           },
           "albumName": "Normal No More"
         },
@@ -4425,7 +4569,9 @@
             "albumId": "001nnpT94MCbTi",
             "strMediaMid": "000B5PtE3t2oVN",
             "albumMid": "001nnpT94MCbTi",
-            "id": 504848889
+            "id": 504848889,
+            "musicId": "000B5PtE3t2oVN",
+            "source": "tx"
           },
           "albumName": "真爱假说"
         },
@@ -4468,7 +4614,9 @@
             "albumId": "001QlvQS1pOO4n",
             "strMediaMid": "003jZ6Na3BzgkZ",
             "albumMid": "001QlvQS1pOO4n",
-            "id": 297384084
+            "id": 297384084,
+            "musicId": "002cGrsF1n1ToN",
+            "source": "tx"
           },
           "albumName": "偏向"
         },
@@ -4511,7 +4659,9 @@
             "albumId": "002g6zv02X7SNi",
             "strMediaMid": "002VXrt941eZmc",
             "albumMid": "002g6zv02X7SNi",
-            "id": 447253
+            "id": 447253,
+            "musicId": "003h3CYS3UxDB4",
+            "source": "tx"
           },
           "albumName": "JJ陆"
         },
@@ -4554,7 +4704,9 @@
             "albumId": "002kRWck0w3Dp5",
             "strMediaMid": "000xnYcj4fFymT",
             "albumMid": "002kRWck0w3Dp5",
-            "id": 212656958
+            "id": 212656958,
+            "musicId": "0023XCz53g0Cdw",
+            "source": "tx"
           },
           "albumName": "黑夜问白天"
         },
@@ -4597,7 +4749,9 @@
             "albumId": "002g6zv02X7SNi",
             "strMediaMid": "002QFUiA3OkAtv",
             "albumMid": "002g6zv02X7SNi",
-            "id": 105388642
+            "id": 105388642,
+            "musicId": "003UTRfZ12wGOs",
+            "source": "tx"
           },
           "albumName": "JJ陆"
         },
@@ -4633,7 +4787,9 @@
             "albumId": "000WQ2jY1Ue7lQ",
             "strMediaMid": "004cgV8W1igIp2",
             "albumMid": "000WQ2jY1Ue7lQ",
-            "id": 544759489
+            "id": 544759489,
+            "musicId": "004cgV8W1igIp2",
+            "source": "tx"
           },
           "albumName": "别让我放不下 (纯音版)"
         },
@@ -4676,7 +4832,9 @@
             "albumId": "003cpvED39hxmh",
             "strMediaMid": "000gDUb934iU9S",
             "albumMid": "003cpvED39hxmh",
-            "id": 108785412
+            "id": 108785412,
+            "musicId": "002miT7m27YYe9",
+            "source": "tx"
           },
           "albumName": "我不要再比了"
         },
@@ -4719,7 +4877,9 @@
             "albumId": "003C00y42dYBCf",
             "strMediaMid": "0041gGQ20ftXLp",
             "albumMid": "003C00y42dYBCf",
-            "id": 218109539
+            "id": 218109539,
+            "musicId": "000WyUF03DywGy",
+            "source": "tx"
           },
           "albumName": "静悄悄"
         },
@@ -4762,7 +4922,9 @@
             "albumId": "0038xSkp1EcVBf",
             "strMediaMid": "000H5d6V3nTtc4",
             "albumMid": "0038xSkp1EcVBf",
-            "id": 1960263
+            "id": 1960263,
+            "musicId": "004GEXe13HYtsE",
+            "source": "tx"
           },
           "albumName": "黑色彩虹"
         },
@@ -4812,7 +4974,9 @@
             "albumId": "003RMaRI1iFoYd",
             "strMediaMid": "001bbxkX4MpESY",
             "albumMid": "003RMaRI1iFoYd",
-            "id": 107192080
+            "id": 107192080,
+            "musicId": "000eskGX0ijIFi",
+            "source": "tx"
           },
           "albumName": "周杰伦的床边故事"
         },
@@ -4852,7 +5016,9 @@
                 "size": "3.94MB"
               }
             },
-            "albumId": "49449"
+            "albumId": "49449",
+            "musicId": "728676",
+            "source": "kw"
           },
           "albumName": "跨时代"
         },
@@ -4895,7 +5061,9 @@
             "albumId": "000QwDKK1CkVvg",
             "strMediaMid": "001HCwN92yuBLd",
             "albumMid": "000QwDKK1CkVvg",
-            "id": 108755909
+            "id": 108755909,
+            "musicId": "002kt2ot1PrVnD",
+            "source": "tx"
           },
           "albumName": "リリィ、さよなら。"
         },
@@ -4935,7 +5103,9 @@
                 "size": "4.19 MiB"
               }
             },
-            "albumId": 135391759
+            "albumId": 135391759,
+            "musicId": 1890530891,
+            "source": "wy"
           },
           "albumName": "如果可以"
         },
@@ -4975,7 +5145,9 @@
                 "size": "5.81 MiB"
               }
             },
-            "albumId": 83305009
+            "albumId": 83305009,
+            "musicId": 1403318151,
+            "source": "wy"
           },
           "albumName": "把回忆拼好给你"
         },
@@ -5018,7 +5190,9 @@
             "albumId": "000P4Dod0GzRlM",
             "strMediaMid": "000vK5Zc1s4TCB",
             "albumMid": "000P4Dod0GzRlM",
-            "id": 291692590
+            "id": 291692590,
+            "musicId": "0023jgxa0Ym5yo",
+            "source": "tx"
           },
           "albumName": "运气来得若有似无"
         },
@@ -5061,7 +5235,9 @@
             "albumId": "003noot22ClG8p",
             "strMediaMid": "003Ge8FZ3ge2LZ",
             "albumMid": "003noot22ClG8p",
-            "id": 337085743
+            "id": 337085743,
+            "musicId": "0022U64e09G3CR",
+            "source": "tx"
           },
           "albumName": "妈妈的话"
         },
@@ -5104,7 +5280,9 @@
             "albumId": "004GArUe26PXvZ",
             "strMediaMid": "002z0ZtK3NBKIs",
             "albumMid": "004GArUe26PXvZ",
-            "id": 102068215
+            "id": 102068215,
+            "musicId": "002tl5JZ2FERxL",
+            "source": "tx"
           },
           "albumName": "如也"
         },
@@ -5147,7 +5325,9 @@
             "albumId": "000f01724fd7TH",
             "strMediaMid": "0039Q1KR3RmT3I",
             "albumMid": "000f01724fd7TH",
-            "id": 97758
+            "id": 97758,
+            "musicId": "002l8JN71d2Dxy",
+            "source": "tx"
           },
           "albumName": "Jay"
         },
@@ -5203,7 +5383,9 @@
               }
             },
             "hash": "4E871DF1E2034CF6BAAD7B03D2386058",
-            "albumId": "2597425"
+            "albumId": "2597425",
+            "musicId": 312300,
+            "source": "kg"
           },
           "albumName": "我相信"
         },
@@ -5250,7 +5432,9 @@
                 "size": "52.56 MB"
               }
             },
-            "albumId": 188443497
+            "albumId": 188443497,
+            "musicId": 2134087188,
+            "source": "wy"
           },
           "albumName": "选择失忆"
         },
@@ -5293,7 +5477,9 @@
             "albumId": "001P410a0Iq4K0",
             "strMediaMid": "002oCepO1m6oIV",
             "albumMid": "001P410a0Iq4K0",
-            "id": 470336
+            "id": 470336,
+            "musicId": "003upMMS1zgYzc",
+            "source": "tx"
           },
           "albumName": "Twins"
         },
@@ -5336,7 +5522,9 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "000uSJdv1nG6w2",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 101091484
+            "id": 101091484,
+            "musicId": "004BhQke4adHcf",
+            "source": "tx"
           },
           "albumName": "魔杰座"
         },
@@ -5379,7 +5567,9 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "001a8tgu4DggDy",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 449200
+            "id": 449200,
+            "musicId": "0042QMDR1VzSsx",
+            "source": "tx"
           },
           "albumName": "魔杰座"
         },
@@ -5422,7 +5612,9 @@
             "albumId": "000YDaGU14nVNs",
             "strMediaMid": "00322chy3NBm6x",
             "albumMid": "000YDaGU14nVNs",
-            "id": 203112589
+            "id": 203112589,
+            "musicId": "0013h3tR2gtweR",
+            "source": "tx"
           },
           "albumName": "雀跃"
         },
@@ -5462,7 +5654,9 @@
                 "size": "32.21MB"
               }
             },
-            "albumId": "439471"
+            "albumId": "439471",
+            "musicId": "6187933",
+            "source": "kw"
           },
           "albumName": "哎呦，不错哦"
         },
@@ -5505,7 +5699,9 @@
             "albumId": "0042cH172YJ0mz",
             "strMediaMid": "00367GPe2sPANY",
             "albumMid": "0042cH172YJ0mz",
-            "id": 361947422
+            "id": 361947422,
+            "musicId": "001RtHic1PivYc",
+            "source": "tx"
           },
           "albumName": "最伟大的作品"
         },
@@ -5548,7 +5744,9 @@
             "albumId": "003Ow85E3pnoqi",
             "strMediaMid": "001mxHU44PEhTP",
             "albumMid": "003Ow85E3pnoqi",
-            "id": 3585884
+            "id": 3585884,
+            "musicId": "000oW8J53xPhZA",
+            "source": "tx"
           },
           "albumName": "十二新作"
         },
@@ -5591,7 +5789,9 @@
             "albumId": "0034B8NY4LoJ7G",
             "strMediaMid": "001e7UIO0rz78S",
             "albumMid": "0034B8NY4LoJ7G",
-            "id": 104882784
+            "id": 104882784,
+            "musicId": "003ORoAd0ouPQn",
+            "source": "tx"
           },
           "albumName": "失语者"
         },
@@ -5634,7 +5834,9 @@
             "albumId": "0024bjiL2aocxT",
             "strMediaMid": "001pcURc0YZlCM",
             "albumMid": "0024bjiL2aocxT",
-            "id": 718486
+            "id": 718486,
+            "musicId": "001K0AjL2huSxx",
+            "source": "tx"
           },
           "albumName": "十一月的萧邦"
         },
@@ -5677,7 +5879,9 @@
             "albumId": "003PKZMI1Wyx1A",
             "strMediaMid": "002AS0nD4RB6zt",
             "albumMid": "003PKZMI1Wyx1A",
-            "id": 876549
+            "id": 876549,
+            "musicId": "000DOpDe2GfLaq",
+            "source": "tx"
           },
           "albumName": "下一个天亮"
         },
@@ -5720,7 +5924,9 @@
             "albumId": "000D1ceU2ibOvS",
             "strMediaMid": "004ANM880W7H4V",
             "albumMid": "000D1ceU2ibOvS",
-            "id": 157549
+            "id": 157549,
+            "musicId": "001r6hgU3tImQA",
+            "source": "tx"
           },
           "albumName": "唯一"
         },
@@ -5760,7 +5966,9 @@
                 "size": "23.59 MB"
               }
             },
-            "albumId": 257808580
+            "albumId": 257808580,
+            "musicId": 2659565914,
+            "source": "wy"
           },
           "albumName": "天亮以前说再见"
         },
@@ -5803,7 +6011,9 @@
             "albumId": "001aC9dM35U6KB",
             "strMediaMid": "003BjBI80c1f6f",
             "albumMid": "001aC9dM35U6KB",
-            "id": 1030353
+            "id": 1030353,
+            "musicId": "004aJoYT3ia7al",
+            "source": "tx"
           },
           "albumName": "说到爱"
         },
@@ -5846,7 +6056,9 @@
             "albumId": "000I5jJB3blWeN",
             "strMediaMid": "004I6V6C3OjmqV",
             "albumMid": "000I5jJB3blWeN",
-            "id": 97740
+            "id": 97740,
+            "musicId": "002usg9o4GTAKf",
+            "source": "tx"
           },
           "albumName": "范特西"
         },
@@ -5893,7 +6105,9 @@
                 "size": "49.02 MB"
               }
             },
-            "albumId": 174925713
+            "albumId": 174925713,
+            "musicId": 2083785152,
+            "source": "wy"
           },
           "albumName": "T.I.M.E."
         },
@@ -5936,7 +6150,9 @@
             "albumId": "001uqejs3d6EID",
             "strMediaMid": "003O7E1P146WIF",
             "albumMid": "001uqejs3d6EID",
-            "id": 101787870
+            "id": 101787870,
+            "musicId": "002u8ZOM4C7QF4",
+            "source": "tx"
           },
           "albumName": "哎呦，不错哦"
         },
@@ -5979,7 +6195,9 @@
             "albumId": "0015NN8K2RJVPv",
             "strMediaMid": "001mY64c40Tj2C",
             "albumMid": "0015NN8K2RJVPv",
-            "id": 200150419
+            "id": 200150419,
+            "musicId": "0037sebg23jTFg",
+            "source": "tx"
           },
           "albumName": "舍得"
         },
@@ -6026,7 +6244,9 @@
                 "size": "3.72 MiB"
               }
             },
-            "albumId": 91237927
+            "albumId": 91237927,
+            "musicId": 1456890009,
+            "source": "wy"
           },
           "albumName": "罗生门（Follow）"
         },
@@ -6069,7 +6289,9 @@
             "albumId": "002it5e70SbdpH",
             "strMediaMid": "002EYYOu0pUdn4",
             "albumMid": "002it5e70SbdpH",
-            "id": 101104624
+            "id": 101104624,
+            "musicId": "000UaAy11msAFA",
+            "source": "tx"
           },
           "albumName": "|希。O2 | 初雪限定"
         },
@@ -6109,7 +6331,9 @@
                 "size": "34.46MB"
               }
             },
-            "albumId": "19070"
+            "albumId": "19070",
+            "musicId": "5388399",
+            "source": "kw"
           },
           "albumName": "DIARY"
         },
@@ -6152,7 +6376,9 @@
             "albumId": "003cKIKZ1J4Yyu",
             "strMediaMid": "003P8ovk2lOp2v",
             "albumMid": "003cKIKZ1J4Yyu",
-            "id": 215540451
+            "id": 215540451,
+            "musicId": "003jjoM94WLiTf",
+            "source": "tx"
           },
           "albumName": "另一个童话"
         },
@@ -6195,7 +6421,9 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "0015zR8B3gjJLl",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 410316
+            "id": 410316,
+            "musicId": "002qU5aY3Qu24y",
+            "source": "tx"
           },
           "albumName": "我很忙"
         },
@@ -6231,7 +6459,9 @@
             "albumId": "000anHZA2CuwxK",
             "strMediaMid": "0017bcwt38GHZ5",
             "albumMid": "000anHZA2CuwxK",
-            "id": 1067128
+            "id": 1067128,
+            "musicId": "001xXUin4eaeA4",
+            "source": "tx"
           },
           "albumName": "父亲"
         },
@@ -6274,7 +6504,9 @@
             "albumId": "002YFufr4bXZyI",
             "strMediaMid": "000HjG8v1DTWRO",
             "albumMid": "002YFufr4bXZyI",
-            "id": 1530858
+            "id": 1530858,
+            "musicId": "001X0PDf0W4lBq",
+            "source": "tx"
           },
           "albumName": "Xposed"
         },
@@ -6317,7 +6549,9 @@
             "albumId": "001zUnnV4T1qwb",
             "strMediaMid": "002TTnfc13TkgO",
             "albumMid": "001zUnnV4T1qwb",
-            "id": 728722164
+            "id": 728722164,
+            "musicId": "002TTnfc13TkgO",
+            "source": "tx"
           },
           "albumName": "时过境迁"
         },
@@ -6360,7 +6594,9 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "001y7CaR29k6YP",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 5177785
+            "id": 5177785,
+            "musicId": "003ZrdgZ0UnjDl",
+            "source": "tx"
           },
           "albumName": "我很忙"
         },
@@ -6403,7 +6639,9 @@
             "albumId": "0000xPdJ1Z0xZR",
             "strMediaMid": "001Va5l82anfpT",
             "albumMid": "0000xPdJ1Z0xZR",
-            "id": 412685880
+            "id": 412685880,
+            "musicId": "003zwofG3XStLd",
+            "source": "tx"
           },
           "albumName": "Only Love"
         },
@@ -6451,7 +6689,9 @@
               }
             },
             "albumId": "18250",
-            "copyrightId": "63378002128"
+            "copyrightId": "63378002128",
+            "musicId": "72491",
+            "source": "mg"
           },
           "albumName": "OK"
         },
@@ -6491,7 +6731,9 @@
                 "size": "48.54 MB"
               }
             },
-            "albumId": 16936
+            "albumId": 16936,
+            "musicId": 167691,
+            "source": "wy"
           },
           "albumName": "天龙八部之宿敌"
         },
@@ -6547,7 +6789,9 @@
               }
             },
             "hash": "8690EE66C374167AE45B060CB4F9D5EE",
-            "albumId": "1592158"
+            "albumId": "1592158",
+            "musicId": 785444,
+            "source": "kg"
           },
           "albumName": "因为你"
         },
@@ -6590,7 +6834,9 @@
             "albumId": "000i68tu0gpf0A",
             "strMediaMid": "000M6c3039E8tu",
             "albumMid": "000i68tu0gpf0A",
-            "id": 497611483
+            "id": 497611483,
+            "musicId": "000M6c3039E8tu",
+            "source": "tx"
           },
           "albumName": "稳稳的幸福 (钢琴治愈版)"
         },
@@ -6633,7 +6879,9 @@
             "albumId": "000y5gq7449K9I",
             "strMediaMid": "000GrcWv13HYiR",
             "albumMid": "000y5gq7449K9I",
-            "id": 95292
+            "id": 95292,
+            "musicId": "002ASCKm3ROw7t",
+            "source": "tx"
           },
           "albumName": "第二天堂"
         },
@@ -6676,7 +6924,9 @@
             "albumId": "003c616O2Zlswm",
             "strMediaMid": "000n57Y03eNvvF",
             "albumMid": "003c616O2Zlswm",
-            "id": 102174489
+            "id": 102174489,
+            "musicId": "003S1hgM2asCye",
+            "source": "tx"
           },
           "albumName": "新的心跳"
         },
@@ -6719,7 +6969,9 @@
             "albumId": "001XsGCe15Yj9t",
             "strMediaMid": "000EEMRX3qYQvR",
             "albumMid": "001XsGCe15Yj9t",
-            "id": 347563250
+            "id": 347563250,
+            "musicId": "002Ligxa3bhNPa",
+            "source": "tx"
           },
           "albumName": "春泥"
         },
@@ -6762,7 +7014,9 @@
             "albumId": "003wP0m32WRVql",
             "strMediaMid": "000NbmJU2NE1oL",
             "albumMid": "003wP0m32WRVql",
-            "id": 4716045
+            "id": 4716045,
+            "musicId": "000rbvem3t8eDE",
+            "source": "tx"
           },
           "albumName": "终极一班2 电视剧原声带"
         },
@@ -6798,7 +7052,9 @@
             "albumId": "001oYWi00kPv4V",
             "strMediaMid": "003LiLAR4bAgfR",
             "albumMid": "001oYWi00kPv4V",
-            "id": 278198183
+            "id": 278198183,
+            "musicId": "001OKasF2hhpiE",
+            "source": "tx"
           },
           "albumName": "我的秘密"
         },
@@ -6841,7 +7097,9 @@
             "albumId": "0049MVh824D7bM",
             "strMediaMid": "001QJyJ32zybEe",
             "albumMid": "0049MVh824D7bM",
-            "id": 247347346
+            "id": 247347346,
+            "musicId": "001QJyJ32zybEe",
+            "source": "tx"
           },
           "albumName": "摩天动物园"
         },
@@ -6881,7 +7139,9 @@
                 "size": "23.91 MB"
               }
             },
-            "albumId": 143156950
+            "albumId": 143156950,
+            "musicId": 1936095074,
+            "source": "wy"
           },
           "albumName": "再次爱上你"
         },
@@ -6924,7 +7184,9 @@
             "albumId": "000I5jJB3blWeN",
             "strMediaMid": "001ndYJ83Nmalf",
             "albumMid": "000I5jJB3blWeN",
-            "id": 97744
+            "id": 97744,
+            "musicId": "0009BCJK1nRaad",
+            "source": "tx"
           },
           "albumName": "范特西"
         },
@@ -6967,7 +7229,9 @@
             "albumId": "003FBC9b4XV8i9",
             "strMediaMid": "003qwksQ07tzEX",
             "albumMid": "003FBC9b4XV8i9",
-            "id": 447623
+            "id": 447623,
+            "musicId": "002ZmSyB2zTqE6",
+            "source": "tx"
           },
           "albumName": "G.E.M."
         },
@@ -7010,7 +7274,9 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "004UlK9x0jeuow",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065750
+            "id": 102065750,
+            "musicId": "001Bbywq2gicae",
+            "source": "tx"
           },
           "albumName": "七里香"
         },
@@ -7067,7 +7333,9 @@
             },
             "hash": "3012CCF6B530F5A6A6D139E285F9712E",
             "albumId": "74585180",
-            "albumAudioId": "521874883"
+            "albumAudioId": "521874883",
+            "musicId": 251949551,
+            "source": "kg"
           },
           "albumName": "不需要挽留（Move On）"
         },
@@ -7114,7 +7382,9 @@
                 "size": "34.57 MB"
               }
             },
-            "albumId": 279191551
+            "albumId": 279191551,
+            "musicId": 2728528319,
+            "source": "wy"
           },
           "albumName": "我发誓我要美丽"
         },
@@ -7157,7 +7427,9 @@
             "albumId": "00010R6N2OrqGB",
             "strMediaMid": "002BQQmS2DOaWq",
             "albumMid": "00010R6N2OrqGB",
-            "id": 102204546
+            "id": 102204546,
+            "musicId": "000esGLW1b72hs",
+            "source": "tx"
           },
           "albumName": "Beautiful Angel"
         },
@@ -7200,7 +7472,9 @@
             "albumId": "0035f8nw11cjkf",
             "strMediaMid": "002neNom2SIopx",
             "albumMid": "0035f8nw11cjkf",
-            "id": 101813361
+            "id": 101813361,
+            "musicId": "004Gq0xE1YC8xp",
+            "source": "tx"
           },
           "albumName": "素颜"
         },
@@ -7240,7 +7514,9 @@
                 "size": "31.30 MB"
               }
             },
-            "albumId": 37290
+            "albumId": 37290,
+            "musicId": 376971,
+            "source": "wy"
           },
           "albumName": "花言乔语"
         },
@@ -7283,7 +7559,9 @@
             "albumId": "002bB9qV312CgU",
             "strMediaMid": "0014mVND2UnV5y",
             "albumMid": "002bB9qV312CgU",
-            "id": 352961758
+            "id": 352961758,
+            "musicId": "004HxcuV22Yo6m",
+            "source": "tx"
           },
           "albumName": "爱怎么了"
         },
@@ -7326,7 +7604,9 @@
             "albumId": "002dOge41xlS8x",
             "strMediaMid": "0048DHuW1mB0uJ",
             "albumMid": "002dOge41xlS8x",
-            "id": 624649
+            "id": 624649,
+            "musicId": "003IGhQO0JdnuC",
+            "source": "tx"
           },
           "albumName": "若你碰到他"
         },
@@ -7366,7 +7646,9 @@
                 "size": "27.60 MB"
               }
             },
-            "albumId": 2263157
+            "albumId": 2263157,
+            "musicId": 25642952,
+            "source": "wy"
           },
           "albumName": "改变自己"
         },
@@ -7409,7 +7691,9 @@
             "albumId": "002TOVre3tDgBD",
             "strMediaMid": "0023eFqV4FgNlz",
             "albumMid": "002TOVre3tDgBD",
-            "id": 203014070
+            "id": 203014070,
+            "musicId": "002WVrdR35jlP4",
+            "source": "tx"
           },
           "albumName": "Negai - EP"
         },
@@ -7452,7 +7736,9 @@
             "albumId": "004EKT5z1r9bUU",
             "strMediaMid": "002KOO0h3EmxSG",
             "albumMid": "004EKT5z1r9bUU",
-            "id": 109188730
+            "id": 109188730,
+            "musicId": "000altBZ1T8KCM",
+            "source": "tx"
           },
           "albumName": "末路狂花"
         },
@@ -7495,7 +7781,9 @@
             "albumId": "000P3l050Olt27",
             "strMediaMid": "004bMbn60bGrcg",
             "albumMid": "000P3l050Olt27",
-            "id": 5211338
+            "id": 5211338,
+            "musicId": "000BO3xy4fd8BJ",
+            "source": "tx"
           },
           "albumName": "逆光"
         },
@@ -7538,7 +7826,9 @@
             "albumId": "000MkMni19ClKG",
             "strMediaMid": "002202B43Cq4V4",
             "albumMid": "000MkMni19ClKG",
-            "id": 97773
+            "id": 97773,
+            "musicId": "0039MnYb0qxYhV",
+            "source": "tx"
           },
           "albumName": "叶惠美"
         },
@@ -7581,7 +7871,9 @@
             "albumId": "002apRhZ4Bq99d",
             "strMediaMid": "0003QzLv1kzY7F",
             "albumMid": "002apRhZ4Bq99d",
-            "id": 7112749
+            "id": 7112749,
+            "musicId": "0001oIjs0YFIf7",
+            "source": "tx"
           },
           "albumName": "不良少年"
         },
@@ -7624,7 +7916,9 @@
             "albumId": "004fJfR91RAkCt",
             "strMediaMid": "001JsUfx2GvkLr",
             "albumMid": "004fJfR91RAkCt",
-            "id": 104121187
+            "id": 104121187,
+            "musicId": "000bH81S2utAy7",
+            "source": "tx"
           },
           "albumName": "稳稳的幸福"
         },
@@ -7667,7 +7961,9 @@
             "albumId": "002rdLZO3fmeCC",
             "strMediaMid": "004gYuAQ32mzY9",
             "albumMid": "002rdLZO3fmeCC",
-            "id": 341931046
+            "id": 341931046,
+            "musicId": "004gYuAQ32mzY9",
+            "source": "tx"
           },
           "albumName": "Say I Am You"
         },
@@ -7710,7 +8006,9 @@
             "albumId": "001pJZM12HuDid",
             "strMediaMid": "003VZS2S3Za33a",
             "albumMid": "001pJZM12HuDid",
-            "id": 6379886
+            "id": 6379886,
+            "musicId": "000k1XBL418ihA",
+            "source": "tx"
           },
           "albumName": "Gypsy Heart Side A"
         },
@@ -7753,7 +8051,9 @@
             "albumId": "0024bjiL2aocxT",
             "strMediaMid": "0024jrso28p8VA",
             "albumMid": "0024bjiL2aocxT",
-            "id": 718477
+            "id": 718477,
+            "musicId": "001zMQr71F1Qo8",
+            "source": "tx"
           },
           "albumName": "十一月的萧邦"
         },
@@ -7796,7 +8096,9 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "003GHu5O1neO0J",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065757
+            "id": 102065757,
+            "musicId": "002XWgfo0IKPOH",
+            "source": "tx"
           },
           "albumName": "七里香"
         },
@@ -7839,7 +8141,9 @@
             "albumId": "002i2fEZ3Zodni",
             "strMediaMid": "001TjjLJ1CRJq6",
             "albumMid": "002i2fEZ3Zodni",
-            "id": 292774355
+            "id": 292774355,
+            "musicId": "003GZ3L414wIe7",
+            "source": "tx"
           },
           "albumName": "Survivor"
         },
@@ -7882,7 +8186,9 @@
             "albumId": "002PYAox24DahC",
             "strMediaMid": "000YYFiY3w0PjU",
             "albumMid": "002PYAox24DahC",
-            "id": 423655610
+            "id": 423655610,
+            "musicId": "002xgR8j2XIQLx",
+            "source": "tx"
           },
           "albumName": "毒药"
         },
@@ -7925,7 +8231,9 @@
             "albumId": "001gn7g54ZEIKb",
             "strMediaMid": "0045WzXO2EcvI3",
             "albumMid": "001gn7g54ZEIKb",
-            "id": 1255742
+            "id": 1255742,
+            "musicId": "0011nEwm2XPayS",
+            "source": "tx"
           },
           "albumName": "唱游"
         },
@@ -7965,7 +8273,9 @@
                 "size": "28.39 MB"
               }
             },
-            "albumId": 15196
+            "albumId": 15196,
+            "musicId": 150633,
+            "source": "wy"
           },
           "albumName": "I'm OK"
         },
@@ -8008,7 +8318,9 @@
             "albumId": "000CVQke1bQj6f",
             "strMediaMid": "0029Dx3e1g7XTg",
             "albumMid": "000CVQke1bQj6f",
-            "id": 101304
+            "id": 101304,
+            "musicId": "000r7tET44xXjJ",
+            "source": "tx"
           },
           "albumName": "终极一班 电视剧原声带"
         },
@@ -8051,7 +8363,9 @@
             "albumId": "002qcJuX3lO3EZ",
             "strMediaMid": "002MX8Ea4e5RDS",
             "albumMid": "002qcJuX3lO3EZ",
-            "id": 4835784
+            "id": 4835784,
+            "musicId": "001yS0N33yPm1B",
+            "source": "tx"
           },
           "albumName": "乐与怒"
         },
@@ -8091,7 +8405,9 @@
                 "size": "27.27 MB"
               }
             },
-            "albumId": 271445417
+            "albumId": 271445417,
+            "musicId": 2673161004,
+            "source": "wy"
           },
           "albumName": "Off The Hook"
         },
@@ -8134,7 +8450,9 @@
             "albumId": "002aRnZM0garaC",
             "strMediaMid": "002gKWXE1w1uv4",
             "albumMid": "002aRnZM0garaC",
-            "id": 7072290
+            "id": 7072290,
+            "musicId": "000T1Ws32MWrUj",
+            "source": "tx"
           },
           "albumName": "猎户星座"
         },
@@ -8170,7 +8488,9 @@
             "albumId": "003j3NMw1ZBpsv",
             "strMediaMid": "000VlmgY2Xlput",
             "albumMid": "003j3NMw1ZBpsv",
-            "id": 202371397
+            "id": 202371397,
+            "musicId": "0004jPDk2eB2dt",
+            "source": "tx"
           },
           "albumName": "起风了 (旧版)"
         },
@@ -8213,7 +8533,9 @@
             "albumId": "001qHmKU29WX7K",
             "strMediaMid": "004LYtNE0drUYI",
             "albumMid": "001qHmKU29WX7K",
-            "id": 202474457
+            "id": 202474457,
+            "musicId": "000Ycay22sAWGR",
+            "source": "tx"
           },
           "albumName": "夏至未至 电视剧原声带"
         },
@@ -8256,7 +8578,9 @@
             "albumId": "001BGzMs369FzU",
             "strMediaMid": "0021XVFE34Wsbw",
             "albumMid": "001BGzMs369FzU",
-            "id": 97784
+            "id": 97784,
+            "musicId": "0036g6g628i2gI",
+            "source": "tx"
           },
           "albumName": "寻找周杰伦"
         },
@@ -8296,7 +8620,9 @@
                 "size": "38.76 MB"
               }
             },
-            "albumId": 88188476
+            "albumId": 88188476,
+            "musicId": 1441758494,
+            "source": "wy"
           },
           "albumName": "晚风"
         },
@@ -8339,7 +8665,9 @@
             "albumId": "002ElVxf43rOue",
             "strMediaMid": "000s4nTA3g90Ot",
             "albumMid": "002ElVxf43rOue",
-            "id": 105905415
+            "id": 105905415,
+            "musicId": "004fneUm24gD2c",
+            "source": "tx"
           },
           "albumName": "心中的日月"
         },
@@ -8382,7 +8710,9 @@
             "albumId": "003ha6C92GRuVE",
             "strMediaMid": "000UA33L3tgRFz",
             "albumMid": "003ha6C92GRuVE",
-            "id": 473137
+            "id": 473137,
+            "musicId": "003Ho2cO2RXwUc",
+            "source": "tx"
           },
           "albumName": "破天荒"
         },
@@ -8425,7 +8755,9 @@
             "albumId": "000O9iLI27iUFD",
             "strMediaMid": "001oYJcd4W5ZQA",
             "albumMid": "000O9iLI27iUFD",
-            "id": 4799985
+            "id": 4799985,
+            "musicId": "003zgIEp0IaErZ",
+            "source": "tx"
           },
           "albumName": "陪我去流浪"
         },
@@ -8472,7 +8804,9 @@
                 "size": "53.92 MB"
               }
             },
-            "albumId": 250748750
+            "albumId": 250748750,
+            "musicId": 2600493765,
+            "source": "wy"
           },
           "albumName": "黑马"
         },
@@ -8515,7 +8849,9 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "00140o6q3Jvfzr",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 102340965
+            "id": 102340965,
+            "musicId": "004Yi5BD3ksoAN",
+            "source": "tx"
           },
           "albumName": "我很忙"
         },
@@ -8558,7 +8894,9 @@
             "albumId": "000hAGW34YY1lL",
             "strMediaMid": "001tdtZt3xNXlh",
             "albumMid": "000hAGW34YY1lL",
-            "id": 247817510
+            "id": 247817510,
+            "musicId": "000lu1gN36aAO9",
+            "source": "tx"
           },
           "albumName": "带我去找夜生活"
         },
@@ -8601,7 +8939,9 @@
             "albumId": "003KlbID0ty3NB",
             "strMediaMid": "003Yq16w0xgYwq",
             "albumMid": "003KlbID0ty3NB",
-            "id": 202603056
+            "id": 202603056,
+            "musicId": "001W4LsO0FHzS6",
+            "source": "tx"
           },
           "albumName": "TVアニメ「進撃の巨人」Season 2 オリジナルサウンドトラック 音楽:澤野弘之"
         },
@@ -8644,7 +8984,9 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "002AqbS73P79QU",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680285
+            "id": 680285,
+            "musicId": "003CxS6w14OQyM",
+            "source": "tx"
           },
           "albumName": "跨时代"
         },
@@ -8687,7 +9029,9 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "003VLsik0ztbIb",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 449201
+            "id": 449201,
+            "musicId": "00128N3r2SYKMF",
+            "source": "tx"
           },
           "albumName": "魔杰座"
         },
@@ -8730,7 +9074,9 @@
             "albumId": "0042cH172YJ0mz",
             "strMediaMid": "004Ezp6D1zpR8V",
             "albumMid": "0042cH172YJ0mz",
-            "id": 361947427
+            "id": 361947427,
+            "musicId": "003QrnHn2kR4FD",
+            "source": "tx"
           },
           "albumName": "最伟大的作品"
         },
@@ -8773,7 +9119,9 @@
             "albumId": "001Xyus70xgmxk",
             "strMediaMid": "001Rz5ke4V11Rz",
             "albumMid": "001Xyus70xgmxk",
-            "id": 7410195
+            "id": 7410195,
+            "musicId": "004dipJ33HAegd",
+            "source": "tx"
           },
           "albumName": "Rhythm of My Heart"
         },
@@ -8816,7 +9164,9 @@
             "albumId": "0021xPKd4ZNJTU",
             "strMediaMid": "0021daQi4GRU8q",
             "albumMid": "0021xPKd4ZNJTU",
-            "id": 103002617
+            "id": 103002617,
+            "musicId": "002xpBxA13oPjq",
+            "source": "tx"
           },
           "albumName": "爱情公寓3 电视剧原声带"
         },
@@ -8856,7 +9206,9 @@
                 "size": "25.95 MB"
               }
             },
-            "albumId": 15189
+            "albumId": 15189,
+            "musicId": 150520,
+            "source": "wy"
           },
           "albumName": "Ultrasound 乐之路 1997-2003"
         },
@@ -8899,7 +9251,9 @@
             "albumId": "00450XP71D7GVA",
             "strMediaMid": "000GTqPj1uXJnE",
             "albumMid": "00450XP71D7GVA",
-            "id": 545065009
+            "id": 545065009,
+            "musicId": "0005MqU82hUztO",
+            "source": "tx"
           },
           "albumName": "我爱你但是我要回家"
         },
@@ -8942,7 +9296,9 @@
             "albumId": "002Oj5cK2sDXiy",
             "strMediaMid": "001CCMTV3zldEx",
             "albumMid": "002Oj5cK2sDXiy",
-            "id": 420367999
+            "id": 420367999,
+            "musicId": "001CCMTV3zldEx",
+            "source": "tx"
           },
           "albumName": "INVITATION (Feat. 개코)"
         },
@@ -8985,7 +9341,9 @@
             "albumId": "000lrXyA0MlEEo",
             "strMediaMid": "002w7V442Zlc1I",
             "albumMid": "000lrXyA0MlEEo",
-            "id": 205357640
+            "id": 205357640,
+            "musicId": "004Uln1G2Aunqw",
+            "source": "tx"
           },
           "albumName": "春娇与志明"
         },
@@ -9028,7 +9386,9 @@
             "albumId": "0036eU2A4VBjo2",
             "strMediaMid": "001eUOj20fEQlk",
             "albumMid": "0036eU2A4VBjo2",
-            "id": 9103820
+            "id": 9103820,
+            "musicId": "003KExF60zMMGK",
+            "source": "tx"
           },
           "albumName": "匆匆那年"
         },
@@ -9071,7 +9431,9 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "0031mygQ27fzdS",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680278
+            "id": 680278,
+            "musicId": "00265Jxe3JzXOJ",
+            "source": "tx"
           },
           "albumName": "跨时代"
         },
@@ -9114,7 +9476,9 @@
             "albumId": "002E4IXe1ESUij",
             "strMediaMid": "004bnTBJ3swyhU",
             "albumMid": "002E4IXe1ESUij",
-            "id": 462188
+            "id": 462188,
+            "musicId": "0010BrWk2SucQr",
+            "source": "tx"
           },
           "albumName": "静茹 & 情歌 别再为他流泪"
         },
@@ -9157,7 +9521,9 @@
             "albumId": "001fyfTp1AzDni",
             "strMediaMid": "00009arN45BswN",
             "albumMid": "001fyfTp1AzDni",
-            "id": 100526346
+            "id": 100526346,
+            "musicId": "003JJd7a3kd908",
+            "source": "tx"
           },
           "albumName": "命运派对 - BEYOND"
         },
@@ -9186,7 +9552,9 @@
             "albumId": "001uFRm54Ij0cp",
             "strMediaMid": "000CuzOt3Lto80",
             "albumMid": "001uFRm54Ij0cp",
-            "id": 246017346
+            "id": 246017346,
+            "musicId": "001s7VHs4KJR5f",
+            "source": "tx"
           },
           "albumName": "还是分开"
         },
@@ -9229,7 +9597,9 @@
             "albumId": "004ecxSG3meS62",
             "strMediaMid": "0014uMof22aYOS",
             "albumMid": "004ecxSG3meS62",
-            "id": 555014875
+            "id": 555014875,
+            "musicId": "0014uMof22aYOS",
+            "source": "tx"
           },
           "albumName": "浆果（one piece）"
         },
@@ -9272,7 +9642,9 @@
             "albumId": "000a933P3Ipjln",
             "strMediaMid": "004a7tbO3TFcO5",
             "albumMid": "000a933P3Ipjln",
-            "id": 205137019
+            "id": 205137019,
+            "musicId": "0042xeq137FRKW",
+            "source": "tx"
           },
           "albumName": "卧龙与酒"
         },
@@ -9312,7 +9684,9 @@
                 "size": "26.05 MB"
               }
             },
-            "albumId": 2759704
+            "albumId": 2759704,
+            "musicId": 28403111,
+            "source": "wy"
           },
           "albumName": "危险世界"
         },
@@ -9355,7 +9729,9 @@
             "albumId": "000jcKFG0sQrD0",
             "strMediaMid": "001PS2xd3gLKyW",
             "albumMid": "000jcKFG0sQrD0",
-            "id": 648765
+            "id": 648765,
+            "musicId": "004XNJ8Y2iD3VL",
+            "source": "tx"
           },
           "albumName": "雨爱"
         },
@@ -9398,7 +9774,9 @@
             "albumId": "0015qGHu3KjkCl",
             "strMediaMid": "000keYak2WajZA",
             "albumMid": "0015qGHu3KjkCl",
-            "id": 233557
+            "id": 233557,
+            "musicId": "000wyGAY1FfsZ9",
+            "source": "tx"
           },
           "albumName": "飞儿乐团"
         },
@@ -9441,7 +9819,9 @@
             "albumId": "003RMaRI1iFoYd",
             "strMediaMid": "002c2zmA1yYLLl",
             "albumMid": "003RMaRI1iFoYd",
-            "id": 107192076
+            "id": 107192076,
+            "musicId": "000sxzol11raSd",
+            "source": "tx"
           },
           "albumName": "周杰伦的床边故事"
         },
@@ -9481,7 +9861,9 @@
                 "size": "25.78MB"
               }
             },
-            "albumId": "64199"
+            "albumId": "64199",
+            "musicId": "992040",
+            "source": "kw"
           },
           "albumName": "100天"
         },
@@ -9524,7 +9906,9 @@
             "albumId": "003AyZA81iG7nx",
             "strMediaMid": "0018ZPFM1QM1Tf",
             "albumMid": "003AyZA81iG7nx",
-            "id": 669564
+            "id": 669564,
+            "musicId": "003L3pwn1k2nzr",
+            "source": "tx"
           },
           "albumName": "乱"
         },
@@ -9567,7 +9951,9 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "0012Ez0a1tFcOI",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065756
+            "id": 102065756,
+            "musicId": "004Z8Ihr0JIu5s",
+            "source": "tx"
           },
           "albumName": "七里香"
         },
@@ -9610,7 +9996,9 @@
             "albumId": "000MkMni19ClKG",
             "strMediaMid": "00282pUH3hzqBr",
             "albumMid": "000MkMni19ClKG",
-            "id": 5244390
+            "id": 5244390,
+            "musicId": "002elTc93yuXu2",
+            "source": "tx"
           },
           "albumName": "叶惠美"
         },
@@ -9650,7 +10038,9 @@
                 "size": "51.26 MB"
               }
             },
-            "albumId": 3213252
+            "albumId": 3213252,
+            "musicId": 33497044,
+            "source": "wy"
           },
           "albumName": "力宏二十 二十周年唯一精选"
         },
@@ -9693,7 +10083,9 @@
             "albumId": "003Ow85E3pnoqi",
             "strMediaMid": "000d5VXa1mFK4G",
             "albumMid": "003Ow85E3pnoqi",
-            "id": 5177680
+            "id": 5177680,
+            "musicId": "003xv4w313tZHV",
+            "source": "tx"
           },
           "albumName": "十二新作"
         },
@@ -9736,7 +10128,9 @@
             "albumId": "000WDNPt4XUrXs",
             "strMediaMid": "002aj3930j8Y6Q",
             "albumMid": "000WDNPt4XUrXs",
-            "id": 393949802
+            "id": 393949802,
+            "musicId": "0011LjbJ0Jc26m",
+            "source": "tx"
           },
           "albumName": "谁"
         },
@@ -9779,7 +10173,9 @@
             "albumId": "003EHcB24J8t9Z",
             "strMediaMid": "001wfOff25XqLa",
             "albumMid": "003EHcB24J8t9Z",
-            "id": 474797
+            "id": 474797,
+            "musicId": "001r8VMR24xJHa",
+            "source": "tx"
           },
           "albumName": "在树上唱歌"
         },
@@ -9822,7 +10218,9 @@
             "albumId": "0032ezFm3F53yO",
             "strMediaMid": "000RMljB3uJb2b",
             "albumMid": "0032ezFm3F53yO",
-            "id": 4962988
+            "id": 4962988,
+            "musicId": "0023O1LH0Ha1OO",
+            "source": "tx"
           },
           "albumName": "周杰伦 2004 无与伦比 演唱会 Live CD"
         },
@@ -9862,7 +10260,9 @@
                 "size": "28.42MB"
               }
             },
-            "albumId": "538555"
+            "albumId": "538555",
+            "musicId": "51551063",
+            "source": "kw"
           },
           "albumName": "Palmy"
         },
@@ -9905,7 +10305,9 @@
             "albumId": "000Zuudz1wnuQQ",
             "strMediaMid": "003gz1KJ4Hc23W",
             "albumMid": "000Zuudz1wnuQQ",
-            "id": 507773683
+            "id": 507773683,
+            "musicId": "004JumfB2105J4",
+            "source": "tx"
           },
           "albumName": "如果的事"
         },
@@ -9948,7 +10350,9 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "004237Ub3zJ0T7",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680281
+            "id": 680281,
+            "musicId": "002RqWle4FvqRy",
+            "source": "tx"
           },
           "albumName": "跨时代"
         },
@@ -9991,7 +10395,9 @@
             "albumId": "004Tm0RJ36QLOF",
             "strMediaMid": "0018C5n51EwDfY",
             "albumMid": "004Tm0RJ36QLOF",
-            "id": 201288138
+            "id": 201288138,
+            "musicId": "004Drt082CV5gf",
+            "source": "tx"
           },
           "albumName": "Pureness"
         },
@@ -10034,7 +10440,9 @@
             "albumId": "001VqGlj2Oj52k",
             "strMediaMid": "004YYtAr14KOwr",
             "albumMid": "001VqGlj2Oj52k",
-            "id": 102191338
+            "id": 102191338,
+            "musicId": "0037OKVx2ybIUT",
+            "source": "tx"
           },
           "albumName": "Goodbye & Hello"
         },
@@ -10077,7 +10485,9 @@
             "albumId": "001PSxRj3szxIV",
             "strMediaMid": "002OvJsQ4Pl9R7",
             "albumMid": "001PSxRj3szxIV",
-            "id": 423519525
+            "id": 423519525,
+            "musicId": "000bDqin1gYB66",
+            "source": "tx"
           },
           "albumName": "我想念"
         },
@@ -10120,7 +10530,9 @@
             "albumId": "003iw6EK2YWEju",
             "strMediaMid": "000AQNVz26uG6D",
             "albumMid": "003iw6EK2YWEju",
-            "id": 777379
+            "id": 777379,
+            "musicId": "003BiYM71E0j7X",
+            "source": "tx"
           },
           "albumName": "理查德·克莱德曼钢琴曲全集-水边的阿狄丽娜"
         },
@@ -10163,7 +10575,9 @@
             "albumId": "000MkMni19ClKG",
             "strMediaMid": "002DidUP2OXR90",
             "albumMid": "000MkMni19ClKG",
-            "id": 97775
+            "id": 97775,
+            "musicId": "003uEbEr0jcW7c",
+            "source": "tx"
           },
           "albumName": "叶惠美"
         },
@@ -10206,7 +10620,9 @@
             "albumId": "002PjDkE14OUkV",
             "strMediaMid": "001UqObA1rYpDp",
             "albumMid": "002PjDkE14OUkV",
-            "id": 4966546
+            "id": 4966546,
+            "musicId": "004FITZG2U6rAF",
+            "source": "tx"
           },
           "albumName": "I'm OK"
         },
@@ -10249,7 +10665,9 @@
             "albumId": "002PQCmo2azasb",
             "strMediaMid": "001d0uA21Z3ySv",
             "albumMid": "002PQCmo2azasb",
-            "id": 102388808
+            "id": 102388808,
+            "musicId": "002kADrZ01iC2L",
+            "source": "tx"
           },
           "albumName": "学不会"
         },
@@ -10292,7 +10710,9 @@
             "albumId": "001OagqO2X2XiO",
             "strMediaMid": "001z4EMU0nN2kF",
             "albumMid": "001OagqO2X2XiO",
-            "id": 107699505
+            "id": 107699505,
+            "musicId": "000XKR0V01Q3dd",
+            "source": "tx"
           },
           "albumName": "最好的安排"
         },
@@ -10335,7 +10755,9 @@
             "albumId": "002jLGWe16Tf1H",
             "strMediaMid": "003uJhTW0AubI7",
             "albumMid": "002jLGWe16Tf1H",
-            "id": 466722
+            "id": 466722,
+            "musicId": "0010ibBn4bYFTk",
+            "source": "tx"
           },
           "albumName": "依然范特西"
         },
@@ -10375,7 +10797,9 @@
                 "size": "31.19 MB"
               }
             },
-            "albumId": 15785
+            "albumId": 15785,
+            "musicId": 156820,
+            "source": "wy"
           },
           "albumName": "爱与梦"
         },
@@ -10418,7 +10842,9 @@
             "albumId": "000bviBl4FjTpO",
             "strMediaMid": "004O8FM52iGQnX",
             "albumMid": "000bviBl4FjTpO",
-            "id": 680279
+            "id": 680279,
+            "musicId": "004emQMs09Z1lz",
+            "source": "tx"
           },
           "albumName": "跨时代"
         },
@@ -10458,7 +10884,9 @@
                 "size": "29.56MB"
               }
             },
-            "albumId": "2175761"
+            "albumId": "2175761",
+            "musicId": "22874360",
+            "source": "kw"
           },
           "albumName": "光泽"
         },
@@ -10501,7 +10929,9 @@
             "albumId": "000f01724fd7TH",
             "strMediaMid": "00400jk23JDWwJ",
             "albumMid": "000f01724fd7TH",
-            "id": 97759
+            "id": 97759,
+            "musicId": "0017K7gL4WYnw2",
+            "source": "tx"
           },
           "albumName": "Jay"
         },
@@ -10544,7 +10974,9 @@
             "albumId": "001UP7mW458ipG",
             "strMediaMid": "000cZNr42YkLl1",
             "albumMid": "001UP7mW458ipG",
-            "id": 403778
+            "id": 403778,
+            "musicId": "002MXZNu1GToOk",
+            "source": "tx"
           },
           "albumName": "不能说的秘密 电影原声带"
         },
@@ -10587,7 +11019,9 @@
             "albumId": "000cchEp2CGNEf",
             "strMediaMid": "000sy6U01nQY9w",
             "albumMid": "000cchEp2CGNEf",
-            "id": 7063431
+            "id": 7063431,
+            "musicId": "004coY9R3he5Oh",
+            "source": "tx"
           },
           "albumName": "LaLa首张创作专辑"
         },
@@ -10630,7 +11064,9 @@
             "albumId": "002MAeob3zLXwZ",
             "strMediaMid": "004cZvLj1qDq4A",
             "albumMid": "002MAeob3zLXwZ",
-            "id": 5105986
+            "id": 5105986,
+            "musicId": "001xd0HI0X9GNq",
+            "source": "tx"
           },
           "albumName": "J III MP3 Player"
         },
@@ -10673,7 +11109,9 @@
             "albumId": "000zebjW3TlPWh",
             "strMediaMid": "003tiVqE2QAoEa",
             "albumMid": "000zebjW3TlPWh",
-            "id": 4830076
+            "id": 4830076,
+            "musicId": "001z3G5r2M3KZj",
+            "source": "tx"
           },
           "albumName": "Groupies 吉他手"
         },
@@ -10716,7 +11154,9 @@
             "albumId": "000cchEp2CGNEf",
             "strMediaMid": "0017KotJ046cMc",
             "albumMid": "000cchEp2CGNEf",
-            "id": 7063423
+            "id": 7063423,
+            "musicId": "001KyJTt1kbkfP",
+            "source": "tx"
           },
           "albumName": "LaLa首张创作专辑"
         },
@@ -10759,7 +11199,9 @@
             "albumId": "004Z85XP1c25b7",
             "strMediaMid": "001dXZ352YGvqU",
             "albumMid": "004Z85XP1c25b7",
-            "id": 260678
+            "id": 260678,
+            "musicId": "003aAPj81VWrbL",
+            "source": "tx"
           },
           "albumName": "What's Going On...?"
         },
@@ -10802,7 +11244,9 @@
             "albumId": "004VSvF52mQoQp",
             "strMediaMid": "000ao2Na47ZtsG",
             "albumMid": "004VSvF52mQoQp",
-            "id": 8136
+            "id": 8136,
+            "musicId": "001fsNdn1zuZnA",
+            "source": "tx"
           },
           "albumName": "未完成"
         },
@@ -10845,7 +11289,9 @@
             "albumId": "0017zqT34WuQwa",
             "strMediaMid": "004ZBSIW3ExpkS",
             "albumMid": "0017zqT34WuQwa",
-            "id": 4830150
+            "id": 4830150,
+            "musicId": "000XeLXA3X8CTH",
+            "source": "tx"
           },
           "albumName": "我等你"
         },
@@ -10888,7 +11334,9 @@
             "albumId": "003FO4XF40Ky8L",
             "strMediaMid": "001PUobI1fa8n5",
             "albumMid": "003FO4XF40Ky8L",
-            "id": 721636
+            "id": 721636,
+            "musicId": "004INdnu0H2fok",
+            "source": "tx"
           },
           "albumName": "恋习"
         },
@@ -10928,7 +11376,9 @@
                 "size": "26.98 MB"
               }
             },
-            "albumId": 15190
+            "albumId": 15190,
+            "musicId": 150560,
+            "source": "wy"
           },
           "albumName": "黑色柳丁"
         },
@@ -10971,7 +11421,9 @@
             "albumId": "002eFUFm2XYZ7z",
             "strMediaMid": "001JSgnB2LDUqI",
             "albumMid": "002eFUFm2XYZ7z",
-            "id": 102700397
+            "id": 102700397,
+            "musicId": "001T3JAT15palI",
+            "source": "tx"
           },
           "albumName": "我很忙"
         },
@@ -11011,7 +11463,9 @@
                 "size": "28.22 MB"
               }
             },
-            "albumId": 10792
+            "albumId": 10792,
+            "musicId": 108795,
+            "source": "wy"
           },
           "albumName": "曹操"
         },
@@ -11054,7 +11508,9 @@
             "albumId": "0026Sa931ixlKN",
             "strMediaMid": "002ms5mp2ORFeo",
             "albumMid": "0026Sa931ixlKN",
-            "id": 215442358
+            "id": 215442358,
+            "musicId": "004gXnCs2d1vUu",
+            "source": "tx"
           },
           "albumName": "戒不掉（原声版）"
         },
@@ -11097,7 +11553,9 @@
             "albumId": "003DFRzD192KKD",
             "strMediaMid": "003RCeQW4JBZi3",
             "albumMid": "003DFRzD192KKD",
-            "id": 102065753
+            "id": 102065753,
+            "musicId": "003nEQHr3Ceet5",
+            "source": "tx"
           },
           "albumName": "七里香"
         },
@@ -11140,7 +11598,9 @@
             "albumId": "000I5jJB3blWeN",
             "strMediaMid": "003QLRda0tLCuz",
             "albumMid": "000I5jJB3blWeN",
-            "id": 97743
+            "id": 97743,
+            "musicId": "000amRvH3wxv56",
+            "source": "tx"
           },
           "albumName": "范特西"
         },
@@ -11183,7 +11643,9 @@
             "albumId": "0015urWx3D6MVh",
             "strMediaMid": "001jcEXQ1kcE6D",
             "albumMid": "0015urWx3D6MVh",
-            "id": 3583636
+            "id": 3583636,
+            "musicId": "001SfWuO0R59UB",
+            "source": "tx"
           },
           "albumName": "SUPER GIRL 爱无畏"
         },
@@ -11226,7 +11688,9 @@
             "albumId": "001ZEgp33CTpK9",
             "strMediaMid": "002fvzbK16IOfO",
             "albumMid": "001ZEgp33CTpK9",
-            "id": 1319051
+            "id": 1319051,
+            "musicId": "003lIGUw2EDXaG",
+            "source": "tx"
           },
           "albumName": "Everything In The World (Deluxe Version)"
         },
@@ -11269,7 +11733,9 @@
             "albumId": "000y5gq7449K9I",
             "strMediaMid": "003NikJo0a0uzm",
             "albumMid": "000y5gq7449K9I",
-            "id": 9063002
+            "id": 9063002,
+            "musicId": "004TXEXY2G2c7C",
+            "source": "tx"
           },
           "albumName": "第二天堂"
         },
@@ -11312,7 +11778,9 @@
             "albumId": "003sMyYb4HZAAz",
             "strMediaMid": "003Fdjnl1Zft7e",
             "albumMid": "003sMyYb4HZAAz",
-            "id": 105413206
+            "id": 105413206,
+            "musicId": "003MASv802hpJ7",
+            "source": "tx"
           },
           "albumName": "微微"
         },
@@ -11352,7 +11820,9 @@
                 "size": "29.48 MB"
               }
             },
-            "albumId": 3027098
+            "albumId": 3027098,
+            "musicId": 29436904,
+            "source": "wy"
           },
           "albumName": "南山南"
         },
@@ -11395,7 +11865,9 @@
             "albumId": "001hGx1Z0so1YX",
             "strMediaMid": "0026vygJ4CU55Z",
             "albumMid": "001hGx1Z0so1YX",
-            "id": 247261229
+            "id": 247261229,
+            "musicId": "001PLl3C4gPSCI",
+            "source": "tx"
           },
           "albumName": "我是如此相信"
         },
@@ -11438,7 +11910,9 @@
             "albumId": "003ROVwj4PqLPa",
             "strMediaMid": "000Unckg0rpEGg",
             "albumMid": "003ROVwj4PqLPa",
-            "id": 7090
+            "id": 7090,
+            "musicId": "001yZ7Tf0kudte",
+            "source": "tx"
           },
           "albumName": "陶喆同名专辑"
         },
@@ -11481,7 +11955,9 @@
             "albumId": "000Vwygr4Y8BPi",
             "strMediaMid": "003bFUaM0zmS7U",
             "albumMid": "000Vwygr4Y8BPi",
-            "id": 229103825
+            "id": 229103825,
+            "musicId": "000DwlYJ09mLoO",
+            "source": "tx"
           },
           "albumName": "哪里都是你"
         },
@@ -11524,7 +12000,9 @@
             "albumId": "002GztkF3XGiCw",
             "strMediaMid": "0041pq8M36pQPL",
             "albumMid": "002GztkF3XGiCw",
-            "id": 100654
+            "id": 100654,
+            "musicId": "003qg14v0f1gf2",
+            "source": "tx"
           },
           "albumName": "独立日"
         },
@@ -11567,7 +12045,9 @@
             "albumId": "003TNFK24Go1p2",
             "strMediaMid": "0021GcJG1265WM",
             "albumMid": "003TNFK24Go1p2",
-            "id": 270350377
+            "id": 270350377,
+            "musicId": "003YSyOz0zXwF3",
+            "source": "tx"
           },
           "albumName": "我看过"
         },
@@ -11610,7 +12090,9 @@
             "albumId": "002gBTVk4JEE2T",
             "strMediaMid": "000XyvDi3asi7v",
             "albumMid": "002gBTVk4JEE2T",
-            "id": 237773700
+            "id": 237773700,
+            "musicId": "001qvvgF38HVc4",
+            "source": "tx"
           },
           "albumName": "说好不哭（with 五月天阿信）"
         },
@@ -11650,7 +12132,9 @@
                 "size": "23.71 MB"
               }
             },
-            "albumId": 27539
+            "albumId": 27539,
+            "musicId": 277382,
+            "source": "wy"
           },
           "albumName": "含情莫莫 莫文蔚全精选辑"
         },
@@ -11693,7 +12177,9 @@
             "albumId": "000HZzEx0QIMNM",
             "strMediaMid": "0007nUJH3DxZbB",
             "albumMid": "000HZzEx0QIMNM",
-            "id": 680055
+            "id": 680055,
+            "musicId": "002O1ZfK1pIVK2",
+            "source": "tx"
           },
           "albumName": "18..."
         },
@@ -11736,7 +12222,9 @@
             "albumId": "000lrk6m1fk7tl",
             "strMediaMid": "001mcnKR2Vhzhk",
             "albumMid": "000lrk6m1fk7tl",
-            "id": 95199
+            "id": 95199,
+            "musicId": "004XcdPX08dOus",
+            "source": "tx"
           },
           "albumName": "每一刻都是崭新的"
         },
@@ -11779,7 +12267,9 @@
             "albumId": "003WnsEM19sUJx",
             "strMediaMid": "002bP0wh0eMuNH",
             "albumMid": "003WnsEM19sUJx",
-            "id": 504985691
+            "id": 504985691,
+            "musicId": "0041nTYP2qqXlT",
+            "source": "tx"
           },
           "albumName": "time machine (feat. aren park) (Original Mix)"
         },
@@ -11822,7 +12312,9 @@
             "albumId": "004CPZur1J9EnO",
             "strMediaMid": "001GvOTY14O43e",
             "albumMid": "004CPZur1J9EnO",
-            "id": 434152989
+            "id": 434152989,
+            "musicId": "003H4Ctm1YPELn",
+            "source": "tx"
           },
           "albumName": "我的美丽 (feat.海洋Bo)"
         },
@@ -11865,7 +12357,9 @@
             "albumId": "002ehzTm0TxXC2",
             "strMediaMid": "000LBTkR0Wn7Qt",
             "albumMid": "002ehzTm0TxXC2",
-            "id": 8145
+            "id": 8145,
+            "musicId": "001xJbdb2MBaaz",
+            "source": "tx"
           },
           "albumName": "The Moment"
         },
@@ -11908,7 +12402,9 @@
             "albumId": "0045sZAv2PGNvH",
             "strMediaMid": "002PhRiv0U7n34",
             "albumMid": "0045sZAv2PGNvH",
-            "id": 4829843
+            "id": 4829843,
+            "musicId": "002ReDzj13wRz0",
+            "source": "tx"
           },
           "albumName": "小小"
         },
@@ -11951,7 +12447,9 @@
             "albumId": "003UYXH30UI0jl",
             "strMediaMid": "001NquRs25fbTj",
             "albumMid": "003UYXH30UI0jl",
-            "id": 200711958
+            "id": 200711958,
+            "musicId": "0020EsCs3jHwB8",
+            "source": "tx"
           },
           "albumName": "太阳"
         },
@@ -11994,7 +12492,9 @@
             "albumId": "002UZ9ob4Ecg0S",
             "strMediaMid": "002w002b3rlbU9",
             "albumMid": "002UZ9ob4Ecg0S",
-            "id": 5211222
+            "id": 5211222,
+            "musicId": "000CbUE00I998M",
+            "source": "tx"
           },
           "albumName": "孙燕姿同名专辑"
         },
@@ -12034,7 +12534,9 @@
                 "size": "28.99MB"
               }
             },
-            "albumId": "31784"
+            "albumId": "31784",
+            "musicId": "459553",
+            "source": "kw"
           },
           "albumName": "心·跳"
         },
@@ -12077,7 +12579,9 @@
             "albumId": "003c8Hsp0OrnXY",
             "strMediaMid": "004ebJ1X0O1yl6",
             "albumMid": "003c8Hsp0OrnXY",
-            "id": 213446637
+            "id": 213446637,
+            "musicId": "0042ih853gboG4",
+            "source": "tx"
           },
           "albumName": "半句再见"
         },
@@ -12120,7 +12624,9 @@
             "albumId": "002BEQZM2XQORG",
             "strMediaMid": "003VkWnt4HgUfC",
             "albumMid": "002BEQZM2XQORG",
-            "id": 489447473
+            "id": 489447473,
+            "musicId": "003VkWnt4HgUfC",
+            "source": "tx"
           },
           "albumName": "선재 업고 튀어 OST Part 8 (Lovely Runner, Pt. 8 (Original Soundtrack))"
         },
@@ -12163,7 +12669,9 @@
             "albumId": "004Tvu0F207cps",
             "strMediaMid": "0020sxUb2vNhoQ",
             "albumMid": "004Tvu0F207cps",
-            "id": 105393420
+            "id": 105393420,
+            "musicId": "001OeHvA0NASwT",
+            "source": "tx"
           },
           "albumName": "和自己对话 From M.E. To Myself"
         },
@@ -12206,7 +12714,9 @@
             "albumId": "004LFNMl1kvYuJ",
             "strMediaMid": "000IZZ524R6Isl",
             "albumMid": "004LFNMl1kvYuJ",
-            "id": 313271033
+            "id": 313271033,
+            "musicId": "003R10oC1w6vur",
+            "source": "tx"
           },
           "albumName": "裹着心的光"
         },
@@ -12246,7 +12756,9 @@
                 "size": "29.18MB"
               }
             },
-            "albumId": "14466"
+            "albumId": "14466",
+            "musicId": "118987",
+            "source": "kw"
           },
           "albumName": "十一月的萧邦"
         },
@@ -12286,7 +12798,9 @@
                 "size": "24.31 MB"
               }
             },
-            "albumId": 78883169
+            "albumId": 78883169,
+            "musicId": 1363205817,
+            "source": "wy"
           },
           "albumName": "你走以后1.0"
         },
@@ -12326,7 +12840,9 @@
                 "size": "55.43 MB"
               }
             },
-            "albumId": 2263099
+            "albumId": 2263099,
+            "musicId": 25642139,
+            "source": "wy"
           },
           "albumName": "火力全开 (新歌+精选)"
         },
@@ -12366,7 +12882,9 @@
                 "size": "29.66 MB"
               }
             },
-            "albumId": 23495
+            "albumId": 23495,
+            "musicId": 233921,
+            "source": "wy"
           },
           "albumName": "爱异想"
         },
@@ -12409,7 +12927,9 @@
             "albumId": "004KRIQr1oCp2A",
             "strMediaMid": "003YaA2o3gdwCd",
             "albumMid": "004KRIQr1oCp2A",
-            "id": 5646
+            "id": 5646,
+            "musicId": "003PSWcB4EDl6P",
+            "source": "tx"
           },
           "albumName": "我要的幸福"
         },
@@ -12452,7 +12972,9 @@
             "albumId": "002apRhZ4Bq99d",
             "strMediaMid": "002SiqQJ2siqXp",
             "albumMid": "002apRhZ4Bq99d",
-            "id": 7112743
+            "id": 7112743,
+            "musicId": "004gZy7l1GYJ1Q",
+            "source": "tx"
           },
           "albumName": "不良少年"
         },
@@ -12495,7 +13017,9 @@
             "albumId": "003ofGzS3C23Ow",
             "strMediaMid": "000c72vs0aRony",
             "albumMid": "003ofGzS3C23Ow",
-            "id": 5110
+            "id": 5110,
+            "musicId": "004W7UED0x3pqD",
+            "source": "tx"
           },
           "albumName": "太平盛世"
         },
@@ -12538,7 +13062,9 @@
             "albumId": "002Umlj94bTmHQ",
             "strMediaMid": "002gcAdb31SCb6",
             "albumMid": "002Umlj94bTmHQ",
-            "id": 216483178
+            "id": 216483178,
+            "musicId": "002gcAdb31SCb6",
+            "source": "tx"
           },
           "albumName": "ありがとう..."
         },
@@ -12578,7 +13104,9 @@
                 "size": "23.53 MB"
               }
             },
-            "albumId": 5846
+            "albumId": 5846,
+            "musicId": 60102,
+            "source": "wy"
           },
           "albumName": "天使的翅膀"
         },
@@ -12621,7 +13149,9 @@
             "albumId": "001AJcVl2JB8DD",
             "strMediaMid": "000QXzmA20LzBl",
             "albumMid": "001AJcVl2JB8DD",
-            "id": 938054
+            "id": 938054,
+            "musicId": "002qKq0c25SbYq",
+            "source": "tx"
           },
           "albumName": "如果爱忘了"
         },
@@ -12664,7 +13194,9 @@
             "albumId": "000R2o7m1VetTi",
             "strMediaMid": "000M0Gfa3T9WKA",
             "albumMid": "000R2o7m1VetTi",
-            "id": 212675141
+            "id": 212675141,
+            "musicId": "001vsrTz3T07CY",
+            "source": "tx"
           },
           "albumName": "来次度喂"
         },
@@ -12707,7 +13239,9 @@
             "albumId": "001fqR3749jFpE",
             "strMediaMid": "0007sbDk23uNVG",
             "albumMid": "001fqR3749jFpE",
-            "id": 219165837
+            "id": 219165837,
+            "musicId": "0004zcfr0neC9O",
+            "source": "tx"
           },
           "albumName": "寂寞烟火"
         },
@@ -12750,7 +13284,9 @@
             "albumId": "000YgAKk1pRwSr",
             "strMediaMid": "000Q62PF0voGyW",
             "albumMid": "000YgAKk1pRwSr",
-            "id": 101125834
+            "id": 101125834,
+            "musicId": "000aKw3L1eVeys",
+            "source": "tx"
           },
           "albumName": "重返20岁 电影原声带"
         },
@@ -12790,7 +13326,9 @@
                 "size": "25.10 MB"
               }
             },
-            "albumId": 2923028
+            "albumId": 2923028,
+            "musicId": 29129428,
+            "source": "wy"
           },
           "albumName": "今夜二十岁"
         },
@@ -12830,7 +13368,9 @@
                 "size": "25.88 MB"
               }
             },
-            "albumId": 10780
+            "albumId": 10780,
+            "musicId": 108640,
+            "source": "wy"
           },
           "albumName": "作品李宗盛"
         },
@@ -12873,7 +13413,9 @@
             "albumId": "003YaJPm3IojAP",
             "strMediaMid": "003NkZLw115X5p",
             "albumMid": "003YaJPm3IojAP",
-            "id": 102349482
+            "id": 102349482,
+            "musicId": "003sZvDE2mWkvD",
+            "source": "tx"
           },
           "albumName": "默"
         },
@@ -12916,7 +13458,9 @@
             "albumId": "001V8OuV35LJe5",
             "strMediaMid": "002xNu9U1BB7I5",
             "albumMid": "001V8OuV35LJe5",
-            "id": 665004
+            "id": 665004,
+            "musicId": "000LrL8e4JqWod",
+            "source": "tx"
           },
           "albumName": "成人礼"
         },
@@ -12959,7 +13503,9 @@
             "albumId": "002Alj0L4gAvvZ",
             "strMediaMid": "001Jv6Tq31wgLd",
             "albumMid": "002Alj0L4gAvvZ",
-            "id": 533218251
+            "id": 533218251,
+            "musicId": "000zTdXx2qxaZQ",
+            "source": "tx"
           },
           "albumName": "The Start"
         },
@@ -13002,7 +13548,9 @@
             "albumId": "003GDQSA1c4k5T",
             "strMediaMid": "002Zm0qP2LQsVh",
             "albumMid": "003GDQSA1c4k5T",
-            "id": 1007827
+            "id": 1007827,
+            "musicId": "001tcduI48ozWY",
+            "source": "tx"
           },
           "albumName": "时光, 漫步"
         },
@@ -13043,7 +13591,9 @@
               }
             },
             "albumId": "1106921714",
-            "copyrightId": "69078812029"
+            "copyrightId": "69078812029",
+            "musicId": "3811907",
+            "source": "mg"
           },
           "albumName": "Pianoboy"
         },
@@ -13083,7 +13633,9 @@
                 "size": "21.06 MB"
               }
             },
-            "albumId": 33473
+            "albumId": 33473,
+            "musicId": 340376,
+            "source": "wy"
           },
           "albumName": "一只猫的旅行 Forever 21"
         },
@@ -13123,7 +13675,9 @@
                 "size": "23.69MB"
               }
             },
-            "albumId": "15898"
+            "albumId": "15898",
+            "musicId": "104595",
+            "source": "kw"
           },
           "albumName": "寂寞在唱歌"
         },
@@ -13166,7 +13720,9 @@
             "albumId": "003RMaRI1iFoYd",
             "strMediaMid": "003gbY6c0g1L4Q",
             "albumMid": "003RMaRI1iFoYd",
-            "id": 107192078
+            "id": 107192078,
+            "musicId": "003OUlho2HcRHC",
+            "source": "tx"
           },
           "albumName": "周杰伦的床边故事"
         },
@@ -13209,7 +13765,9 @@
             "albumId": "000cFPKx3ZGzks",
             "strMediaMid": "000ME7es0ihTlN",
             "albumMid": "000cFPKx3ZGzks",
-            "id": 7168586
+            "id": 7168586,
+            "musicId": "002G0sJY2wThyx",
+            "source": "tx"
           },
           "albumName": "喜欢你"
         },
@@ -13252,7 +13810,9 @@
             "albumId": "000Vk6tG2kuHDU",
             "strMediaMid": "001UVbfz2A0biM",
             "albumMid": "000Vk6tG2kuHDU",
-            "id": 202553248
+            "id": 202553248,
+            "musicId": "004TEo4m1cwCtf",
+            "source": "tx"
           },
           "albumName": "上古情歌 电视剧原声带"
         },
@@ -13295,7 +13855,9 @@
             "albumId": "002apirq425EZr",
             "strMediaMid": "000Fuy2K2cxIlL",
             "albumMid": "002apirq425EZr",
-            "id": 145881
+            "id": 145881,
+            "musicId": "0008aOkA3v4X0Q",
+            "source": "tx"
           },
           "albumName": "太美丽"
         },
@@ -13338,7 +13900,9 @@
             "albumId": "003bSL0v4bpKAx",
             "strMediaMid": "004CGU9O0GidGz",
             "albumMid": "003bSL0v4bpKAx",
-            "id": 212877900
+            "id": 212877900,
+            "musicId": "001J5QJL1pRQYB",
+            "source": "tx"
           },
           "albumName": "等你下课"
         },
@@ -13381,7 +13945,9 @@
             "albumId": "002Neh8l0uciQZ",
             "strMediaMid": "003okWvo1qZu9c",
             "albumMid": "002Neh8l0uciQZ",
-            "id": 449198
+            "id": 449198,
+            "musicId": "003cI52o4daJJL",
+            "source": "tx"
           },
           "albumName": "魔杰座"
         },
@@ -13421,7 +13987,9 @@
                 "size": "42.65 MB"
               }
             },
-            "albumId": 2263099
+            "albumId": 2263099,
+            "musicId": 25642129,
+            "source": "wy"
           },
           "albumName": "火力全开 (新歌+精选)"
         },
@@ -13464,7 +14032,9 @@
             "albumId": "002vTVRc3MxQjC",
             "strMediaMid": "002CplfH3hseCu",
             "albumMid": "002vTVRc3MxQjC",
-            "id": 666418250
+            "id": 666418250,
+            "musicId": "003EqL230a1t1U",
+            "source": "tx"
           },
           "albumName": "心似烟火"
         },
@@ -13504,7 +14074,9 @@
                 "size": "44.95 MB"
               }
             },
-            "albumId": 15199
+            "albumId": 15199,
+            "musicId": 150667,
+            "source": "wy"
           },
           "albumName": "David Tao"
         },
@@ -13547,7 +14119,9 @@
             "albumId": "0027gqTJ2vh1Fz",
             "strMediaMid": "000f4tEK2nPjSG",
             "albumMid": "0027gqTJ2vh1Fz",
-            "id": 396710011
+            "id": 396710011,
+            "musicId": "000f4tEK2nPjSG",
+            "source": "tx"
           },
           "albumName": "「想念你」音乐特别企划"
         },
@@ -13590,7 +14164,9 @@
             "albumId": "004fAhFe0fdHYF",
             "strMediaMid": "002HXqlP1z7G8V",
             "albumMid": "004fAhFe0fdHYF",
-            "id": 107762076
+            "id": 107762076,
+            "musicId": "002CqtaC3jYZpu",
+            "source": "tx"
           },
           "albumName": "小梦大半"
         },
@@ -13633,7 +14209,9 @@
             "albumId": "004MGitN0zEHpb",
             "strMediaMid": "002QIaEM3LrC0c",
             "albumMid": "004MGitN0zEHpb",
-            "id": 97767
+            "id": 97767,
+            "musicId": "003rxgIM2eOFSF",
+            "source": "tx"
           },
           "albumName": "八度空间"
         },
@@ -13676,7 +14254,9 @@
             "albumId": "001a0Dts37jw2M",
             "strMediaMid": "0007hw2n3c9shA",
             "albumMid": "001a0Dts37jw2M",
-            "id": 105905352
+            "id": 105905352,
+            "musicId": "004O1DHG4MjYOi",
+            "source": "tx"
           },
           "albumName": "盖世英雄"
         },
@@ -13719,7 +14299,9 @@
             "albumId": "004MGitN0zEHpb",
             "strMediaMid": "000w5Hsz0bO0bx",
             "albumMid": "004MGitN0zEHpb",
-            "id": 97762
+            "id": 97762,
+            "musicId": "000NQDjk4BA0W3",
+            "source": "tx"
           },
           "albumName": "八度空间"
         },
@@ -13776,7 +14358,9 @@
             },
             "hash": "E5F0905C662872A9B05A423FD1ED48B5",
             "albumId": "1004040",
-            "albumAudioId": "32443094"
+            "albumAudioId": "32443094",
+            "musicId": 12146615,
+            "source": "kg"
           },
           "albumName": "有理想"
         },
@@ -13819,7 +14403,9 @@
             "albumId": "002JsU5q10jUBt",
             "strMediaMid": "002ASqZy0YXb6I",
             "albumMid": "002JsU5q10jUBt",
-            "id": 105044366
+            "id": 105044366,
+            "musicId": "003FIqDQ0xyaGF",
+            "source": "tx"
           },
           "albumName": "我的梦"
         },
@@ -13862,7 +14448,9 @@
             "albumId": "001MyFJr4BVjIJ",
             "strMediaMid": "003wX7YZ2DD2dm",
             "albumMid": "001MyFJr4BVjIJ",
-            "id": 498447185
+            "id": 498447185,
+            "musicId": "003wX7YZ2DD2dm",
+            "source": "tx"
           },
           "albumName": "童话镇"
         },
@@ -13905,11 +14493,19 @@
             "albumId": "000pVkCf3KsUQ9",
             "strMediaMid": "004ARZzF3rePr7",
             "albumMid": "000pVkCf3KsUQ9",
-            "id": 273032705
+            "id": 273032705,
+            "musicId": "002CtuAm1i0pI3",
+            "source": "tx"
           },
           "albumName": "听！我们的歌"
         }
       ]
+    },
+    {
+      "id": "tlmi6qspzk",
+      "name": "222",
+      "updatedAt": "2026-12-21T07:40:43.750Z",
+      "tracks": []
     }
   ]
 }
